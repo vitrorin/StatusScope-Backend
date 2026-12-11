@@ -1,384 +1,414 @@
 scope,estado,disease_name,case_count,confirmation_status,status
-STATE,Aguascalientes,Acute otitis media,3804,CONFIRMED,ACTIVE
+STATE,Aguascalientes,Acute otitis media,3881,CONFIRMED,ACTIVE
 STATE,Aguascalientes,Brucellosis,5,CONFIRMED,ACTIVE
 STATE,Aguascalientes,COVID-19,36,CONFIRMED,ACTIVE
 STATE,Aguascalientes,Chagas disease,2,CONFIRMED,ACTIVE
 STATE,Aguascalientes,Chancroid,18,CONFIRMED,ACTIVE
-STATE,Aguascalientes,Chickenpox,902,CONFIRMED,ACTIVE
+STATE,Aguascalientes,Chickenpox,919,CONFIRMED,ACTIVE
+STATE,Aguascalientes,Common cold,195626,CONFIRMED,ACTIVE
+STATE,Aguascalientes,Conjunctivitis,8617,CONFIRMED,ACTIVE
 STATE,Aguascalientes,Cysticercosis,3,CONFIRMED,ACTIVE
 STATE,Aguascalientes,Dengue Severe,11,CONFIRMED,ACTIVE
-STATE,Aguascalientes,Dengue fever,623,CONFIRMED,ACTIVE
+STATE,Aguascalientes,Dengue fever,642,CONFIRMED,ACTIVE
 STATE,Aguascalientes,Erysipelas,35,CONFIRMED,ACTIVE
-STATE,Aguascalientes,Genital herpes,55,CONFIRMED,ACTIVE
+STATE,Aguascalientes,Genital herpes,57,CONFIRMED,ACTIVE
 STATE,Aguascalientes,Gonorrhea,34,CONFIRMED,ACTIVE
 STATE,Aguascalientes,HIV/AIDS,114,CONFIRMED,ACTIVE
-STATE,Aguascalientes,HPV,56,CONFIRMED,ACTIVE
+STATE,Aguascalientes,HPV,57,CONFIRMED,ACTIVE
+STATE,Aguascalientes,Healthcare-associated infection,1995,CONFIRMED,ACTIVE
 STATE,Aguascalientes,Hepatitis A,15,CONFIRMED,ACTIVE
 STATE,Aguascalientes,Hepatitis B,4,CONFIRMED,ACTIVE
 STATE,Aguascalientes,Hepatitis C,8,CONFIRMED,ACTIVE
-STATE,Aguascalientes,Infectious gastroenteritis,86694,CONFIRMED,ACTIVE
-STATE,Aguascalientes,Influenza,266,CONFIRMED,ACTIVE
+STATE,Aguascalientes,Infectious gastroenteritis,87958,CONFIRMED,ACTIVE
+STATE,Aguascalientes,Influenza,270,CONFIRMED,ACTIVE
 STATE,Aguascalientes,Lymphogranuloma venereum,2,CONFIRMED,ACTIVE
-STATE,Aguascalientes,Meningitis,8,CONFIRMED,ACTIVE
+STATE,Aguascalientes,Meningitis,9,CONFIRMED,ACTIVE
 STATE,Aguascalientes,Mpox,3,CONFIRMED,ACTIVE
-STATE,Aguascalientes,Mumps,109,CONFIRMED,ACTIVE
+STATE,Aguascalientes,Mumps,112,CONFIRMED,ACTIVE
 STATE,Aguascalientes,Myiasis,6,CONFIRMED,ACTIVE
 STATE,Aguascalientes,Other viral hepatitis,21,CONFIRMED,ACTIVE
-STATE,Aguascalientes,Parasitic disease,518,CONFIRMED,ACTIVE
+STATE,Aguascalientes,Parasitic disease,529,CONFIRMED,ACTIVE
 STATE,Aguascalientes,Paratyphoid fever,2,CONFIRMED,ACTIVE
-STATE,Aguascalientes,Pinworm infection,3,CONFIRMED,ACTIVE
-STATE,Aguascalientes,Pneumonia,4,CONFIRMED,ACTIVE
+STATE,Aguascalientes,Pinworm infection,4,CONFIRMED,ACTIVE
+STATE,Aguascalientes,Pneumonia,1856,CONFIRMED,ACTIVE
 STATE,Aguascalientes,Scabies,70,CONFIRMED,ACTIVE
-STATE,Aguascalientes,Scarlet fever,57,CONFIRMED,ACTIVE
-STATE,Aguascalientes,Strep throat,684,CONFIRMED,ACTIVE
-STATE,Aguascalientes,Syphilis,279,CONFIRMED,ACTIVE
+STATE,Aguascalientes,Scarlet fever,58,CONFIRMED,ACTIVE
+STATE,Aguascalientes,Strep throat,687,CONFIRMED,ACTIVE
+STATE,Aguascalientes,Syphilis,287,CONFIRMED,ACTIVE
 STATE,Aguascalientes,Taeniasis,3,CONFIRMED,ACTIVE
-STATE,Aguascalientes,Trichomonas infection,66,CONFIRMED,ACTIVE
+STATE,Aguascalientes,Trichomonas infection,68,CONFIRMED,ACTIVE
 STATE,Aguascalientes,Tuberculosis,92,CONFIRMED,ACTIVE
 STATE,Aguascalientes,Typhoid fever,15,CONFIRMED,ACTIVE
-STATE,Aguascalientes,Urethritis,43616,CONFIRMED,ACTIVE
-STATE,Aguascalientes,Vaginal yeast infection,764,CONFIRMED,ACTIVE
-STATE,Aguascalientes,Vaginitis,738,CONFIRMED,ACTIVE
-STATE,Aguascalientes,Viral exanthem,435,CONFIRMED,ACTIVE
+STATE,Aguascalientes,Urethritis,44466,CONFIRMED,ACTIVE
+STATE,Aguascalientes,Vaginal yeast infection,774,CONFIRMED,ACTIVE
+STATE,Aguascalientes,Vaginitis,845,CONFIRMED,ACTIVE
+STATE,Aguascalientes,Viral exanthem,439,CONFIRMED,ACTIVE
 STATE,Aguascalientes,Whooping cough,10,CONFIRMED,ACTIVE
-STATE,Baja California,Acute otitis media,10378,CONFIRMED,ACTIVE
+STATE,Baja California,Acute otitis media,10599,CONFIRMED,ACTIVE
 STATE,Baja California,Brucellosis,8,CONFIRMED,ACTIVE
 STATE,Baja California,COVID-19,23,CONFIRMED,ACTIVE
 STATE,Baja California,Chagas disease,6,CONFIRMED,ACTIVE
-STATE,Baja California,Chancroid,102,CONFIRMED,ACTIVE
-STATE,Baja California,Chickenpox,2233,CONFIRMED,ACTIVE
+STATE,Baja California,Chancroid,103,CONFIRMED,ACTIVE
+STATE,Baja California,Chickenpox,2280,CONFIRMED,ACTIVE
+STATE,Baja California,Common cold,303146,CONFIRMED,ACTIVE
+STATE,Baja California,Conjunctivitis,16563,CONFIRMED,ACTIVE
 STATE,Baja California,Conjunctivitis due to virus,4,CONFIRMED,ACTIVE
 STATE,Baja California,Cysticercosis,5,CONFIRMED,ACTIVE
 STATE,Baja California,Dengue fever,12,CONFIRMED,ACTIVE
 STATE,Baja California,Erysipelas,54,CONFIRMED,ACTIVE
-STATE,Baja California,Genital herpes,206,CONFIRMED,ACTIVE
-STATE,Baja California,Gonorrhea,73,CONFIRMED,ACTIVE
+STATE,Baja California,Genital herpes,207,CONFIRMED,ACTIVE
+STATE,Baja California,Gonorrhea,75,CONFIRMED,ACTIVE
 STATE,Baja California,HIV/AIDS,297,CONFIRMED,ACTIVE
-STATE,Baja California,HPV,274,CONFIRMED,ACTIVE
-STATE,Baja California,Hepatitis A,34,CONFIRMED,ACTIVE
-STATE,Baja California,Hepatitis B,73,CONFIRMED,ACTIVE
-STATE,Baja California,Hepatitis C,1771,CONFIRMED,ACTIVE
-STATE,Baja California,Infectious gastroenteritis,80509,CONFIRMED,ACTIVE
-STATE,Baja California,Influenza,90,CONFIRMED,ACTIVE
+STATE,Baja California,HPV,276,CONFIRMED,ACTIVE
+STATE,Baja California,Healthcare-associated infection,2698,CONFIRMED,ACTIVE
+STATE,Baja California,Hepatitis A,35,CONFIRMED,ACTIVE
+STATE,Baja California,Hepatitis B,76,CONFIRMED,ACTIVE
+STATE,Baja California,Hepatitis C,1814,CONFIRMED,ACTIVE
+STATE,Baja California,Infectious gastroenteritis,82298,CONFIRMED,ACTIVE
+STATE,Baja California,Influenza,94,CONFIRMED,ACTIVE
 STATE,Baja California,Leprosy,2,CONFIRMED,ACTIVE
 STATE,Baja California,Leptospirosis,2,CONFIRMED,ACTIVE
 STATE,Baja California,Lymphogranuloma venereum,15,CONFIRMED,ACTIVE
-STATE,Baja California,Meningitis,62,CONFIRMED,ACTIVE
+STATE,Baja California,Meningitis,65,CONFIRMED,ACTIVE
 STATE,Baja California,Mpox,2,CONFIRMED,ACTIVE
-STATE,Baja California,Mumps,400,CONFIRMED,ACTIVE
+STATE,Baja California,Mumps,402,CONFIRMED,ACTIVE
 STATE,Baja California,Myiasis,16,CONFIRMED,ACTIVE
 STATE,Baja California,Other viral hepatitis,65,CONFIRMED,ACTIVE
-STATE,Baja California,Parasitic disease,1042,CONFIRMED,ACTIVE
-STATE,Baja California,Paratyphoid fever,401,CONFIRMED,ACTIVE
+STATE,Baja California,Parasitic disease,1055,CONFIRMED,ACTIVE
+STATE,Baja California,Paratyphoid fever,412,CONFIRMED,ACTIVE
 STATE,Baja California,Pinto disease,2,CONFIRMED,ACTIVE
 STATE,Baja California,Pinworm infection,49,CONFIRMED,ACTIVE
-STATE,Baja California,Pneumonia,3,CONFIRMED,ACTIVE
-STATE,Baja California,Rocky Mountain spotted fever,145,CONFIRMED,ACTIVE
-STATE,Baja California,Scabies,993,CONFIRMED,ACTIVE
-STATE,Baja California,Scarlet fever,49,CONFIRMED,ACTIVE
-STATE,Baja California,Strep throat,1455,CONFIRMED,ACTIVE
-STATE,Baja California,Syphilis,1717,CONFIRMED,ACTIVE
+STATE,Baja California,Pneumonia,6417,CONFIRMED,ACTIVE
+STATE,Baja California,Rocky Mountain spotted fever,147,CONFIRMED,ACTIVE
+STATE,Baja California,Scabies,1008,CONFIRMED,ACTIVE
+STATE,Baja California,Scarlet fever,50,CONFIRMED,ACTIVE
+STATE,Baja California,Strep throat,1489,CONFIRMED,ACTIVE
+STATE,Baja California,Syphilis,1735,CONFIRMED,ACTIVE
 STATE,Baja California,Taeniasis,3,CONFIRMED,ACTIVE
 STATE,Baja California,Toxoplasmosis,1,CONFIRMED,ACTIVE
-STATE,Baja California,Trichomonas infection,634,CONFIRMED,ACTIVE
+STATE,Baja California,Trichomonas infection,645,CONFIRMED,ACTIVE
 STATE,Baja California,Tuberculosis,1952,CONFIRMED,ACTIVE
 STATE,Baja California,Typhoid fever,45,CONFIRMED,ACTIVE
-STATE,Baja California,Urethritis,68883,CONFIRMED,ACTIVE
-STATE,Baja California,Vaginal yeast infection,283,CONFIRMED,ACTIVE
-STATE,Baja California,Vaginitis,93,CONFIRMED,ACTIVE
-STATE,Baja California,Viral exanthem,687,CONFIRMED,ACTIVE
-STATE,Baja California,Whooping cough,51,CONFIRMED,ACTIVE
-STATE,Baja California Sur,Acute otitis media,8053,CONFIRMED,ACTIVE
+STATE,Baja California,Urethritis,70144,CONFIRMED,ACTIVE
+STATE,Baja California,Vaginal yeast infection,328,CONFIRMED,ACTIVE
+STATE,Baja California,Vaginitis,274,CONFIRMED,ACTIVE
+STATE,Baja California,Viral exanthem,690,CONFIRMED,ACTIVE
+STATE,Baja California,Whooping cough,54,CONFIRMED,ACTIVE
+STATE,Baja California Sur,Acute otitis media,8198,CONFIRMED,ACTIVE
 STATE,Baja California Sur,Brucellosis,18,CONFIRMED,ACTIVE
 STATE,Baja California Sur,COVID-19,21,CONFIRMED,ACTIVE
 STATE,Baja California Sur,Chagas disease,1,CONFIRMED,ACTIVE
 STATE,Baja California Sur,Chancroid,7,CONFIRMED,ACTIVE
-STATE,Baja California Sur,Chickenpox,320,CONFIRMED,ACTIVE
+STATE,Baja California Sur,Chickenpox,332,CONFIRMED,ACTIVE
+STATE,Baja California Sur,Common cold,127710,CONFIRMED,ACTIVE
+STATE,Baja California Sur,Conjunctivitis,8218,CONFIRMED,ACTIVE
 STATE,Baja California Sur,Conjunctivitis due to virus,1,CONFIRMED,ACTIVE
 STATE,Baja California Sur,Cysticercosis,2,CONFIRMED,ACTIVE
-STATE,Baja California Sur,Dengue Severe,39,CONFIRMED,ACTIVE
-STATE,Baja California Sur,Dengue fever,773,CONFIRMED,ACTIVE
-STATE,Baja California Sur,Erysipelas,13,CONFIRMED,ACTIVE
+STATE,Baja California Sur,Dengue Severe,41,CONFIRMED,ACTIVE
+STATE,Baja California Sur,Dengue fever,872,CONFIRMED,ACTIVE
+STATE,Baja California Sur,Erysipelas,14,CONFIRMED,ACTIVE
 STATE,Baja California Sur,Genital herpes,36,CONFIRMED,ACTIVE
 STATE,Baja California Sur,Gonorrhea,35,CONFIRMED,ACTIVE
-STATE,Baja California Sur,HIV/AIDS,218,CONFIRMED,ACTIVE
-STATE,Baja California Sur,HPV,64,CONFIRMED,ACTIVE
+STATE,Baja California Sur,HIV/AIDS,221,CONFIRMED,ACTIVE
+STATE,Baja California Sur,HPV,65,CONFIRMED,ACTIVE
+STATE,Baja California Sur,Healthcare-associated infection,592,CONFIRMED,ACTIVE
 STATE,Baja California Sur,Hepatitis A,76,CONFIRMED,ACTIVE
 STATE,Baja California Sur,Hepatitis B,11,CONFIRMED,ACTIVE
-STATE,Baja California Sur,Hepatitis C,113,CONFIRMED,ACTIVE
-STATE,Baja California Sur,Infectious gastroenteritis,68539,CONFIRMED,ACTIVE
-STATE,Baja California Sur,Influenza,128,CONFIRMED,ACTIVE
+STATE,Baja California Sur,Hepatitis C,114,CONFIRMED,ACTIVE
+STATE,Baja California Sur,Infectious gastroenteritis,69948,CONFIRMED,ACTIVE
+STATE,Baja California Sur,Influenza,137,CONFIRMED,ACTIVE
 STATE,Baja California Sur,Lymphogranuloma venereum,5,CONFIRMED,ACTIVE
 STATE,Baja California Sur,Meningitis,5,CONFIRMED,ACTIVE
-STATE,Baja California Sur,Mumps,60,CONFIRMED,ACTIVE
+STATE,Baja California Sur,Mumps,62,CONFIRMED,ACTIVE
 STATE,Baja California Sur,Myiasis,3,CONFIRMED,ACTIVE
 STATE,Baja California Sur,Other viral hepatitis,35,CONFIRMED,ACTIVE
-STATE,Baja California Sur,Parasitic disease,982,CONFIRMED,ACTIVE
-STATE,Baja California Sur,Paratyphoid fever,4,CONFIRMED,ACTIVE
+STATE,Baja California Sur,Parasitic disease,1002,CONFIRMED,ACTIVE
+STATE,Baja California Sur,Paratyphoid fever,5,CONFIRMED,ACTIVE
 STATE,Baja California Sur,Pinto disease,1,CONFIRMED,ACTIVE
-STATE,Baja California Sur,Pinworm infection,35,CONFIRMED,ACTIVE
-STATE,Baja California Sur,Pneumonia,4,CONFIRMED,ACTIVE
+STATE,Baja California Sur,Pinworm infection,36,CONFIRMED,ACTIVE
+STATE,Baja California Sur,Pneumonia,1040,CONFIRMED,ACTIVE
 STATE,Baja California Sur,Rocky Mountain spotted fever,9,CONFIRMED,ACTIVE
-STATE,Baja California Sur,Scabies,153,CONFIRMED,ACTIVE
+STATE,Baja California Sur,Scabies,155,CONFIRMED,ACTIVE
 STATE,Baja California Sur,Scarlet fever,13,CONFIRMED,ACTIVE
-STATE,Baja California Sur,Strep throat,755,CONFIRMED,ACTIVE
-STATE,Baja California Sur,Syphilis,520,CONFIRMED,ACTIVE
+STATE,Baja California Sur,Strep throat,773,CONFIRMED,ACTIVE
+STATE,Baja California Sur,Syphilis,531,CONFIRMED,ACTIVE
 STATE,Baja California Sur,Toxoplasmosis,1,CONFIRMED,ACTIVE
 STATE,Baja California Sur,Trichomonas infection,54,CONFIRMED,ACTIVE
 STATE,Baja California Sur,Tuberculosis,187,CONFIRMED,ACTIVE
 STATE,Baja California Sur,Typhoid fever,12,CONFIRMED,ACTIVE
-STATE,Baja California Sur,Urethritis,28500,CONFIRMED,ACTIVE
-STATE,Baja California Sur,Vaginal yeast infection,883,CONFIRMED,ACTIVE
-STATE,Baja California Sur,Vaginitis,49,CONFIRMED,ACTIVE
-STATE,Baja California Sur,Viral exanthem,122,CONFIRMED,ACTIVE
+STATE,Baja California Sur,Urethritis,29053,CONFIRMED,ACTIVE
+STATE,Baja California Sur,Vaginal yeast infection,900,CONFIRMED,ACTIVE
+STATE,Baja California Sur,Vaginitis,110,CONFIRMED,ACTIVE
+STATE,Baja California Sur,Viral exanthem,123,CONFIRMED,ACTIVE
 STATE,Baja California Sur,Whooping cough,41,CONFIRMED,ACTIVE
-STATE,Campeche,Acute otitis media,4747,CONFIRMED,ACTIVE
+STATE,Campeche,Acute otitis media,4825,CONFIRMED,ACTIVE
 STATE,Campeche,Brucellosis,1,CONFIRMED,ACTIVE
-STATE,Campeche,COVID-19,16,CONFIRMED,ACTIVE
+STATE,Campeche,COVID-19,17,CONFIRMED,ACTIVE
 STATE,Campeche,Chagas disease,5,CONFIRMED,ACTIVE
 STATE,Campeche,Chancroid,1,CONFIRMED,ACTIVE
-STATE,Campeche,Chickenpox,640,CONFIRMED,ACTIVE
+STATE,Campeche,Chickenpox,661,CONFIRMED,ACTIVE
+STATE,Campeche,Common cold,157601,CONFIRMED,ACTIVE
+STATE,Campeche,Conjunctivitis,6631,CONFIRMED,ACTIVE
 STATE,Campeche,Dengue Severe,2,CONFIRMED,ACTIVE
-STATE,Campeche,Dengue fever,85,CONFIRMED,ACTIVE
-STATE,Campeche,Erysipelas,136,CONFIRMED,ACTIVE
+STATE,Campeche,Dengue fever,91,CONFIRMED,ACTIVE
+STATE,Campeche,Erysipelas,140,CONFIRMED,ACTIVE
 STATE,Campeche,Genital herpes,53,CONFIRMED,ACTIVE
-STATE,Campeche,Gonorrhea,58,CONFIRMED,ACTIVE
-STATE,Campeche,HIV/AIDS,129,CONFIRMED,ACTIVE
+STATE,Campeche,Gonorrhea,60,CONFIRMED,ACTIVE
+STATE,Campeche,HIV/AIDS,131,CONFIRMED,ACTIVE
 STATE,Campeche,HPV,65,CONFIRMED,ACTIVE
+STATE,Campeche,Healthcare-associated infection,691,CONFIRMED,ACTIVE
 STATE,Campeche,Hepatitis A,2,CONFIRMED,ACTIVE
 STATE,Campeche,Hepatitis B,23,CONFIRMED,ACTIVE
-STATE,Campeche,Hepatitis C,21,CONFIRMED,ACTIVE
-STATE,Campeche,Infectious gastroenteritis,34470,CONFIRMED,ACTIVE
-STATE,Campeche,Influenza,63,CONFIRMED,ACTIVE
+STATE,Campeche,Hepatitis C,22,CONFIRMED,ACTIVE
+STATE,Campeche,Infectious gastroenteritis,34342,CONFIRMED,ACTIVE
+STATE,Campeche,Influenza,66,CONFIRMED,ACTIVE
 STATE,Campeche,Leishmaniasis,65,CONFIRMED,ACTIVE
 STATE,Campeche,Leptospirosis,4,CONFIRMED,ACTIVE
-STATE,Campeche,Lymphogranuloma venereum,2,CONFIRMED,ACTIVE
+STATE,Campeche,Lymphogranuloma venereum,3,CONFIRMED,ACTIVE
 STATE,Campeche,Meningitis,11,CONFIRMED,ACTIVE
-STATE,Campeche,Mumps,49,CONFIRMED,ACTIVE
+STATE,Campeche,Mumps,50,CONFIRMED,ACTIVE
 STATE,Campeche,Myiasis,12,CONFIRMED,ACTIVE
 STATE,Campeche,Other viral hepatitis,36,CONFIRMED,ACTIVE
-STATE,Campeche,Parasitic disease,572,CONFIRMED,ACTIVE
+STATE,Campeche,Parasitic disease,580,CONFIRMED,ACTIVE
 STATE,Campeche,Paratyphoid fever,3,CONFIRMED,ACTIVE
 STATE,Campeche,Pinto disease,2,CONFIRMED,ACTIVE
-STATE,Campeche,Pinworm infection,181,CONFIRMED,ACTIVE
-STATE,Campeche,Pneumonia,2,CONFIRMED,ACTIVE
-STATE,Campeche,Scabies,600,CONFIRMED,ACTIVE
-STATE,Campeche,Scarlet fever,7,CONFIRMED,ACTIVE
-STATE,Campeche,Strep throat,158,CONFIRMED,ACTIVE
-STATE,Campeche,Syphilis,209,CONFIRMED,ACTIVE
+STATE,Campeche,Pinworm infection,187,CONFIRMED,ACTIVE
+STATE,Campeche,Pneumonia,723,CONFIRMED,ACTIVE
+STATE,Campeche,Scabies,607,CONFIRMED,ACTIVE
+STATE,Campeche,Scarlet fever,8,CONFIRMED,ACTIVE
+STATE,Campeche,Strep throat,160,CONFIRMED,ACTIVE
+STATE,Campeche,Syphilis,216,CONFIRMED,ACTIVE
 STATE,Campeche,Taeniasis,2,CONFIRMED,ACTIVE
 STATE,Campeche,Toxoplasmosis,3,CONFIRMED,ACTIVE
-STATE,Campeche,Trichomonas infection,73,CONFIRMED,ACTIVE
-STATE,Campeche,Tuberculosis,207,CONFIRMED,ACTIVE
+STATE,Campeche,Trichomonas infection,74,CONFIRMED,ACTIVE
+STATE,Campeche,Tuberculosis,208,CONFIRMED,ACTIVE
 STATE,Campeche,Typhoid fever,4,CONFIRMED,ACTIVE
-STATE,Campeche,Urethritis,28060,CONFIRMED,ACTIVE
-STATE,Campeche,Vaginal yeast infection,865,CONFIRMED,ACTIVE
-STATE,Campeche,Vaginitis,830,CONFIRMED,ACTIVE
-STATE,Campeche,Viral exanthem,80,CONFIRMED,ACTIVE
+STATE,Campeche,Urethritis,28591,CONFIRMED,ACTIVE
+STATE,Campeche,Vaginal yeast infection,881,CONFIRMED,ACTIVE
+STATE,Campeche,Vaginitis,916,CONFIRMED,ACTIVE
+STATE,Campeche,Viral exanthem,81,CONFIRMED,ACTIVE
 STATE,Campeche,Whooping cough,13,CONFIRMED,ACTIVE
-STATE,Chiapas,Acute otitis media,17974,CONFIRMED,ACTIVE
-STATE,Chiapas,Brucellosis,23,CONFIRMED,ACTIVE
+STATE,Chiapas,Acute otitis media,18318,CONFIRMED,ACTIVE
+STATE,Chiapas,Brucellosis,25,CONFIRMED,ACTIVE
 STATE,Chiapas,COVID-19,34,CONFIRMED,ACTIVE
 STATE,Chiapas,Chagas disease,36,CONFIRMED,ACTIVE
-STATE,Chiapas,Chancroid,44,CONFIRMED,ACTIVE
-STATE,Chiapas,Chickenpox,1156,CONFIRMED,ACTIVE
+STATE,Chiapas,Chancroid,46,CONFIRMED,ACTIVE
+STATE,Chiapas,Chickenpox,1177,CONFIRMED,ACTIVE
 STATE,Chiapas,Chikungunya,9,CONFIRMED,ACTIVE
+STATE,Chiapas,Common cold,463575,CONFIRMED,ACTIVE
+STATE,Chiapas,Conjunctivitis,17762,CONFIRMED,ACTIVE
 STATE,Chiapas,Conjunctivitis due to virus,4,CONFIRMED,ACTIVE
 STATE,Chiapas,Cysticercosis,19,CONFIRMED,ACTIVE
-STATE,Chiapas,Dengue Severe,18,CONFIRMED,ACTIVE
-STATE,Chiapas,Dengue fever,629,CONFIRMED,ACTIVE
-STATE,Chiapas,Erysipelas,148,CONFIRMED,ACTIVE
+STATE,Chiapas,Dengue Severe,21,CONFIRMED,ACTIVE
+STATE,Chiapas,Dengue fever,663,CONFIRMED,ACTIVE
+STATE,Chiapas,Erysipelas,152,CONFIRMED,ACTIVE
 STATE,Chiapas,Genital herpes,179,CONFIRMED,ACTIVE
-STATE,Chiapas,Gonorrhea,462,CONFIRMED,ACTIVE
-STATE,Chiapas,HIV/AIDS,593,CONFIRMED,ACTIVE
-STATE,Chiapas,HPV,368,CONFIRMED,ACTIVE
+STATE,Chiapas,Gonorrhea,472,CONFIRMED,ACTIVE
+STATE,Chiapas,HIV/AIDS,644,CONFIRMED,ACTIVE
+STATE,Chiapas,HPV,374,CONFIRMED,ACTIVE
+STATE,Chiapas,Healthcare-associated infection,1942,CONFIRMED,ACTIVE
 STATE,Chiapas,Hepatitis A,148,CONFIRMED,ACTIVE
-STATE,Chiapas,Hepatitis B,31,CONFIRMED,ACTIVE
-STATE,Chiapas,Hepatitis C,55,CONFIRMED,ACTIVE
-STATE,Chiapas,Infectious gastroenteritis,385960,CONFIRMED,ACTIVE
-STATE,Chiapas,Influenza,150,CONFIRMED,ACTIVE
-STATE,Chiapas,Leishmaniasis,8,CONFIRMED,ACTIVE
+STATE,Chiapas,Hepatitis B,32,CONFIRMED,ACTIVE
+STATE,Chiapas,Hepatitis C,56,CONFIRMED,ACTIVE
+STATE,Chiapas,Infectious gastroenteritis,393024,CONFIRMED,ACTIVE
+STATE,Chiapas,Influenza,152,CONFIRMED,ACTIVE
+STATE,Chiapas,Leishmaniasis,11,CONFIRMED,ACTIVE
 STATE,Chiapas,Leprosy,6,CONFIRMED,ACTIVE
-STATE,Chiapas,Leptospirosis,21,CONFIRMED,ACTIVE
+STATE,Chiapas,Leptospirosis,22,CONFIRMED,ACTIVE
 STATE,Chiapas,Lymphogranuloma venereum,13,CONFIRMED,ACTIVE
-STATE,Chiapas,Malaria,190,CONFIRMED,ACTIVE
+STATE,Chiapas,Malaria,191,CONFIRMED,ACTIVE
 STATE,Chiapas,Meningitis,24,CONFIRMED,ACTIVE
-STATE,Chiapas,Mumps,178,CONFIRMED,ACTIVE
-STATE,Chiapas,Myiasis,93,CONFIRMED,ACTIVE
+STATE,Chiapas,Mumps,181,CONFIRMED,ACTIVE
+STATE,Chiapas,Myiasis,94,CONFIRMED,ACTIVE
 STATE,Chiapas,Other viral hepatitis,64,CONFIRMED,ACTIVE
-STATE,Chiapas,Parasitic disease,11631,CONFIRMED,ACTIVE
-STATE,Chiapas,Paratyphoid fever,639,CONFIRMED,ACTIVE
+STATE,Chiapas,Parasitic disease,11768,CONFIRMED,ACTIVE
+STATE,Chiapas,Paratyphoid fever,646,CONFIRMED,ACTIVE
 STATE,Chiapas,Pinto disease,4,CONFIRMED,ACTIVE
-STATE,Chiapas,Pinworm infection,530,CONFIRMED,ACTIVE
+STATE,Chiapas,Pinworm infection,537,CONFIRMED,ACTIVE
+STATE,Chiapas,Pneumonia,3846,CONFIRMED,ACTIVE
 STATE,Chiapas,Rocky Mountain spotted fever,1,CONFIRMED,ACTIVE
-STATE,Chiapas,Scabies,2970,CONFIRMED,ACTIVE
+STATE,Chiapas,Scabies,3023,CONFIRMED,ACTIVE
 STATE,Chiapas,Scarlet fever,30,CONFIRMED,ACTIVE
-STATE,Chiapas,Strep throat,14382,CONFIRMED,ACTIVE
-STATE,Chiapas,Syphilis,397,CONFIRMED,ACTIVE
+STATE,Chiapas,Strep throat,14591,CONFIRMED,ACTIVE
+STATE,Chiapas,Syphilis,415,CONFIRMED,ACTIVE
 STATE,Chiapas,Taeniasis,8,CONFIRMED,ACTIVE
 STATE,Chiapas,Tetanus,4,CONFIRMED,ACTIVE
 STATE,Chiapas,Toxoplasmosis,13,CONFIRMED,ACTIVE
 STATE,Chiapas,Trichinosis,4,CONFIRMED,ACTIVE
-STATE,Chiapas,Trichomonas infection,623,CONFIRMED,ACTIVE
-STATE,Chiapas,Tuberculosis,1576,CONFIRMED,ACTIVE
-STATE,Chiapas,Typhoid fever,314,CONFIRMED,ACTIVE
-STATE,Chiapas,Urethritis,421,CONFIRMED,ACTIVE
-STATE,Chiapas,Vaginal yeast infection,5296,CONFIRMED,ACTIVE
-STATE,Chiapas,Vaginitis,658,CONFIRMED,ACTIVE
-STATE,Chiapas,Viral exanthem,458,CONFIRMED,ACTIVE
+STATE,Chiapas,Trichomonas infection,629,CONFIRMED,ACTIVE
+STATE,Chiapas,Tuberculosis,1595,CONFIRMED,ACTIVE
+STATE,Chiapas,Typhoid fever,315,CONFIRMED,ACTIVE
+STATE,Chiapas,Urethritis,818,CONFIRMED,ACTIVE
+STATE,Chiapas,Vaginal yeast infection,5361,CONFIRMED,ACTIVE
+STATE,Chiapas,Vaginitis,942,CONFIRMED,ACTIVE
+STATE,Chiapas,Viral exanthem,465,CONFIRMED,ACTIVE
 STATE,Chiapas,Whooping cough,84,CONFIRMED,ACTIVE
-STATE,Chihuahua,Acute otitis media,17436,CONFIRMED,ACTIVE
+STATE,Chihuahua,Acute otitis media,17718,CONFIRMED,ACTIVE
 STATE,Chihuahua,Brucellosis,7,CONFIRMED,ACTIVE
 STATE,Chihuahua,COVID-19,47,CONFIRMED,ACTIVE
 STATE,Chihuahua,Chagas disease,3,CONFIRMED,ACTIVE
-STATE,Chihuahua,Chancroid,30,CONFIRMED,ACTIVE
-STATE,Chihuahua,Chickenpox,1581,CONFIRMED,ACTIVE
+STATE,Chihuahua,Chancroid,31,CONFIRMED,ACTIVE
+STATE,Chihuahua,Chickenpox,1597,CONFIRMED,ACTIVE
+STATE,Chihuahua,Common cold,377503,CONFIRMED,ACTIVE
+STATE,Chihuahua,Conjunctivitis,23689,CONFIRMED,ACTIVE
+STATE,Chihuahua,Conjunctivitis due to virus,3,CONFIRMED,ACTIVE
 STATE,Chihuahua,Cysticercosis,9,CONFIRMED,ACTIVE
 STATE,Chihuahua,Dengue fever,46,CONFIRMED,ACTIVE
 STATE,Chihuahua,Erysipelas,36,CONFIRMED,ACTIVE
-STATE,Chihuahua,Genital herpes,262,CONFIRMED,ACTIVE
-STATE,Chihuahua,Gonorrhea,178,CONFIRMED,ACTIVE
-STATE,Chihuahua,HIV/AIDS,718,CONFIRMED,ACTIVE
-STATE,Chihuahua,HPV,546,CONFIRMED,ACTIVE
+STATE,Chihuahua,Genital herpes,268,CONFIRMED,ACTIVE
+STATE,Chihuahua,Gonorrhea,179,CONFIRMED,ACTIVE
+STATE,Chihuahua,HIV/AIDS,729,CONFIRMED,ACTIVE
+STATE,Chihuahua,HPV,561,CONFIRMED,ACTIVE
+STATE,Chihuahua,Healthcare-associated infection,1585,CONFIRMED,ACTIVE
 STATE,Chihuahua,Hepatitis A,52,CONFIRMED,ACTIVE
 STATE,Chihuahua,Hepatitis B,6,CONFIRMED,ACTIVE
-STATE,Chihuahua,Hepatitis C,336,CONFIRMED,ACTIVE
-STATE,Chihuahua,Infectious gastroenteritis,231387,CONFIRMED,ACTIVE
-STATE,Chihuahua,Influenza,66,CONFIRMED,ACTIVE
+STATE,Chihuahua,Hepatitis C,340,CONFIRMED,ACTIVE
+STATE,Chihuahua,Infectious gastroenteritis,234169,CONFIRMED,ACTIVE
+STATE,Chihuahua,Influenza,67,CONFIRMED,ACTIVE
 STATE,Chihuahua,Lymphogranuloma venereum,8,CONFIRMED,ACTIVE
-STATE,Chihuahua,Meningitis,62,CONFIRMED,ACTIVE
+STATE,Chihuahua,Meningitis,63,CONFIRMED,ACTIVE
 STATE,Chihuahua,Mpox,1,CONFIRMED,ACTIVE
-STATE,Chihuahua,Mumps,178,CONFIRMED,ACTIVE
+STATE,Chihuahua,Mumps,182,CONFIRMED,ACTIVE
 STATE,Chihuahua,Myiasis,3,CONFIRMED,ACTIVE
-STATE,Chihuahua,Other viral hepatitis,73,CONFIRMED,ACTIVE
-STATE,Chihuahua,Parasitic disease,565,CONFIRMED,ACTIVE
+STATE,Chihuahua,Other viral hepatitis,74,CONFIRMED,ACTIVE
+STATE,Chihuahua,Parasitic disease,573,CONFIRMED,ACTIVE
 STATE,Chihuahua,Paratyphoid fever,45,CONFIRMED,ACTIVE
 STATE,Chihuahua,Pinto disease,3,CONFIRMED,ACTIVE
 STATE,Chihuahua,Pinworm infection,44,CONFIRMED,ACTIVE
-STATE,Chihuahua,Pneumonia,2,CONFIRMED,ACTIVE
+STATE,Chihuahua,Pneumonia,10058,CONFIRMED,ACTIVE
 STATE,Chihuahua,Rocky Mountain spotted fever,158,CONFIRMED,ACTIVE
-STATE,Chihuahua,Scabies,261,CONFIRMED,ACTIVE
+STATE,Chihuahua,Scabies,264,CONFIRMED,ACTIVE
 STATE,Chihuahua,Scarlet fever,51,CONFIRMED,ACTIVE
-STATE,Chihuahua,Strep throat,10431,CONFIRMED,ACTIVE
-STATE,Chihuahua,Syphilis,922,CONFIRMED,ACTIVE
+STATE,Chihuahua,Strep throat,10619,CONFIRMED,ACTIVE
+STATE,Chihuahua,Syphilis,944,CONFIRMED,ACTIVE
 STATE,Chihuahua,Taeniasis,13,CONFIRMED,ACTIVE
 STATE,Chihuahua,Toxoplasmosis,2,CONFIRMED,ACTIVE
-STATE,Chihuahua,Trichomonas infection,386,CONFIRMED,ACTIVE
+STATE,Chihuahua,Trichomonas infection,393,CONFIRMED,ACTIVE
 STATE,Chihuahua,Tuberculosis,708,CONFIRMED,ACTIVE
-STATE,Chihuahua,Typhoid fever,101,CONFIRMED,ACTIVE
-STATE,Chihuahua,Urethritis,100528,CONFIRMED,ACTIVE
-STATE,Chihuahua,Vaginal yeast infection,3382,CONFIRMED,ACTIVE
-STATE,Chihuahua,Vaginitis,546,CONFIRMED,ACTIVE
-STATE,Chihuahua,Viral exanthem,558,CONFIRMED,ACTIVE
-STATE,Chihuahua,Whooping cough,207,CONFIRMED,ACTIVE
-STATE,Ciudad de México,Acute otitis media,31774,CONFIRMED,ACTIVE
+STATE,Chihuahua,Typhoid fever,103,CONFIRMED,ACTIVE
+STATE,Chihuahua,Urethritis,102142,CONFIRMED,ACTIVE
+STATE,Chihuahua,Vaginal yeast infection,3429,CONFIRMED,ACTIVE
+STATE,Chihuahua,Vaginitis,787,CONFIRMED,ACTIVE
+STATE,Chihuahua,Viral exanthem,562,CONFIRMED,ACTIVE
+STATE,Chihuahua,Whooping cough,209,CONFIRMED,ACTIVE
+STATE,Ciudad de México,Acute otitis media,32478,CONFIRMED,ACTIVE
 STATE,Ciudad de México,Brucellosis,54,CONFIRMED,ACTIVE
-STATE,Ciudad de México,COVID-19,833,CONFIRMED,ACTIVE
-STATE,Ciudad de México,Chancroid,18,CONFIRMED,ACTIVE
-STATE,Ciudad de México,Chickenpox,3754,CONFIRMED,ACTIVE
+STATE,Ciudad de México,COVID-19,503,CONFIRMED,ACTIVE
+STATE,Ciudad de México,Chancroid,19,CONFIRMED,ACTIVE
+STATE,Ciudad de México,Chickenpox,3849,CONFIRMED,ACTIVE
+STATE,Ciudad de México,Common cold,1052141,CONFIRMED,ACTIVE
+STATE,Ciudad de México,Conjunctivitis,81144,CONFIRMED,ACTIVE
 STATE,Ciudad de México,Conjunctivitis due to virus,20,CONFIRMED,ACTIVE
 STATE,Ciudad de México,Cysticercosis,1,CONFIRMED,ACTIVE
-STATE,Ciudad de México,Erysipelas,209,CONFIRMED,ACTIVE
-STATE,Ciudad de México,Genital herpes,701,CONFIRMED,ACTIVE
-STATE,Ciudad de México,Gonorrhea,509,CONFIRMED,ACTIVE
-STATE,Ciudad de México,HIV/AIDS,1219,CONFIRMED,ACTIVE
-STATE,Ciudad de México,HPV,5713,CONFIRMED,ACTIVE
-STATE,Ciudad de México,Hepatitis A,365,CONFIRMED,ACTIVE
-STATE,Ciudad de México,Hepatitis B,78,CONFIRMED,ACTIVE
-STATE,Ciudad de México,Hepatitis C,589,CONFIRMED,ACTIVE
-STATE,Ciudad de México,Infectious gastroenteritis,667876,CONFIRMED,ACTIVE
-STATE,Ciudad de México,Influenza,1303,CONFIRMED,ACTIVE
+STATE,Ciudad de México,Erysipelas,214,CONFIRMED,ACTIVE
+STATE,Ciudad de México,Genital herpes,715,CONFIRMED,ACTIVE
+STATE,Ciudad de México,Gonorrhea,14271,CONFIRMED,ACTIVE
+STATE,Ciudad de México,HIV/AIDS,1240,CONFIRMED,ACTIVE
+STATE,Ciudad de México,HPV,5781,CONFIRMED,ACTIVE
+STATE,Ciudad de México,Healthcare-associated infection,17226,CONFIRMED,ACTIVE
+STATE,Ciudad de México,Hepatitis A,370,CONFIRMED,ACTIVE
+STATE,Ciudad de México,Hepatitis B,80,CONFIRMED,ACTIVE
+STATE,Ciudad de México,Hepatitis C,601,CONFIRMED,ACTIVE
+STATE,Ciudad de México,Infectious gastroenteritis,679982,CONFIRMED,ACTIVE
+STATE,Ciudad de México,Influenza,1373,CONFIRMED,ACTIVE
 STATE,Ciudad de México,Leishmaniasis,3,CONFIRMED,ACTIVE
 STATE,Ciudad de México,Leprosy,1,CONFIRMED,ACTIVE
 STATE,Ciudad de México,Leptospirosis,24,CONFIRMED,ACTIVE
-STATE,Ciudad de México,Lymphogranuloma venereum,171,CONFIRMED,ACTIVE
-STATE,Ciudad de México,Meningitis,179,CONFIRMED,ACTIVE
-STATE,Ciudad de México,Mpox,37,CONFIRMED,ACTIVE
-STATE,Ciudad de México,Mumps,242,CONFIRMED,ACTIVE
+STATE,Ciudad de México,Lymphogranuloma venereum,175,CONFIRMED,ACTIVE
+STATE,Ciudad de México,Meningitis,187,CONFIRMED,ACTIVE
+STATE,Ciudad de México,Mpox,39,CONFIRMED,ACTIVE
+STATE,Ciudad de México,Mumps,245,CONFIRMED,ACTIVE
 STATE,Ciudad de México,Myiasis,20,CONFIRMED,ACTIVE
-STATE,Ciudad de México,Other viral hepatitis,132,CONFIRMED,ACTIVE
-STATE,Ciudad de México,Parasitic disease,2563,CONFIRMED,ACTIVE
+STATE,Ciudad de México,Other viral hepatitis,141,CONFIRMED,ACTIVE
+STATE,Ciudad de México,Parasitic disease,2604,CONFIRMED,ACTIVE
 STATE,Ciudad de México,Paratyphoid fever,10,CONFIRMED,ACTIVE
-STATE,Ciudad de México,Pinto disease,45,CONFIRMED,ACTIVE
+STATE,Ciudad de México,Pinto disease,14,CONFIRMED,ACTIVE
 STATE,Ciudad de México,Pinworm infection,96,CONFIRMED,ACTIVE
-STATE,Ciudad de México,Pneumonia,60,CONFIRMED,ACTIVE
-STATE,Ciudad de México,Scabies,418,CONFIRMED,ACTIVE
-STATE,Ciudad de México,Scarlet fever,168,CONFIRMED,ACTIVE
-STATE,Ciudad de México,Strep throat,7721,CONFIRMED,ACTIVE
-STATE,Ciudad de México,Syphilis,286,CONFIRMED,ACTIVE
+STATE,Ciudad de México,Pneumonia,22716,CONFIRMED,ACTIVE
+STATE,Ciudad de México,Scabies,427,CONFIRMED,ACTIVE
+STATE,Ciudad de México,Scarlet fever,171,CONFIRMED,ACTIVE
+STATE,Ciudad de México,Strep throat,8015,CONFIRMED,ACTIVE
+STATE,Ciudad de México,Syphilis,339,CONFIRMED,ACTIVE
 STATE,Ciudad de México,Toxoplasmosis,7,CONFIRMED,ACTIVE
 STATE,Ciudad de México,Trichinosis,3,CONFIRMED,ACTIVE
-STATE,Ciudad de México,Trichomonas infection,47,CONFIRMED,ACTIVE
-STATE,Ciudad de México,Tuberculosis,672,CONFIRMED,ACTIVE
+STATE,Ciudad de México,Trichomonas infection,51,CONFIRMED,ACTIVE
+STATE,Ciudad de México,Tuberculosis,680,CONFIRMED,ACTIVE
 STATE,Ciudad de México,Typhoid fever,15,CONFIRMED,ACTIVE
-STATE,Ciudad de México,Urethritis,290685,CONFIRMED,ACTIVE
-STATE,Ciudad de México,Vaginal yeast infection,460,CONFIRMED,ACTIVE
-STATE,Ciudad de México,Vaginitis,944,CONFIRMED,ACTIVE
-STATE,Ciudad de México,Viral exanthem,1668,CONFIRMED,ACTIVE
+STATE,Ciudad de México,Urethritis,296595,CONFIRMED,ACTIVE
+STATE,Ciudad de México,Vaginal yeast infection,466,CONFIRMED,ACTIVE
+STATE,Ciudad de México,Vaginitis,62,CONFIRMED,ACTIVE
+STATE,Ciudad de México,Viral exanthem,1673,CONFIRMED,ACTIVE
 STATE,Ciudad de México,Whooping cough,84,CONFIRMED,ACTIVE
-STATE,Coahuila,Acute otitis media,9802,CONFIRMED,ACTIVE
-STATE,Coahuila,Brucellosis,40,CONFIRMED,ACTIVE
+STATE,Coahuila,Acute otitis media,10024,CONFIRMED,ACTIVE
+STATE,Coahuila,Brucellosis,41,CONFIRMED,ACTIVE
 STATE,Coahuila,COVID-19,33,CONFIRMED,ACTIVE
-STATE,Coahuila,Chagas disease,3,CONFIRMED,ACTIVE
-STATE,Coahuila,Chancroid,15,CONFIRMED,ACTIVE
-STATE,Coahuila,Chickenpox,1619,CONFIRMED,ACTIVE
+STATE,Coahuila,Chagas disease,2,CONFIRMED,ACTIVE
+STATE,Coahuila,Chancroid,16,CONFIRMED,ACTIVE
+STATE,Coahuila,Chickenpox,1651,CONFIRMED,ACTIVE
+STATE,Coahuila,Common cold,326427,CONFIRMED,ACTIVE
+STATE,Coahuila,Conjunctivitis,16333,CONFIRMED,ACTIVE
 STATE,Coahuila,Cysticercosis,2,CONFIRMED,ACTIVE
 STATE,Coahuila,Dengue Severe,1,CONFIRMED,ACTIVE
 STATE,Coahuila,Dengue fever,77,CONFIRMED,ACTIVE
-STATE,Coahuila,Erysipelas,86,CONFIRMED,ACTIVE
-STATE,Coahuila,Genital herpes,109,CONFIRMED,ACTIVE
-STATE,Coahuila,Gonorrhea,151,CONFIRMED,ACTIVE
-STATE,Coahuila,HIV/AIDS,465,CONFIRMED,ACTIVE
-STATE,Coahuila,HPV,125,CONFIRMED,ACTIVE
-STATE,Coahuila,Hepatitis A,43,CONFIRMED,ACTIVE
-STATE,Coahuila,Hepatitis B,10,CONFIRMED,ACTIVE
-STATE,Coahuila,Hepatitis C,319,CONFIRMED,ACTIVE
-STATE,Coahuila,Infectious gastroenteritis,207532,CONFIRMED,ACTIVE
-STATE,Coahuila,Influenza,199,CONFIRMED,ACTIVE
+STATE,Coahuila,Erysipelas,87,CONFIRMED,ACTIVE
+STATE,Coahuila,Genital herpes,113,CONFIRMED,ACTIVE
+STATE,Coahuila,Gonorrhea,152,CONFIRMED,ACTIVE
+STATE,Coahuila,HIV/AIDS,473,CONFIRMED,ACTIVE
+STATE,Coahuila,HPV,126,CONFIRMED,ACTIVE
+STATE,Coahuila,Healthcare-associated infection,2594,CONFIRMED,ACTIVE
+STATE,Coahuila,Hepatitis A,46,CONFIRMED,ACTIVE
+STATE,Coahuila,Hepatitis B,13,CONFIRMED,ACTIVE
+STATE,Coahuila,Hepatitis C,324,CONFIRMED,ACTIVE
+STATE,Coahuila,Infectious gastroenteritis,211140,CONFIRMED,ACTIVE
+STATE,Coahuila,Influenza,202,CONFIRMED,ACTIVE
 STATE,Coahuila,Leptospirosis,3,CONFIRMED,ACTIVE
 STATE,Coahuila,Lymphogranuloma venereum,5,CONFIRMED,ACTIVE
 STATE,Coahuila,Meningitis,16,CONFIRMED,ACTIVE
 STATE,Coahuila,Mpox,1,CONFIRMED,ACTIVE
-STATE,Coahuila,Mumps,185,CONFIRMED,ACTIVE
+STATE,Coahuila,Mumps,188,CONFIRMED,ACTIVE
 STATE,Coahuila,Myiasis,10,CONFIRMED,ACTIVE
-STATE,Coahuila,Other viral hepatitis,41,CONFIRMED,ACTIVE
-STATE,Coahuila,Parasitic disease,348,CONFIRMED,ACTIVE
-STATE,Coahuila,Paratyphoid fever,44,CONFIRMED,ACTIVE
+STATE,Coahuila,Other viral hepatitis,42,CONFIRMED,ACTIVE
+STATE,Coahuila,Parasitic disease,353,CONFIRMED,ACTIVE
+STATE,Coahuila,Paratyphoid fever,45,CONFIRMED,ACTIVE
 STATE,Coahuila,Pinworm infection,9,CONFIRMED,ACTIVE
-STATE,Coahuila,Rocky Mountain spotted fever,76,CONFIRMED,ACTIVE
-STATE,Coahuila,Scabies,410,CONFIRMED,ACTIVE
-STATE,Coahuila,Scarlet fever,49,CONFIRMED,ACTIVE
-STATE,Coahuila,Strep throat,12579,CONFIRMED,ACTIVE
-STATE,Coahuila,Syphilis,1185,CONFIRMED,ACTIVE
+STATE,Coahuila,Pneumonia,3349,CONFIRMED,ACTIVE
+STATE,Coahuila,Rocky Mountain spotted fever,79,CONFIRMED,ACTIVE
+STATE,Coahuila,Scabies,417,CONFIRMED,ACTIVE
+STATE,Coahuila,Scarlet fever,50,CONFIRMED,ACTIVE
+STATE,Coahuila,Strep throat,12728,CONFIRMED,ACTIVE
+STATE,Coahuila,Syphilis,1203,CONFIRMED,ACTIVE
 STATE,Coahuila,Toxoplasmosis,1,CONFIRMED,ACTIVE
-STATE,Coahuila,Trichomonas infection,546,CONFIRMED,ACTIVE
+STATE,Coahuila,Trichomonas infection,554,CONFIRMED,ACTIVE
 STATE,Coahuila,Tuberculosis,537,CONFIRMED,ACTIVE
-STATE,Coahuila,Typhoid fever,278,CONFIRMED,ACTIVE
-STATE,Coahuila,Urethritis,1016,CONFIRMED,ACTIVE
-STATE,Coahuila,Vaginal yeast infection,1352,CONFIRMED,ACTIVE
-STATE,Coahuila,Vaginitis,347,CONFIRMED,ACTIVE
-STATE,Coahuila,Viral exanthem,455,CONFIRMED,ACTIVE
-STATE,Coahuila,Whooping cough,67,CONFIRMED,ACTIVE
-STATE,Colima,Acute otitis media,5593,CONFIRMED,ACTIVE
-STATE,Colima,Brucellosis,21,CONFIRMED,ACTIVE
+STATE,Coahuila,Typhoid fever,281,CONFIRMED,ACTIVE
+STATE,Coahuila,Urethritis,94,CONFIRMED,ACTIVE
+STATE,Coahuila,Vaginal yeast infection,1353,CONFIRMED,ACTIVE
+STATE,Coahuila,Vaginitis,533,CONFIRMED,ACTIVE
+STATE,Coahuila,Viral exanthem,456,CONFIRMED,ACTIVE
+STATE,Coahuila,Whooping cough,68,CONFIRMED,ACTIVE
+STATE,Colima,Acute otitis media,5722,CONFIRMED,ACTIVE
+STATE,Colima,Brucellosis,20,CONFIRMED,ACTIVE
 STATE,Colima,COVID-19,18,CONFIRMED,ACTIVE
 STATE,Colima,Chagas disease,3,CONFIRMED,ACTIVE
 STATE,Colima,Chancroid,3,CONFIRMED,ACTIVE
-STATE,Colima,Chickenpox,356,CONFIRMED,ACTIVE
+STATE,Colima,Chickenpox,360,CONFIRMED,ACTIVE
+STATE,Colima,Common cold,104742,CONFIRMED,ACTIVE
+STATE,Colima,Conjunctivitis,4660,CONFIRMED,ACTIVE
 STATE,Colima,Conjunctivitis due to virus,9,CONFIRMED,ACTIVE
 STATE,Colima,Cysticercosis,5,CONFIRMED,ACTIVE
 STATE,Colima,Dengue Severe,1,CONFIRMED,ACTIVE
-STATE,Colima,Dengue fever,5,CONFIRMED,ACTIVE
-STATE,Colima,Erysipelas,101,CONFIRMED,ACTIVE
+STATE,Colima,Dengue fever,7,CONFIRMED,ACTIVE
+STATE,Colima,Erysipelas,103,CONFIRMED,ACTIVE
 STATE,Colima,Genital herpes,79,CONFIRMED,ACTIVE
 STATE,Colima,Gonorrhea,38,CONFIRMED,ACTIVE
-STATE,Colima,HIV/AIDS,160,CONFIRMED,ACTIVE
-STATE,Colima,HPV,73,CONFIRMED,ACTIVE
+STATE,Colima,HIV/AIDS,163,CONFIRMED,ACTIVE
+STATE,Colima,HPV,74,CONFIRMED,ACTIVE
+STATE,Colima,Healthcare-associated infection,976,CONFIRMED,ACTIVE
 STATE,Colima,Hepatitis A,13,CONFIRMED,ACTIVE
 STATE,Colima,Hepatitis B,3,CONFIRMED,ACTIVE
-STATE,Colima,Hepatitis C,42,CONFIRMED,ACTIVE
-STATE,Colima,Infectious gastroenteritis,45427,CONFIRMED,ACTIVE
-STATE,Colima,Influenza,99,CONFIRMED,ACTIVE
+STATE,Colima,Hepatitis C,44,CONFIRMED,ACTIVE
+STATE,Colima,Infectious gastroenteritis,46324,CONFIRMED,ACTIVE
+STATE,Colima,Influenza,118,CONFIRMED,ACTIVE
 STATE,Colima,Leprosy,6,CONFIRMED,ACTIVE
 STATE,Colima,Leptospirosis,3,CONFIRMED,ACTIVE
 STATE,Colima,Lymphogranuloma venereum,3,CONFIRMED,ACTIVE
@@ -386,38 +416,42 @@ STATE,Colima,Meningitis,17,CONFIRMED,ACTIVE
 STATE,Colima,Mumps,11,CONFIRMED,ACTIVE
 STATE,Colima,Myiasis,24,CONFIRMED,ACTIVE
 STATE,Colima,Other viral hepatitis,22,CONFIRMED,ACTIVE
-STATE,Colima,Parasitic disease,1293,CONFIRMED,ACTIVE
+STATE,Colima,Parasitic disease,1319,CONFIRMED,ACTIVE
 STATE,Colima,Paratyphoid fever,8,CONFIRMED,ACTIVE
-STATE,Colima,Pinworm infection,149,CONFIRMED,ACTIVE
-STATE,Colima,Scabies,423,CONFIRMED,ACTIVE
+STATE,Colima,Pinworm infection,150,CONFIRMED,ACTIVE
+STATE,Colima,Pneumonia,904,CONFIRMED,ACTIVE
+STATE,Colima,Scabies,439,CONFIRMED,ACTIVE
 STATE,Colima,Scarlet fever,4,CONFIRMED,ACTIVE
-STATE,Colima,Strep throat,2462,CONFIRMED,ACTIVE
-STATE,Colima,Syphilis,586,CONFIRMED,ACTIVE
+STATE,Colima,Strep throat,2502,CONFIRMED,ACTIVE
+STATE,Colima,Syphilis,600,CONFIRMED,ACTIVE
 STATE,Colima,Taeniasis,2,CONFIRMED,ACTIVE
 STATE,Colima,Tetanus,1,CONFIRMED,ACTIVE
-STATE,Colima,Trichomonas infection,79,CONFIRMED,ACTIVE
+STATE,Colima,Trichomonas infection,80,CONFIRMED,ACTIVE
 STATE,Colima,Tuberculosis,202,CONFIRMED,ACTIVE
 STATE,Colima,Typhoid fever,10,CONFIRMED,ACTIVE
-STATE,Colima,Urethritis,21501,CONFIRMED,ACTIVE
-STATE,Colima,Vaginal yeast infection,428,CONFIRMED,ACTIVE
-STATE,Colima,Vaginitis,349,CONFIRMED,ACTIVE
-STATE,Colima,Viral exanthem,297,CONFIRMED,ACTIVE
+STATE,Colima,Urethritis,21914,CONFIRMED,ACTIVE
+STATE,Colima,Vaginal yeast infection,433,CONFIRMED,ACTIVE
+STATE,Colima,Vaginitis,428,CONFIRMED,ACTIVE
+STATE,Colima,Viral exanthem,298,CONFIRMED,ACTIVE
 STATE,Colima,Whooping cough,14,CONFIRMED,ACTIVE
-STATE,Durango,Acute otitis media,6950,CONFIRMED,ACTIVE
-STATE,Durango,Brucellosis,18,CONFIRMED,ACTIVE
+STATE,Durango,Acute otitis media,7064,CONFIRMED,ACTIVE
+STATE,Durango,Brucellosis,19,CONFIRMED,ACTIVE
 STATE,Durango,COVID-19,18,CONFIRMED,ACTIVE
 STATE,Durango,Chancroid,2,CONFIRMED,ACTIVE
-STATE,Durango,Chickenpox,754,CONFIRMED,ACTIVE
+STATE,Durango,Chickenpox,775,CONFIRMED,ACTIVE
+STATE,Durango,Common cold,204638,CONFIRMED,ACTIVE
+STATE,Durango,Conjunctivitis,9497,CONFIRMED,ACTIVE
 STATE,Durango,Dengue fever,12,CONFIRMED,ACTIVE
 STATE,Durango,Erysipelas,6,CONFIRMED,ACTIVE
-STATE,Durango,Genital herpes,36,CONFIRMED,ACTIVE
-STATE,Durango,Gonorrhea,24,CONFIRMED,ACTIVE
+STATE,Durango,Genital herpes,37,CONFIRMED,ACTIVE
+STATE,Durango,Gonorrhea,25,CONFIRMED,ACTIVE
 STATE,Durango,HIV/AIDS,83,CONFIRMED,ACTIVE
-STATE,Durango,HPV,48,CONFIRMED,ACTIVE
+STATE,Durango,HPV,49,CONFIRMED,ACTIVE
+STATE,Durango,Healthcare-associated infection,328,CONFIRMED,ACTIVE
 STATE,Durango,Hepatitis A,49,CONFIRMED,ACTIVE
 STATE,Durango,Hepatitis B,5,CONFIRMED,ACTIVE
 STATE,Durango,Hepatitis C,63,CONFIRMED,ACTIVE
-STATE,Durango,Infectious gastroenteritis,111662,CONFIRMED,ACTIVE
+STATE,Durango,Infectious gastroenteritis,113477,CONFIRMED,ACTIVE
 STATE,Durango,Influenza,59,CONFIRMED,ACTIVE
 STATE,Durango,Leptospirosis,1,CONFIRMED,ACTIVE
 STATE,Durango,Lymphogranuloma venereum,1,CONFIRMED,ACTIVE
@@ -425,1010 +459,1084 @@ STATE,Durango,Meningitis,7,CONFIRMED,ACTIVE
 STATE,Durango,Mumps,33,CONFIRMED,ACTIVE
 STATE,Durango,Myiasis,3,CONFIRMED,ACTIVE
 STATE,Durango,Other viral hepatitis,13,CONFIRMED,ACTIVE
-STATE,Durango,Parasitic disease,292,CONFIRMED,ACTIVE
+STATE,Durango,Parasitic disease,296,CONFIRMED,ACTIVE
 STATE,Durango,Paratyphoid fever,3,CONFIRMED,ACTIVE
-STATE,Durango,Pinworm infection,51,CONFIRMED,ACTIVE
+STATE,Durango,Pinworm infection,52,CONFIRMED,ACTIVE
+STATE,Durango,Pneumonia,1760,CONFIRMED,ACTIVE
 STATE,Durango,Rocky Mountain spotted fever,8,CONFIRMED,ACTIVE
-STATE,Durango,Scabies,68,CONFIRMED,ACTIVE
+STATE,Durango,Scabies,70,CONFIRMED,ACTIVE
 STATE,Durango,Scarlet fever,11,CONFIRMED,ACTIVE
 STATE,Durango,Strep throat,28,CONFIRMED,ACTIVE
-STATE,Durango,Syphilis,166,CONFIRMED,ACTIVE
+STATE,Durango,Syphilis,167,CONFIRMED,ACTIVE
 STATE,Durango,Taeniasis,1,CONFIRMED,ACTIVE
 STATE,Durango,Toxoplasmosis,1,CONFIRMED,ACTIVE
-STATE,Durango,Trichomonas infection,340,CONFIRMED,ACTIVE
+STATE,Durango,Trichomonas infection,346,CONFIRMED,ACTIVE
 STATE,Durango,Tuberculosis,216,CONFIRMED,ACTIVE
 STATE,Durango,Typhoid fever,2,CONFIRMED,ACTIVE
-STATE,Durango,Urethritis,45149,CONFIRMED,ACTIVE
-STATE,Durango,Vaginal yeast infection,1305,CONFIRMED,ACTIVE
-STATE,Durango,Vaginitis,549,CONFIRMED,ACTIVE
-STATE,Durango,Viral exanthem,1126,CONFIRMED,ACTIVE
+STATE,Durango,Urethritis,45956,CONFIRMED,ACTIVE
+STATE,Durango,Vaginal yeast infection,1330,CONFIRMED,ACTIVE
+STATE,Durango,Vaginitis,660,CONFIRMED,ACTIVE
+STATE,Durango,Viral exanthem,1127,CONFIRMED,ACTIVE
 STATE,Durango,Whooping cough,9,CONFIRMED,ACTIVE
-STATE,Guanajuato,Acute otitis media,22735,CONFIRMED,ACTIVE
-STATE,Guanajuato,Brucellosis,60,CONFIRMED,ACTIVE
-STATE,Guanajuato,COVID-19,70,CONFIRMED,ACTIVE
+STATE,Guanajuato,Acute otitis media,23220,CONFIRMED,ACTIVE
+STATE,Guanajuato,Brucellosis,61,CONFIRMED,ACTIVE
+STATE,Guanajuato,COVID-19,71,CONFIRMED,ACTIVE
 STATE,Guanajuato,Chagas disease,22,CONFIRMED,ACTIVE
 STATE,Guanajuato,Chancroid,9,CONFIRMED,ACTIVE
-STATE,Guanajuato,Chickenpox,2244,CONFIRMED,ACTIVE
+STATE,Guanajuato,Chickenpox,2279,CONFIRMED,ACTIVE
+STATE,Guanajuato,Common cold,606889,CONFIRMED,ACTIVE
+STATE,Guanajuato,Conjunctivitis,27905,CONFIRMED,ACTIVE
 STATE,Guanajuato,Conjunctivitis due to virus,8,CONFIRMED,ACTIVE
 STATE,Guanajuato,Cysticercosis,4,CONFIRMED,ACTIVE
 STATE,Guanajuato,Dengue Severe,13,CONFIRMED,ACTIVE
-STATE,Guanajuato,Dengue fever,244,CONFIRMED,ACTIVE
-STATE,Guanajuato,Erysipelas,29,CONFIRMED,ACTIVE
-STATE,Guanajuato,Genital herpes,108,CONFIRMED,ACTIVE
+STATE,Guanajuato,Dengue fever,252,CONFIRMED,ACTIVE
+STATE,Guanajuato,Erysipelas,30,CONFIRMED,ACTIVE
+STATE,Guanajuato,Genital herpes,114,CONFIRMED,ACTIVE
 STATE,Guanajuato,Gonorrhea,111,CONFIRMED,ACTIVE
-STATE,Guanajuato,HIV/AIDS,639,CONFIRMED,ACTIVE
-STATE,Guanajuato,HPV,1502,CONFIRMED,ACTIVE
-STATE,Guanajuato,Hepatitis A,33,CONFIRMED,ACTIVE
-STATE,Guanajuato,Hepatitis B,13,CONFIRMED,ACTIVE
-STATE,Guanajuato,Hepatitis C,93,CONFIRMED,ACTIVE
-STATE,Guanajuato,Infectious gastroenteritis,287735,CONFIRMED,ACTIVE
-STATE,Guanajuato,Influenza,253,CONFIRMED,ACTIVE
+STATE,Guanajuato,HIV/AIDS,651,CONFIRMED,ACTIVE
+STATE,Guanajuato,HPV,1515,CONFIRMED,ACTIVE
+STATE,Guanajuato,Healthcare-associated infection,6779,CONFIRMED,ACTIVE
+STATE,Guanajuato,Hepatitis A,34,CONFIRMED,ACTIVE
+STATE,Guanajuato,Hepatitis B,14,CONFIRMED,ACTIVE
+STATE,Guanajuato,Hepatitis C,96,CONFIRMED,ACTIVE
+STATE,Guanajuato,Infectious gastroenteritis,146451,CONFIRMED,ACTIVE
+STATE,Guanajuato,Influenza,255,CONFIRMED,ACTIVE
 STATE,Guanajuato,Leprosy,3,CONFIRMED,ACTIVE
 STATE,Guanajuato,Leptospirosis,2,CONFIRMED,ACTIVE
 STATE,Guanajuato,Meningitis,10,CONFIRMED,ACTIVE
-STATE,Guanajuato,Mpox,1,CONFIRMED,ACTIVE
-STATE,Guanajuato,Mumps,64,CONFIRMED,ACTIVE
-STATE,Guanajuato,Myiasis,33,CONFIRMED,ACTIVE
+STATE,Guanajuato,Mpox,2,CONFIRMED,ACTIVE
+STATE,Guanajuato,Mumps,65,CONFIRMED,ACTIVE
+STATE,Guanajuato,Myiasis,35,CONFIRMED,ACTIVE
 STATE,Guanajuato,Other viral hepatitis,26,CONFIRMED,ACTIVE
-STATE,Guanajuato,Parasitic disease,534,CONFIRMED,ACTIVE
+STATE,Guanajuato,Parasitic disease,591,CONFIRMED,ACTIVE
 STATE,Guanajuato,Paratyphoid fever,15,CONFIRMED,ACTIVE
 STATE,Guanajuato,Pinto disease,3,CONFIRMED,ACTIVE
-STATE,Guanajuato,Pinworm infection,30,CONFIRMED,ACTIVE
-STATE,Guanajuato,Pneumonia,21,CONFIRMED,ACTIVE
+STATE,Guanajuato,Pinworm infection,32,CONFIRMED,ACTIVE
+STATE,Guanajuato,Pneumonia,6541,CONFIRMED,ACTIVE
 STATE,Guanajuato,Rocky Mountain spotted fever,1,CONFIRMED,ACTIVE
-STATE,Guanajuato,Scabies,105,CONFIRMED,ACTIVE
-STATE,Guanajuato,Scarlet fever,45,CONFIRMED,ACTIVE
-STATE,Guanajuato,Strep throat,3461,CONFIRMED,ACTIVE
-STATE,Guanajuato,Syphilis,1030,CONFIRMED,ACTIVE
+STATE,Guanajuato,Scabies,107,CONFIRMED,ACTIVE
+STATE,Guanajuato,Scarlet fever,46,CONFIRMED,ACTIVE
+STATE,Guanajuato,Strep throat,3512,CONFIRMED,ACTIVE
+STATE,Guanajuato,Syphilis,1049,CONFIRMED,ACTIVE
 STATE,Guanajuato,Taeniasis,2,CONFIRMED,ACTIVE
 STATE,Guanajuato,Tetanus,2,CONFIRMED,ACTIVE
 STATE,Guanajuato,Toxoplasmosis,1,CONFIRMED,ACTIVE
 STATE,Guanajuato,Trachoma,2,CONFIRMED,ACTIVE
-STATE,Guanajuato,Trichomonas infection,359,CONFIRMED,ACTIVE
-STATE,Guanajuato,Tuberculosis,425,CONFIRMED,ACTIVE
-STATE,Guanajuato,Typhoid fever,78,CONFIRMED,ACTIVE
-STATE,Guanajuato,Urethritis,148202,CONFIRMED,ACTIVE
-STATE,Guanajuato,Vaginal yeast infection,3695,CONFIRMED,ACTIVE
-STATE,Guanajuato,Vaginitis,703,CONFIRMED,ACTIVE
-STATE,Guanajuato,Viral exanthem,500,CONFIRMED,ACTIVE
-STATE,Guanajuato,Whooping cough,173,CONFIRMED,ACTIVE
-STATE,Guerrero,Acute otitis media,19387,CONFIRMED,ACTIVE
+STATE,Guanajuato,Trichomonas infection,373,CONFIRMED,ACTIVE
+STATE,Guanajuato,Tuberculosis,432,CONFIRMED,ACTIVE
+STATE,Guanajuato,Typhoid fever,79,CONFIRMED,ACTIVE
+STATE,Guanajuato,Urethritis,151094,CONFIRMED,ACTIVE
+STATE,Guanajuato,Vaginal yeast infection,3751,CONFIRMED,ACTIVE
+STATE,Guanajuato,Vaginitis,218,CONFIRMED,ACTIVE
+STATE,Guanajuato,Viral exanthem,508,CONFIRMED,ACTIVE
+STATE,Guanajuato,Whooping cough,182,CONFIRMED,ACTIVE
+STATE,Guerrero,Acute otitis media,19788,CONFIRMED,ACTIVE
 STATE,Guerrero,Brucellosis,21,CONFIRMED,ACTIVE
 STATE,Guerrero,COVID-19,27,CONFIRMED,ACTIVE
 STATE,Guerrero,Chagas disease,7,CONFIRMED,ACTIVE
 STATE,Guerrero,Chancroid,14,CONFIRMED,ACTIVE
-STATE,Guerrero,Chickenpox,1058,CONFIRMED,ACTIVE
-STATE,Guerrero,Conjunctivitis due to virus,5,CONFIRMED,ACTIVE
+STATE,Guerrero,Chickenpox,1074,CONFIRMED,ACTIVE
+STATE,Guerrero,Common cold,410246,CONFIRMED,ACTIVE
+STATE,Guerrero,Conjunctivitis,17872,CONFIRMED,ACTIVE
+STATE,Guerrero,Conjunctivitis due to virus,6,CONFIRMED,ACTIVE
 STATE,Guerrero,Cysticercosis,4,CONFIRMED,ACTIVE
-STATE,Guerrero,Dengue fever,40,CONFIRMED,ACTIVE
-STATE,Guerrero,Erysipelas,187,CONFIRMED,ACTIVE
-STATE,Guerrero,Genital herpes,145,CONFIRMED,ACTIVE
-STATE,Guerrero,Gonorrhea,213,CONFIRMED,ACTIVE
+STATE,Guerrero,Dengue fever,41,CONFIRMED,ACTIVE
+STATE,Guerrero,Erysipelas,196,CONFIRMED,ACTIVE
+STATE,Guerrero,Genital herpes,148,CONFIRMED,ACTIVE
+STATE,Guerrero,Gonorrhea,216,CONFIRMED,ACTIVE
 STATE,Guerrero,HIV/AIDS,377,CONFIRMED,ACTIVE
-STATE,Guerrero,HPV,91,CONFIRMED,ACTIVE
-STATE,Guerrero,Hepatitis A,115,CONFIRMED,ACTIVE
+STATE,Guerrero,HPV,93,CONFIRMED,ACTIVE
+STATE,Guerrero,Healthcare-associated infection,1705,CONFIRMED,ACTIVE
+STATE,Guerrero,Hepatitis A,117,CONFIRMED,ACTIVE
 STATE,Guerrero,Hepatitis B,17,CONFIRMED,ACTIVE
 STATE,Guerrero,Hepatitis C,81,CONFIRMED,ACTIVE
-STATE,Guerrero,Infectious gastroenteritis,189124,CONFIRMED,ACTIVE
-STATE,Guerrero,Influenza,145,CONFIRMED,ACTIVE
+STATE,Guerrero,Infectious gastroenteritis,191231,CONFIRMED,ACTIVE
+STATE,Guerrero,Influenza,149,CONFIRMED,ACTIVE
 STATE,Guerrero,Leishmaniasis,1,CONFIRMED,ACTIVE
 STATE,Guerrero,Leprosy,8,CONFIRMED,ACTIVE
 STATE,Guerrero,Leptospirosis,15,CONFIRMED,ACTIVE
 STATE,Guerrero,Lymphogranuloma venereum,4,CONFIRMED,ACTIVE
 STATE,Guerrero,Meningitis,25,CONFIRMED,ACTIVE
-STATE,Guerrero,Mumps,63,CONFIRMED,ACTIVE
-STATE,Guerrero,Myiasis,59,CONFIRMED,ACTIVE
+STATE,Guerrero,Mumps,64,CONFIRMED,ACTIVE
+STATE,Guerrero,Myiasis,70,CONFIRMED,ACTIVE
 STATE,Guerrero,Other viral hepatitis,36,CONFIRMED,ACTIVE
-STATE,Guerrero,Parasitic disease,9035,CONFIRMED,ACTIVE
-STATE,Guerrero,Paratyphoid fever,84,CONFIRMED,ACTIVE
+STATE,Guerrero,Parasitic disease,9196,CONFIRMED,ACTIVE
+STATE,Guerrero,Paratyphoid fever,85,CONFIRMED,ACTIVE
 STATE,Guerrero,Pinto disease,2,CONFIRMED,ACTIVE
-STATE,Guerrero,Pinworm infection,1585,CONFIRMED,ACTIVE
-STATE,Guerrero,Pneumonia,3,CONFIRMED,ACTIVE
+STATE,Guerrero,Pinworm infection,1610,CONFIRMED,ACTIVE
+STATE,Guerrero,Pneumonia,2639,CONFIRMED,ACTIVE
 STATE,Guerrero,Rocky Mountain spotted fever,2,CONFIRMED,ACTIVE
-STATE,Guerrero,Scabies,1498,CONFIRMED,ACTIVE
-STATE,Guerrero,Scarlet fever,34,CONFIRMED,ACTIVE
-STATE,Guerrero,Strep throat,28786,CONFIRMED,ACTIVE
-STATE,Guerrero,Syphilis,267,CONFIRMED,ACTIVE
-STATE,Guerrero,Taeniasis,22,CONFIRMED,ACTIVE
+STATE,Guerrero,Scabies,1521,CONFIRMED,ACTIVE
+STATE,Guerrero,Scarlet fever,35,CONFIRMED,ACTIVE
+STATE,Guerrero,Strep throat,29401,CONFIRMED,ACTIVE
+STATE,Guerrero,Syphilis,275,CONFIRMED,ACTIVE
+STATE,Guerrero,Taeniasis,21,CONFIRMED,ACTIVE
 STATE,Guerrero,Tetanus,4,CONFIRMED,ACTIVE
-STATE,Guerrero,Toxoplasmosis,3,CONFIRMED,ACTIVE
-STATE,Guerrero,Trichomonas infection,479,CONFIRMED,ACTIVE
+STATE,Guerrero,Toxoplasmosis,4,CONFIRMED,ACTIVE
+STATE,Guerrero,Trichomonas infection,484,CONFIRMED,ACTIVE
 STATE,Guerrero,Tuberculosis,915,CONFIRMED,ACTIVE
-STATE,Guerrero,Typhoid fever,230,CONFIRMED,ACTIVE
-STATE,Guerrero,Urethritis,86837,CONFIRMED,ACTIVE
-STATE,Guerrero,Vaginal yeast infection,4734,CONFIRMED,ACTIVE
-STATE,Guerrero,Vaginitis,749,CONFIRMED,ACTIVE
-STATE,Guerrero,Viral exanthem,336,CONFIRMED,ACTIVE
+STATE,Guerrero,Typhoid fever,231,CONFIRMED,ACTIVE
+STATE,Guerrero,Urethritis,88585,CONFIRMED,ACTIVE
+STATE,Guerrero,Vaginal yeast infection,4819,CONFIRMED,ACTIVE
+STATE,Guerrero,Vaginitis,155,CONFIRMED,ACTIVE
+STATE,Guerrero,Viral exanthem,341,CONFIRMED,ACTIVE
 STATE,Guerrero,Whooping cough,26,CONFIRMED,ACTIVE
-STATE,Hidalgo,Acute otitis media,15623,CONFIRMED,ACTIVE
+STATE,Hidalgo,Acute otitis media,15928,CONFIRMED,ACTIVE
 STATE,Hidalgo,Brucellosis,3,CONFIRMED,ACTIVE
-STATE,Hidalgo,COVID-19,210,CONFIRMED,ACTIVE
-STATE,Hidalgo,Chagas disease,40,CONFIRMED,ACTIVE
+STATE,Hidalgo,COVID-19,211,CONFIRMED,ACTIVE
+STATE,Hidalgo,Chagas disease,41,CONFIRMED,ACTIVE
 STATE,Hidalgo,Chancroid,7,CONFIRMED,ACTIVE
-STATE,Hidalgo,Chickenpox,1361,CONFIRMED,ACTIVE
+STATE,Hidalgo,Chickenpox,1409,CONFIRMED,ACTIVE
+STATE,Hidalgo,Common cold,434958,CONFIRMED,ACTIVE
+STATE,Hidalgo,Conjunctivitis,21073,CONFIRMED,ACTIVE
 STATE,Hidalgo,Cysticercosis,2,CONFIRMED,ACTIVE
-STATE,Hidalgo,Dengue fever,67,CONFIRMED,ACTIVE
+STATE,Hidalgo,Dengue fever,69,CONFIRMED,ACTIVE
 STATE,Hidalgo,Erysipelas,53,CONFIRMED,ACTIVE
-STATE,Hidalgo,Genital herpes,81,CONFIRMED,ACTIVE
+STATE,Hidalgo,Genital herpes,85,CONFIRMED,ACTIVE
 STATE,Hidalgo,Gonorrhea,33,CONFIRMED,ACTIVE
-STATE,Hidalgo,HIV/AIDS,380,CONFIRMED,ACTIVE
-STATE,Hidalgo,HPV,795,CONFIRMED,ACTIVE
-STATE,Hidalgo,Hepatitis A,71,CONFIRMED,ACTIVE
+STATE,Hidalgo,HIV/AIDS,383,CONFIRMED,ACTIVE
+STATE,Hidalgo,HPV,807,CONFIRMED,ACTIVE
+STATE,Hidalgo,Healthcare-associated infection,1326,CONFIRMED,ACTIVE
+STATE,Hidalgo,Hepatitis A,74,CONFIRMED,ACTIVE
 STATE,Hidalgo,Hepatitis B,8,CONFIRMED,ACTIVE
-STATE,Hidalgo,Hepatitis C,39,CONFIRMED,ACTIVE
-STATE,Hidalgo,Infectious gastroenteritis,121944,CONFIRMED,ACTIVE
-STATE,Hidalgo,Influenza,378,CONFIRMED,ACTIVE
+STATE,Hidalgo,Hepatitis C,37,CONFIRMED,ACTIVE
+STATE,Hidalgo,Infectious gastroenteritis,123764,CONFIRMED,ACTIVE
+STATE,Hidalgo,Influenza,389,CONFIRMED,ACTIVE
 STATE,Hidalgo,Leptospirosis,3,CONFIRMED,ACTIVE
 STATE,Hidalgo,Lymphogranuloma venereum,4,CONFIRMED,ACTIVE
 STATE,Hidalgo,Meningitis,17,CONFIRMED,ACTIVE
-STATE,Hidalgo,Mumps,44,CONFIRMED,ACTIVE
-STATE,Hidalgo,Myiasis,24,CONFIRMED,ACTIVE
+STATE,Hidalgo,Mumps,45,CONFIRMED,ACTIVE
+STATE,Hidalgo,Myiasis,25,CONFIRMED,ACTIVE
 STATE,Hidalgo,Other viral hepatitis,8,CONFIRMED,ACTIVE
-STATE,Hidalgo,Parasitic disease,1023,CONFIRMED,ACTIVE
+STATE,Hidalgo,Parasitic disease,1045,CONFIRMED,ACTIVE
 STATE,Hidalgo,Paratyphoid fever,6,CONFIRMED,ACTIVE
-STATE,Hidalgo,Pinworm infection,90,CONFIRMED,ACTIVE
-STATE,Hidalgo,Pneumonia,4,CONFIRMED,ACTIVE
-STATE,Hidalgo,Scabies,413,CONFIRMED,ACTIVE
-STATE,Hidalgo,Scarlet fever,47,CONFIRMED,ACTIVE
-STATE,Hidalgo,Strep throat,550,CONFIRMED,ACTIVE
+STATE,Hidalgo,Pinworm infection,91,CONFIRMED,ACTIVE
+STATE,Hidalgo,Pneumonia,2275,CONFIRMED,ACTIVE
+STATE,Hidalgo,Scabies,420,CONFIRMED,ACTIVE
+STATE,Hidalgo,Scarlet fever,49,CONFIRMED,ACTIVE
+STATE,Hidalgo,Strep throat,556,CONFIRMED,ACTIVE
 STATE,Hidalgo,Syphilis,152,CONFIRMED,ACTIVE
 STATE,Hidalgo,Toxoplasmosis,1,CONFIRMED,ACTIVE
-STATE,Hidalgo,Trichomonas infection,263,CONFIRMED,ACTIVE
+STATE,Hidalgo,Trichomonas infection,270,CONFIRMED,ACTIVE
 STATE,Hidalgo,Tuberculosis,208,CONFIRMED,ACTIVE
 STATE,Hidalgo,Typhoid fever,9,CONFIRMED,ACTIVE
-STATE,Hidalgo,Urethritis,71550,CONFIRMED,ACTIVE
-STATE,Hidalgo,Vaginal yeast infection,2290,CONFIRMED,ACTIVE
-STATE,Hidalgo,Vaginitis,657,CONFIRMED,ACTIVE
-STATE,Hidalgo,Viral exanthem,245,CONFIRMED,ACTIVE
-STATE,Hidalgo,Whooping cough,22,CONFIRMED,ACTIVE
-STATE,Jalisco,Acute otitis media,30487,CONFIRMED,ACTIVE
-STATE,Jalisco,Brucellosis,304,CONFIRMED,ACTIVE
-STATE,Jalisco,COVID-19,112,CONFIRMED,ACTIVE
+STATE,Hidalgo,Urethritis,72962,CONFIRMED,ACTIVE
+STATE,Hidalgo,Vaginal yeast infection,2332,CONFIRMED,ACTIVE
+STATE,Hidalgo,Vaginitis,979,CONFIRMED,ACTIVE
+STATE,Hidalgo,Viral exanthem,247,CONFIRMED,ACTIVE
+STATE,Hidalgo,Whooping cough,24,CONFIRMED,ACTIVE
+STATE,Jalisco,Acute otitis media,31176,CONFIRMED,ACTIVE
+STATE,Jalisco,Brucellosis,311,CONFIRMED,ACTIVE
+STATE,Jalisco,COVID-19,113,CONFIRMED,ACTIVE
 STATE,Jalisco,Chagas disease,26,CONFIRMED,ACTIVE
-STATE,Jalisco,Chancroid,45,CONFIRMED,ACTIVE
-STATE,Jalisco,Chickenpox,3862,CONFIRMED,ACTIVE
+STATE,Jalisco,Chancroid,46,CONFIRMED,ACTIVE
+STATE,Jalisco,Chickenpox,3940,CONFIRMED,ACTIVE
+STATE,Jalisco,Common cold,678242,CONFIRMED,ACTIVE
+STATE,Jalisco,Conjunctivitis,30015,CONFIRMED,ACTIVE
 STATE,Jalisco,Conjunctivitis due to virus,2,CONFIRMED,ACTIVE
 STATE,Jalisco,Cysticercosis,9,CONFIRMED,ACTIVE
 STATE,Jalisco,Dengue Severe,18,CONFIRMED,ACTIVE
-STATE,Jalisco,Dengue fever,280,CONFIRMED,ACTIVE
-STATE,Jalisco,Erysipelas,210,CONFIRMED,ACTIVE
-STATE,Jalisco,Genital herpes,296,CONFIRMED,ACTIVE
-STATE,Jalisco,Gonorrhea,155,CONFIRMED,ACTIVE
-STATE,Jalisco,HIV/AIDS,752,CONFIRMED,ACTIVE
-STATE,Jalisco,HPV,2208,CONFIRMED,ACTIVE
+STATE,Jalisco,Dengue fever,287,CONFIRMED,ACTIVE
+STATE,Jalisco,Erysipelas,212,CONFIRMED,ACTIVE
+STATE,Jalisco,Genital herpes,303,CONFIRMED,ACTIVE
+STATE,Jalisco,Gonorrhea,169,CONFIRMED,ACTIVE
+STATE,Jalisco,HIV/AIDS,773,CONFIRMED,ACTIVE
+STATE,Jalisco,HPV,2256,CONFIRMED,ACTIVE
+STATE,Jalisco,Healthcare-associated infection,11327,CONFIRMED,ACTIVE
 STATE,Jalisco,Hepatitis A,68,CONFIRMED,ACTIVE
-STATE,Jalisco,Hepatitis B,44,CONFIRMED,ACTIVE
-STATE,Jalisco,Hepatitis C,529,CONFIRMED,ACTIVE
-STATE,Jalisco,Infectious gastroenteritis,391410,CONFIRMED,ACTIVE
-STATE,Jalisco,Influenza,249,CONFIRMED,ACTIVE
+STATE,Jalisco,Hepatitis B,42,CONFIRMED,ACTIVE
+STATE,Jalisco,Hepatitis C,545,CONFIRMED,ACTIVE
+STATE,Jalisco,Infectious gastroenteritis,397085,CONFIRMED,ACTIVE
+STATE,Jalisco,Influenza,260,CONFIRMED,ACTIVE
 STATE,Jalisco,Leishmaniasis,2,CONFIRMED,ACTIVE
 STATE,Jalisco,Leprosy,4,CONFIRMED,ACTIVE
 STATE,Jalisco,Leptospirosis,75,CONFIRMED,ACTIVE
 STATE,Jalisco,Lymphogranuloma venereum,15,CONFIRMED,ACTIVE
-STATE,Jalisco,Meningitis,79,CONFIRMED,ACTIVE
-STATE,Jalisco,Mpox,4,CONFIRMED,ACTIVE
+STATE,Jalisco,Meningitis,81,CONFIRMED,ACTIVE
+STATE,Jalisco,Mpox,6,CONFIRMED,ACTIVE
 STATE,Jalisco,Mumps,274,CONFIRMED,ACTIVE
-STATE,Jalisco,Myiasis,24,CONFIRMED,ACTIVE
+STATE,Jalisco,Myiasis,26,CONFIRMED,ACTIVE
 STATE,Jalisco,Other viral hepatitis,121,CONFIRMED,ACTIVE
-STATE,Jalisco,Parasitic disease,4407,CONFIRMED,ACTIVE
-STATE,Jalisco,Paratyphoid fever,206,CONFIRMED,ACTIVE
+STATE,Jalisco,Parasitic disease,4483,CONFIRMED,ACTIVE
+STATE,Jalisco,Paratyphoid fever,214,CONFIRMED,ACTIVE
 STATE,Jalisco,Pinto disease,2,CONFIRMED,ACTIVE
-STATE,Jalisco,Pinworm infection,489,CONFIRMED,ACTIVE
-STATE,Jalisco,Pneumonia,1,CONFIRMED,ACTIVE
+STATE,Jalisco,Pinworm infection,497,CONFIRMED,ACTIVE
+STATE,Jalisco,Pneumonia,14493,CONFIRMED,ACTIVE
 STATE,Jalisco,Rocky Mountain spotted fever,4,CONFIRMED,ACTIVE
-STATE,Jalisco,Scabies,798,CONFIRMED,ACTIVE
-STATE,Jalisco,Scarlet fever,111,CONFIRMED,ACTIVE
-STATE,Jalisco,Strep throat,14869,CONFIRMED,ACTIVE
-STATE,Jalisco,Syphilis,2311,CONFIRMED,ACTIVE
+STATE,Jalisco,Scabies,815,CONFIRMED,ACTIVE
+STATE,Jalisco,Scarlet fever,113,CONFIRMED,ACTIVE
+STATE,Jalisco,Strep throat,15259,CONFIRMED,ACTIVE
+STATE,Jalisco,Syphilis,2353,CONFIRMED,ACTIVE
 STATE,Jalisco,Taeniasis,7,CONFIRMED,ACTIVE
 STATE,Jalisco,Tetanus,1,CONFIRMED,ACTIVE
 STATE,Jalisco,Toxoplasmosis,6,CONFIRMED,ACTIVE
-STATE,Jalisco,Trichinosis,4,CONFIRMED,ACTIVE
-STATE,Jalisco,Trichomonas infection,332,CONFIRMED,ACTIVE
+STATE,Jalisco,Trichinosis,5,CONFIRMED,ACTIVE
+STATE,Jalisco,Trichomonas infection,340,CONFIRMED,ACTIVE
 STATE,Jalisco,Tuberculosis,1270,CONFIRMED,ACTIVE
-STATE,Jalisco,Typhoid fever,85,CONFIRMED,ACTIVE
-STATE,Jalisco,Urethritis,165917,CONFIRMED,ACTIVE
-STATE,Jalisco,Vaginal yeast infection,4581,CONFIRMED,ACTIVE
-STATE,Jalisco,Vaginitis,290,CONFIRMED,ACTIVE
-STATE,Jalisco,Viral exanthem,567,CONFIRMED,ACTIVE
-STATE,Jalisco,Whooping cough,74,CONFIRMED,ACTIVE
-STATE,Michoacán,Acute otitis media,14569,CONFIRMED,ACTIVE
+STATE,Jalisco,Typhoid fever,89,CONFIRMED,ACTIVE
+STATE,Jalisco,Urethritis,168904,CONFIRMED,ACTIVE
+STATE,Jalisco,Vaginal yeast infection,4692,CONFIRMED,ACTIVE
+STATE,Jalisco,Vaginitis,633,CONFIRMED,ACTIVE
+STATE,Jalisco,Viral exanthem,590,CONFIRMED,ACTIVE
+STATE,Jalisco,Whooping cough,89,CONFIRMED,ACTIVE
+STATE,Michoacán,Acute otitis media,14913,CONFIRMED,ACTIVE
 STATE,Michoacán,Brucellosis,206,CONFIRMED,ACTIVE
-STATE,Michoacán,COVID-19,99,CONFIRMED,ACTIVE
+STATE,Michoacán,COVID-19,100,CONFIRMED,ACTIVE
 STATE,Michoacán,Chagas disease,23,CONFIRMED,ACTIVE
 STATE,Michoacán,Chancroid,8,CONFIRMED,ACTIVE
-STATE,Michoacán,Chickenpox,1237,CONFIRMED,ACTIVE
+STATE,Michoacán,Chickenpox,1263,CONFIRMED,ACTIVE
+STATE,Michoacán,Common cold,442214,CONFIRMED,ACTIVE
+STATE,Michoacán,Conjunctivitis,19992,CONFIRMED,ACTIVE
 STATE,Michoacán,Conjunctivitis due to virus,8,CONFIRMED,ACTIVE
 STATE,Michoacán,Cysticercosis,2,CONFIRMED,ACTIVE
 STATE,Michoacán,Dengue Severe,14,CONFIRMED,ACTIVE
-STATE,Michoacán,Dengue fever,256,CONFIRMED,ACTIVE
-STATE,Michoacán,Erysipelas,38,CONFIRMED,ACTIVE
-STATE,Michoacán,Genital herpes,149,CONFIRMED,ACTIVE
+STATE,Michoacán,Dengue fever,266,CONFIRMED,ACTIVE
+STATE,Michoacán,Erysipelas,40,CONFIRMED,ACTIVE
+STATE,Michoacán,Genital herpes,153,CONFIRMED,ACTIVE
 STATE,Michoacán,Gonorrhea,35,CONFIRMED,ACTIVE
-STATE,Michoacán,HIV/AIDS,436,CONFIRMED,ACTIVE
-STATE,Michoacán,HPV,699,CONFIRMED,ACTIVE
-STATE,Michoacán,Hepatitis A,68,CONFIRMED,ACTIVE
-STATE,Michoacán,Hepatitis B,28,CONFIRMED,ACTIVE
-STATE,Michoacán,Hepatitis C,135,CONFIRMED,ACTIVE
-STATE,Michoacán,Infectious gastroenteritis,226341,CONFIRMED,ACTIVE
-STATE,Michoacán,Influenza,233,CONFIRMED,ACTIVE
+STATE,Michoacán,HIV/AIDS,445,CONFIRMED,ACTIVE
+STATE,Michoacán,HPV,705,CONFIRMED,ACTIVE
+STATE,Michoacán,Healthcare-associated infection,3600,CONFIRMED,ACTIVE
+STATE,Michoacán,Hepatitis A,70,CONFIRMED,ACTIVE
+STATE,Michoacán,Hepatitis B,29,CONFIRMED,ACTIVE
+STATE,Michoacán,Hepatitis C,137,CONFIRMED,ACTIVE
+STATE,Michoacán,Infectious gastroenteritis,230069,CONFIRMED,ACTIVE
+STATE,Michoacán,Influenza,236,CONFIRMED,ACTIVE
 STATE,Michoacán,Leishmaniasis,1,CONFIRMED,ACTIVE
 STATE,Michoacán,Leprosy,5,CONFIRMED,ACTIVE
 STATE,Michoacán,Leptospirosis,3,CONFIRMED,ACTIVE
 STATE,Michoacán,Lymphogranuloma venereum,8,CONFIRMED,ACTIVE
-STATE,Michoacán,Meningitis,32,CONFIRMED,ACTIVE
-STATE,Michoacán,Mumps,125,CONFIRMED,ACTIVE
-STATE,Michoacán,Myiasis,13,CONFIRMED,ACTIVE
+STATE,Michoacán,Meningitis,33,CONFIRMED,ACTIVE
+STATE,Michoacán,Mumps,126,CONFIRMED,ACTIVE
+STATE,Michoacán,Myiasis,14,CONFIRMED,ACTIVE
 STATE,Michoacán,Other viral hepatitis,13,CONFIRMED,ACTIVE
-STATE,Michoacán,Parasitic disease,2941,CONFIRMED,ACTIVE
-STATE,Michoacán,Paratyphoid fever,417,CONFIRMED,ACTIVE
+STATE,Michoacán,Parasitic disease,3009,CONFIRMED,ACTIVE
+STATE,Michoacán,Paratyphoid fever,419,CONFIRMED,ACTIVE
 STATE,Michoacán,Pinto disease,2,CONFIRMED,ACTIVE
-STATE,Michoacán,Pinworm infection,183,CONFIRMED,ACTIVE
-STATE,Michoacán,Pneumonia,5,CONFIRMED,ACTIVE
+STATE,Michoacán,Pinworm infection,186,CONFIRMED,ACTIVE
+STATE,Michoacán,Pneumonia,2918,CONFIRMED,ACTIVE
 STATE,Michoacán,Rocky Mountain spotted fever,3,CONFIRMED,ACTIVE
-STATE,Michoacán,Scabies,483,CONFIRMED,ACTIVE
+STATE,Michoacán,Scabies,491,CONFIRMED,ACTIVE
 STATE,Michoacán,Scarlet fever,26,CONFIRMED,ACTIVE
-STATE,Michoacán,Strep throat,5925,CONFIRMED,ACTIVE
-STATE,Michoacán,Syphilis,568,CONFIRMED,ACTIVE
+STATE,Michoacán,Strep throat,6027,CONFIRMED,ACTIVE
+STATE,Michoacán,Syphilis,574,CONFIRMED,ACTIVE
 STATE,Michoacán,Taeniasis,11,CONFIRMED,ACTIVE
 STATE,Michoacán,Tetanus,1,CONFIRMED,ACTIVE
 STATE,Michoacán,Toxoplasmosis,6,CONFIRMED,ACTIVE
-STATE,Michoacán,Trichomonas infection,482,CONFIRMED,ACTIVE
-STATE,Michoacán,Tuberculosis,275,CONFIRMED,ACTIVE
-STATE,Michoacán,Typhoid fever,494,CONFIRMED,ACTIVE
-STATE,Michoacán,Urethritis,90973,CONFIRMED,ACTIVE
-STATE,Michoacán,Vaginal yeast infection,3777,CONFIRMED,ACTIVE
-STATE,Michoacán,Vaginitis,847,CONFIRMED,ACTIVE
-STATE,Michoacán,Viral exanthem,675,CONFIRMED,ACTIVE
+STATE,Michoacán,Trichomonas infection,488,CONFIRMED,ACTIVE
+STATE,Michoacán,Tuberculosis,283,CONFIRMED,ACTIVE
+STATE,Michoacán,Typhoid fever,493,CONFIRMED,ACTIVE
+STATE,Michoacán,Urethritis,514,CONFIRMED,ACTIVE
+STATE,Michoacán,Vaginal yeast infection,3867,CONFIRMED,ACTIVE
+STATE,Michoacán,Vaginitis,202,CONFIRMED,ACTIVE
+STATE,Michoacán,Viral exanthem,677,CONFIRMED,ACTIVE
 STATE,Michoacán,Whooping cough,28,CONFIRMED,ACTIVE
-STATE,Morelos,Acute otitis media,8446,CONFIRMED,ACTIVE
+STATE,Morelos,Acute otitis media,8619,CONFIRMED,ACTIVE
 STATE,Morelos,Brucellosis,7,CONFIRMED,ACTIVE
-STATE,Morelos,COVID-19,85,CONFIRMED,ACTIVE
+STATE,Morelos,COVID-19,86,CONFIRMED,ACTIVE
 STATE,Morelos,Chagas disease,24,CONFIRMED,ACTIVE
 STATE,Morelos,Chancroid,20,CONFIRMED,ACTIVE
-STATE,Morelos,Chickenpox,580,CONFIRMED,ACTIVE
+STATE,Morelos,Chickenpox,585,CONFIRMED,ACTIVE
+STATE,Morelos,Common cold,249656,CONFIRMED,ACTIVE
+STATE,Morelos,Conjunctivitis,12416,CONFIRMED,ACTIVE
 STATE,Morelos,Conjunctivitis due to virus,2,CONFIRMED,ACTIVE
 STATE,Morelos,Cysticercosis,15,CONFIRMED,ACTIVE
 STATE,Morelos,Dengue Severe,1,CONFIRMED,ACTIVE
 STATE,Morelos,Dengue fever,50,CONFIRMED,ACTIVE
 STATE,Morelos,Erysipelas,18,CONFIRMED,ACTIVE
-STATE,Morelos,Genital herpes,228,CONFIRMED,ACTIVE
-STATE,Morelos,Gonorrhea,155,CONFIRMED,ACTIVE
-STATE,Morelos,HIV/AIDS,194,CONFIRMED,ACTIVE
-STATE,Morelos,HPV,206,CONFIRMED,ACTIVE
-STATE,Morelos,Hepatitis A,132,CONFIRMED,ACTIVE
+STATE,Morelos,Genital herpes,236,CONFIRMED,ACTIVE
+STATE,Morelos,Gonorrhea,158,CONFIRMED,ACTIVE
+STATE,Morelos,HIV/AIDS,200,CONFIRMED,ACTIVE
+STATE,Morelos,HPV,211,CONFIRMED,ACTIVE
+STATE,Morelos,Healthcare-associated infection,1853,CONFIRMED,ACTIVE
+STATE,Morelos,Hepatitis A,134,CONFIRMED,ACTIVE
 STATE,Morelos,Hepatitis B,5,CONFIRMED,ACTIVE
-STATE,Morelos,Hepatitis C,212,CONFIRMED,ACTIVE
-STATE,Morelos,Infectious gastroenteritis,154212,CONFIRMED,ACTIVE
-STATE,Morelos,Influenza,169,CONFIRMED,ACTIVE
+STATE,Morelos,Hepatitis C,215,CONFIRMED,ACTIVE
+STATE,Morelos,Infectious gastroenteritis,156559,CONFIRMED,ACTIVE
+STATE,Morelos,Influenza,172,CONFIRMED,ACTIVE
 STATE,Morelos,Leprosy,1,CONFIRMED,ACTIVE
 STATE,Morelos,Leptospirosis,9,CONFIRMED,ACTIVE
 STATE,Morelos,Lymphogranuloma venereum,4,CONFIRMED,ACTIVE
 STATE,Morelos,Meningitis,15,CONFIRMED,ACTIVE
 STATE,Morelos,Mpox,1,CONFIRMED,ACTIVE
 STATE,Morelos,Mumps,23,CONFIRMED,ACTIVE
-STATE,Morelos,Myiasis,18,CONFIRMED,ACTIVE
+STATE,Morelos,Myiasis,19,CONFIRMED,ACTIVE
 STATE,Morelos,Other viral hepatitis,30,CONFIRMED,ACTIVE
-STATE,Morelos,Parasitic disease,1433,CONFIRMED,ACTIVE
+STATE,Morelos,Parasitic disease,1453,CONFIRMED,ACTIVE
 STATE,Morelos,Paratyphoid fever,14,CONFIRMED,ACTIVE
-STATE,Morelos,Pinworm infection,48,CONFIRMED,ACTIVE
-STATE,Morelos,Pneumonia,2,CONFIRMED,ACTIVE
-STATE,Morelos,Scabies,119,CONFIRMED,ACTIVE
+STATE,Morelos,Pinworm infection,50,CONFIRMED,ACTIVE
+STATE,Morelos,Pneumonia,1312,CONFIRMED,ACTIVE
+STATE,Morelos,Scabies,122,CONFIRMED,ACTIVE
 STATE,Morelos,Scarlet fever,35,CONFIRMED,ACTIVE
-STATE,Morelos,Strep throat,3908,CONFIRMED,ACTIVE
-STATE,Morelos,Syphilis,150,CONFIRMED,ACTIVE
+STATE,Morelos,Strep throat,4014,CONFIRMED,ACTIVE
+STATE,Morelos,Syphilis,156,CONFIRMED,ACTIVE
 STATE,Morelos,Taeniasis,5,CONFIRMED,ACTIVE
 STATE,Morelos,Tetanus,3,CONFIRMED,ACTIVE
-STATE,Morelos,Toxoplasmosis,11,CONFIRMED,ACTIVE
+STATE,Morelos,Toxoplasmosis,12,CONFIRMED,ACTIVE
 STATE,Morelos,Trichinosis,1,CONFIRMED,ACTIVE
-STATE,Morelos,Trichomonas infection,212,CONFIRMED,ACTIVE
-STATE,Morelos,Tuberculosis,218,CONFIRMED,ACTIVE
-STATE,Morelos,Typhoid fever,14,CONFIRMED,ACTIVE
-STATE,Morelos,Urethritis,66492,CONFIRMED,ACTIVE
-STATE,Morelos,Vaginal yeast infection,1884,CONFIRMED,ACTIVE
-STATE,Morelos,Vaginitis,388,CONFIRMED,ACTIVE
-STATE,Morelos,Viral exanthem,352,CONFIRMED,ACTIVE
+STATE,Morelos,Trichomonas infection,221,CONFIRMED,ACTIVE
+STATE,Morelos,Tuberculosis,223,CONFIRMED,ACTIVE
+STATE,Morelos,Typhoid fever,15,CONFIRMED,ACTIVE
+STATE,Morelos,Urethritis,67733,CONFIRMED,ACTIVE
+STATE,Morelos,Vaginal yeast infection,1926,CONFIRMED,ACTIVE
+STATE,Morelos,Vaginitis,641,CONFIRMED,ACTIVE
+STATE,Morelos,Viral exanthem,353,CONFIRMED,ACTIVE
 STATE,Morelos,Whooping cough,7,CONFIRMED,ACTIVE
-STATE,México,Acute otitis media,22352,CONFIRMED,ACTIVE
+STATE,México,Acute otitis media,22762,CONFIRMED,ACTIVE
 STATE,México,Brucellosis,12,CONFIRMED,ACTIVE
-STATE,México,COVID-19,321,CONFIRMED,ACTIVE
+STATE,México,COVID-19,330,CONFIRMED,ACTIVE
 STATE,México,Chagas disease,12,CONFIRMED,ACTIVE
 STATE,México,Chancroid,26,CONFIRMED,ACTIVE
-STATE,México,Chickenpox,6028,CONFIRMED,ACTIVE
+STATE,México,Chickenpox,6135,CONFIRMED,ACTIVE
+STATE,México,Common cold,1412374,CONFIRMED,ACTIVE
+STATE,México,Conjunctivitis,58561,CONFIRMED,ACTIVE
 STATE,México,Conjunctivitis due to virus,1,CONFIRMED,ACTIVE
 STATE,México,Cysticercosis,5,CONFIRMED,ACTIVE
-STATE,México,Dengue fever,162,CONFIRMED,ACTIVE
-STATE,México,Erysipelas,153,CONFIRMED,ACTIVE
-STATE,México,Genital herpes,162,CONFIRMED,ACTIVE
-STATE,México,Gonorrhea,233,CONFIRMED,ACTIVE
-STATE,México,HIV/AIDS,2168,CONFIRMED,ACTIVE
-STATE,México,HPV,2599,CONFIRMED,ACTIVE
-STATE,México,Hepatitis A,206,CONFIRMED,ACTIVE
-STATE,México,Hepatitis B,37,CONFIRMED,ACTIVE
-STATE,México,Hepatitis C,246,CONFIRMED,ACTIVE
-STATE,México,Infectious gastroenteritis,347090,CONFIRMED,ACTIVE
-STATE,México,Influenza,517,CONFIRMED,ACTIVE
+STATE,México,Dengue fever,166,CONFIRMED,ACTIVE
+STATE,México,Erysipelas,155,CONFIRMED,ACTIVE
+STATE,México,Genital herpes,164,CONFIRMED,ACTIVE
+STATE,México,Gonorrhea,240,CONFIRMED,ACTIVE
+STATE,México,HIV/AIDS,65182,CONFIRMED,ACTIVE
+STATE,México,HPV,2648,CONFIRMED,ACTIVE
+STATE,México,Healthcare-associated infection,8078,CONFIRMED,ACTIVE
+STATE,México,Hepatitis A,209,CONFIRMED,ACTIVE
+STATE,México,Hepatitis B,38,CONFIRMED,ACTIVE
+STATE,México,Hepatitis C,255,CONFIRMED,ACTIVE
+STATE,México,Infectious gastroenteritis,352712,CONFIRMED,ACTIVE
+STATE,México,Influenza,539,CONFIRMED,ACTIVE
 STATE,México,Leishmaniasis,1,CONFIRMED,ACTIVE
-STATE,México,Leptospirosis,2,CONFIRMED,ACTIVE
+STATE,México,Leptospirosis,3,CONFIRMED,ACTIVE
 STATE,México,Lymphogranuloma venereum,9,CONFIRMED,ACTIVE
 STATE,México,Meningitis,19,CONFIRMED,ACTIVE
-STATE,México,Mpox,2,CONFIRMED,ACTIVE
-STATE,México,Mumps,255,CONFIRMED,ACTIVE
+STATE,México,Mpox,3,CONFIRMED,ACTIVE
+STATE,México,Mumps,258,CONFIRMED,ACTIVE
 STATE,México,Myiasis,13,CONFIRMED,ACTIVE
-STATE,México,Other viral hepatitis,276,CONFIRMED,ACTIVE
-STATE,México,Parasitic disease,4036,CONFIRMED,ACTIVE
+STATE,México,Other viral hepatitis,278,CONFIRMED,ACTIVE
+STATE,México,Parasitic disease,3926,CONFIRMED,ACTIVE
 STATE,México,Paratyphoid fever,8,CONFIRMED,ACTIVE
 STATE,México,Pinto disease,4,CONFIRMED,ACTIVE
-STATE,México,Pinworm infection,6040,CONFIRMED,ACTIVE
-STATE,México,Pneumonia,5,CONFIRMED,ACTIVE
-STATE,México,Scabies,391,CONFIRMED,ACTIVE
-STATE,México,Scarlet fever,387,CONFIRMED,ACTIVE
-STATE,México,Strep throat,13508,CONFIRMED,ACTIVE
-STATE,México,Syphilis,667,CONFIRMED,ACTIVE
+STATE,México,Pinworm infection,598,CONFIRMED,ACTIVE
+STATE,México,Pneumonia,9267,CONFIRMED,ACTIVE
+STATE,México,Scabies,398,CONFIRMED,ACTIVE
+STATE,México,Scarlet fever,390,CONFIRMED,ACTIVE
+STATE,México,Strep throat,13753,CONFIRMED,ACTIVE
+STATE,México,Syphilis,679,CONFIRMED,ACTIVE
 STATE,México,Taeniasis,1,CONFIRMED,ACTIVE
 STATE,México,Toxoplasmosis,4,CONFIRMED,ACTIVE
-STATE,México,Trichomonas infection,768,CONFIRMED,ACTIVE
-STATE,México,Tuberculosis,780,CONFIRMED,ACTIVE
+STATE,México,Trichomonas infection,777,CONFIRMED,ACTIVE
+STATE,México,Tuberculosis,781,CONFIRMED,ACTIVE
 STATE,México,Typhoid fever,112,CONFIRMED,ACTIVE
-STATE,México,Urethritis,294142,CONFIRMED,ACTIVE
-STATE,México,Vaginal yeast infection,7690,CONFIRMED,ACTIVE
-STATE,México,Vaginitis,429,CONFIRMED,ACTIVE
-STATE,México,Viral exanthem,1378,CONFIRMED,ACTIVE
+STATE,México,Urethritis,299601,CONFIRMED,ACTIVE
+STATE,México,Vaginal yeast infection,7827,CONFIRMED,ACTIVE
+STATE,México,Vaginitis,635,CONFIRMED,ACTIVE
+STATE,México,Viral exanthem,1382,CONFIRMED,ACTIVE
 STATE,México,Whooping cough,57,CONFIRMED,ACTIVE
-STATE,Nayarit,Acute otitis media,14413,CONFIRMED,ACTIVE
+STATE,Nayarit,Acute otitis media,14726,CONFIRMED,ACTIVE
 STATE,Nayarit,Brucellosis,7,CONFIRMED,ACTIVE
 STATE,Nayarit,COVID-19,20,CONFIRMED,ACTIVE
 STATE,Nayarit,Chagas disease,10,CONFIRMED,ACTIVE
 STATE,Nayarit,Chancroid,30,CONFIRMED,ACTIVE
-STATE,Nayarit,Chickenpox,598,CONFIRMED,ACTIVE
-STATE,Nayarit,Dengue Severe,20,CONFIRMED,ACTIVE
-STATE,Nayarit,Dengue fever,284,CONFIRMED,ACTIVE
+STATE,Nayarit,Chickenpox,611,CONFIRMED,ACTIVE
+STATE,Nayarit,Common cold,204564,CONFIRMED,ACTIVE
+STATE,Nayarit,Conjunctivitis,10415,CONFIRMED,ACTIVE
+STATE,Nayarit,Dengue Severe,21,CONFIRMED,ACTIVE
+STATE,Nayarit,Dengue fever,294,CONFIRMED,ACTIVE
 STATE,Nayarit,Erysipelas,9,CONFIRMED,ACTIVE
-STATE,Nayarit,Genital herpes,158,CONFIRMED,ACTIVE
-STATE,Nayarit,Gonorrhea,198,CONFIRMED,ACTIVE
-STATE,Nayarit,HIV/AIDS,246,CONFIRMED,ACTIVE
-STATE,Nayarit,HPV,39,CONFIRMED,ACTIVE
+STATE,Nayarit,Genital herpes,161,CONFIRMED,ACTIVE
+STATE,Nayarit,Gonorrhea,200,CONFIRMED,ACTIVE
+STATE,Nayarit,HIV/AIDS,248,CONFIRMED,ACTIVE
+STATE,Nayarit,HPV,41,CONFIRMED,ACTIVE
+STATE,Nayarit,Healthcare-associated infection,1024,CONFIRMED,ACTIVE
 STATE,Nayarit,Hepatitis A,49,CONFIRMED,ACTIVE
-STATE,Nayarit,Hepatitis B,8,CONFIRMED,ACTIVE
-STATE,Nayarit,Hepatitis C,56,CONFIRMED,ACTIVE
-STATE,Nayarit,Infectious gastroenteritis,116035,CONFIRMED,ACTIVE
-STATE,Nayarit,Influenza,195,CONFIRMED,ACTIVE
+STATE,Nayarit,Hepatitis B,9,CONFIRMED,ACTIVE
+STATE,Nayarit,Hepatitis C,58,CONFIRMED,ACTIVE
+STATE,Nayarit,Infectious gastroenteritis,117807,CONFIRMED,ACTIVE
+STATE,Nayarit,Influenza,203,CONFIRMED,ACTIVE
 STATE,Nayarit,Leishmaniasis,3,CONFIRMED,ACTIVE
-STATE,Nayarit,Leprosy,2,CONFIRMED,ACTIVE
+STATE,Nayarit,Leprosy,3,CONFIRMED,ACTIVE
 STATE,Nayarit,Lymphogranuloma venereum,13,CONFIRMED,ACTIVE
 STATE,Nayarit,Mumps,26,CONFIRMED,ACTIVE
-STATE,Nayarit,Myiasis,22,CONFIRMED,ACTIVE
-STATE,Nayarit,Other viral hepatitis,45,CONFIRMED,ACTIVE
-STATE,Nayarit,Parasitic disease,2187,CONFIRMED,ACTIVE
+STATE,Nayarit,Myiasis,25,CONFIRMED,ACTIVE
+STATE,Nayarit,Other viral hepatitis,47,CONFIRMED,ACTIVE
+STATE,Nayarit,Parasitic disease,2251,CONFIRMED,ACTIVE
 STATE,Nayarit,Paratyphoid fever,15,CONFIRMED,ACTIVE
-STATE,Nayarit,Pinworm infection,416,CONFIRMED,ACTIVE
-STATE,Nayarit,Scabies,1017,CONFIRMED,ACTIVE
+STATE,Nayarit,Pinworm infection,426,CONFIRMED,ACTIVE
+STATE,Nayarit,Pneumonia,826,CONFIRMED,ACTIVE
+STATE,Nayarit,Rocky Mountain spotted fever,3,CONFIRMED,ACTIVE
+STATE,Nayarit,Scabies,1034,CONFIRMED,ACTIVE
 STATE,Nayarit,Scarlet fever,1,CONFIRMED,ACTIVE
-STATE,Nayarit,Syphilis,462,CONFIRMED,ACTIVE
-STATE,Nayarit,Trichomonas infection,232,CONFIRMED,ACTIVE
-STATE,Nayarit,Tuberculosis,435,CONFIRMED,ACTIVE
+STATE,Nayarit,Syphilis,469,CONFIRMED,ACTIVE
+STATE,Nayarit,Trichomonas infection,233,CONFIRMED,ACTIVE
+STATE,Nayarit,Tuberculosis,442,CONFIRMED,ACTIVE
 STATE,Nayarit,Typhoid fever,2,CONFIRMED,ACTIVE
-STATE,Nayarit,Urethritis,42443,CONFIRMED,ACTIVE
-STATE,Nayarit,Vaginal yeast infection,1874,CONFIRMED,ACTIVE
-STATE,Nayarit,Vaginitis,381,CONFIRMED,ACTIVE
-STATE,Nayarit,Viral exanthem,268,CONFIRMED,ACTIVE
+STATE,Nayarit,Urethritis,43189,CONFIRMED,ACTIVE
+STATE,Nayarit,Vaginal yeast infection,1919,CONFIRMED,ACTIVE
+STATE,Nayarit,Vaginitis,486,CONFIRMED,ACTIVE
+STATE,Nayarit,Viral exanthem,271,CONFIRMED,ACTIVE
 STATE,Nayarit,Whooping cough,6,CONFIRMED,ACTIVE
-STATE,Nuevo León,Acute otitis media,20123,CONFIRMED,ACTIVE
-STATE,Nuevo León,Brucellosis,31,CONFIRMED,ACTIVE
+STATE,Nuevo León,Acute otitis media,20584,CONFIRMED,ACTIVE
+STATE,Nuevo León,Brucellosis,32,CONFIRMED,ACTIVE
 STATE,Nuevo León,COVID-19,192,CONFIRMED,ACTIVE
 STATE,Nuevo León,Chagas disease,8,CONFIRMED,ACTIVE
-STATE,Nuevo León,Chancroid,61,CONFIRMED,ACTIVE
-STATE,Nuevo León,Chickenpox,518,CONFIRMED,ACTIVE
+STATE,Nuevo León,Chancroid,62,CONFIRMED,ACTIVE
+STATE,Nuevo León,Chickenpox,552,CONFIRMED,ACTIVE
+STATE,Nuevo León,Common cold,509212,CONFIRMED,ACTIVE
+STATE,Nuevo León,Conjunctivitis,22809,CONFIRMED,ACTIVE
 STATE,Nuevo León,Conjunctivitis due to virus,4,CONFIRMED,ACTIVE
 STATE,Nuevo León,Cysticercosis,7,CONFIRMED,ACTIVE
 STATE,Nuevo León,Dengue Severe,5,CONFIRMED,ACTIVE
-STATE,Nuevo León,Dengue fever,36,CONFIRMED,ACTIVE
-STATE,Nuevo León,Erysipelas,1215,CONFIRMED,ACTIVE
-STATE,Nuevo León,Genital herpes,292,CONFIRMED,ACTIVE
-STATE,Nuevo León,Gonorrhea,218,CONFIRMED,ACTIVE
-STATE,Nuevo León,HIV/AIDS,435,CONFIRMED,ACTIVE
-STATE,Nuevo León,HPV,574,CONFIRMED,ACTIVE
+STATE,Nuevo León,Dengue fever,38,CONFIRMED,ACTIVE
+STATE,Nuevo León,Erysipelas,1236,CONFIRMED,ACTIVE
+STATE,Nuevo León,Genital herpes,295,CONFIRMED,ACTIVE
+STATE,Nuevo León,Gonorrhea,220,CONFIRMED,ACTIVE
+STATE,Nuevo León,HIV/AIDS,446,CONFIRMED,ACTIVE
+STATE,Nuevo León,HPV,585,CONFIRMED,ACTIVE
+STATE,Nuevo León,Healthcare-associated infection,4194,CONFIRMED,ACTIVE
 STATE,Nuevo León,Hepatitis A,30,CONFIRMED,ACTIVE
 STATE,Nuevo León,Hepatitis B,16,CONFIRMED,ACTIVE
-STATE,Nuevo León,Hepatitis C,100,CONFIRMED,ACTIVE
-STATE,Nuevo León,Infectious gastroenteritis,126095,CONFIRMED,ACTIVE
-STATE,Nuevo León,Influenza,771,CONFIRMED,ACTIVE
+STATE,Nuevo León,Hepatitis C,103,CONFIRMED,ACTIVE
+STATE,Nuevo León,Infectious gastroenteritis,127663,CONFIRMED,ACTIVE
+STATE,Nuevo León,Influenza,773,CONFIRMED,ACTIVE
 STATE,Nuevo León,Leprosy,4,CONFIRMED,ACTIVE
 STATE,Nuevo León,Leptospirosis,5,CONFIRMED,ACTIVE
-STATE,Nuevo León,Lymphogranuloma venereum,68,CONFIRMED,ACTIVE
+STATE,Nuevo León,Lymphogranuloma venereum,69,CONFIRMED,ACTIVE
 STATE,Nuevo León,Meningitis,9,CONFIRMED,ACTIVE
 STATE,Nuevo León,Mpox,15,CONFIRMED,ACTIVE
-STATE,Nuevo León,Mumps,495,CONFIRMED,ACTIVE
+STATE,Nuevo León,Mumps,501,CONFIRMED,ACTIVE
 STATE,Nuevo León,Myiasis,20,CONFIRMED,ACTIVE
-STATE,Nuevo León,Other viral hepatitis,83,CONFIRMED,ACTIVE
-STATE,Nuevo León,Parasitic disease,1032,CONFIRMED,ACTIVE
+STATE,Nuevo León,Other viral hepatitis,84,CONFIRMED,ACTIVE
+STATE,Nuevo León,Parasitic disease,1047,CONFIRMED,ACTIVE
 STATE,Nuevo León,Paratyphoid fever,20,CONFIRMED,ACTIVE
 STATE,Nuevo León,Pinto disease,1,CONFIRMED,ACTIVE
-STATE,Nuevo León,Pinworm infection,239,CONFIRMED,ACTIVE
-STATE,Nuevo León,Pneumonia,3,CONFIRMED,ACTIVE
-STATE,Nuevo León,Rocky Mountain spotted fever,54,CONFIRMED,ACTIVE
-STATE,Nuevo León,Scabies,1706,CONFIRMED,ACTIVE
-STATE,Nuevo León,Scarlet fever,67,CONFIRMED,ACTIVE
-STATE,Nuevo León,Strep throat,1622,CONFIRMED,ACTIVE
-STATE,Nuevo León,Syphilis,1317,CONFIRMED,ACTIVE
+STATE,Nuevo León,Pinworm infection,241,CONFIRMED,ACTIVE
+STATE,Nuevo León,Pneumonia,6811,CONFIRMED,ACTIVE
+STATE,Nuevo León,Rocky Mountain spotted fever,56,CONFIRMED,ACTIVE
+STATE,Nuevo León,Scabies,1731,CONFIRMED,ACTIVE
+STATE,Nuevo León,Scarlet fever,68,CONFIRMED,ACTIVE
+STATE,Nuevo León,Strep throat,1687,CONFIRMED,ACTIVE
+STATE,Nuevo León,Syphilis,1335,CONFIRMED,ACTIVE
 STATE,Nuevo León,Taeniasis,1,CONFIRMED,ACTIVE
 STATE,Nuevo León,Tetanus,1,CONFIRMED,ACTIVE
-STATE,Nuevo León,Trichomonas infection,436,CONFIRMED,ACTIVE
-STATE,Nuevo León,Tuberculosis,1791,CONFIRMED,ACTIVE
+STATE,Nuevo León,Trichomonas infection,441,CONFIRMED,ACTIVE
+STATE,Nuevo León,Tuberculosis,1797,CONFIRMED,ACTIVE
 STATE,Nuevo León,Typhoid fever,44,CONFIRMED,ACTIVE
-STATE,Nuevo León,Urethritis,98364,CONFIRMED,ACTIVE
-STATE,Nuevo León,Vaginal yeast infection,3022,CONFIRMED,ACTIVE
-STATE,Nuevo León,Vaginitis,66,CONFIRMED,ACTIVE
-STATE,Nuevo León,Viral exanthem,1180,CONFIRMED,ACTIVE
+STATE,Nuevo León,Urethritis,100101,CONFIRMED,ACTIVE
+STATE,Nuevo León,Vaginal yeast infection,3064,CONFIRMED,ACTIVE
+STATE,Nuevo León,Vaginitis,258,CONFIRMED,ACTIVE
+STATE,Nuevo León,Viral exanthem,1183,CONFIRMED,ACTIVE
 STATE,Nuevo León,Whooping cough,78,CONFIRMED,ACTIVE
-STATE,Oaxaca,Acute otitis media,26170,CONFIRMED,ACTIVE
+STATE,Oaxaca,Acute otitis media,26746,CONFIRMED,ACTIVE
 STATE,Oaxaca,Brucellosis,55,CONFIRMED,ACTIVE
 STATE,Oaxaca,COVID-19,47,CONFIRMED,ACTIVE
 STATE,Oaxaca,Chagas disease,54,CONFIRMED,ACTIVE
-STATE,Oaxaca,Chancroid,8,CONFIRMED,ACTIVE
-STATE,Oaxaca,Chickenpox,1269,CONFIRMED,ACTIVE
+STATE,Oaxaca,Chancroid,9,CONFIRMED,ACTIVE
+STATE,Oaxaca,Chickenpox,1303,CONFIRMED,ACTIVE
+STATE,Oaxaca,Common cold,505482,CONFIRMED,ACTIVE
+STATE,Oaxaca,Conjunctivitis,26409,CONFIRMED,ACTIVE
 STATE,Oaxaca,Conjunctivitis due to virus,3,CONFIRMED,ACTIVE
 STATE,Oaxaca,Cysticercosis,5,CONFIRMED,ACTIVE
 STATE,Oaxaca,Dengue Severe,9,CONFIRMED,ACTIVE
-STATE,Oaxaca,Dengue fever,81,CONFIRMED,ACTIVE
-STATE,Oaxaca,Erysipelas,263,CONFIRMED,ACTIVE
-STATE,Oaxaca,Genital herpes,186,CONFIRMED,ACTIVE
-STATE,Oaxaca,Gonorrhea,205,CONFIRMED,ACTIVE
+STATE,Oaxaca,Dengue fever,87,CONFIRMED,ACTIVE
+STATE,Oaxaca,Erysipelas,264,CONFIRMED,ACTIVE
+STATE,Oaxaca,Genital herpes,193,CONFIRMED,ACTIVE
+STATE,Oaxaca,Gonorrhea,211,CONFIRMED,ACTIVE
 STATE,Oaxaca,HIV/AIDS,682,CONFIRMED,ACTIVE
-STATE,Oaxaca,HPV,258,CONFIRMED,ACTIVE
+STATE,Oaxaca,HPV,261,CONFIRMED,ACTIVE
+STATE,Oaxaca,Healthcare-associated infection,2620,CONFIRMED,ACTIVE
 STATE,Oaxaca,Hepatitis A,47,CONFIRMED,ACTIVE
 STATE,Oaxaca,Hepatitis B,36,CONFIRMED,ACTIVE
-STATE,Oaxaca,Hepatitis C,93,CONFIRMED,ACTIVE
-STATE,Oaxaca,Infectious gastroenteritis,326470,CONFIRMED,ACTIVE
-STATE,Oaxaca,Influenza,210,CONFIRMED,ACTIVE
+STATE,Oaxaca,Hepatitis C,96,CONFIRMED,ACTIVE
+STATE,Oaxaca,Infectious gastroenteritis,331713,CONFIRMED,ACTIVE
+STATE,Oaxaca,Influenza,212,CONFIRMED,ACTIVE
 STATE,Oaxaca,Leishmaniasis,2,CONFIRMED,ACTIVE
 STATE,Oaxaca,Leprosy,2,CONFIRMED,ACTIVE
 STATE,Oaxaca,Leptospirosis,21,CONFIRMED,ACTIVE
 STATE,Oaxaca,Lymphogranuloma venereum,11,CONFIRMED,ACTIVE
 STATE,Oaxaca,Meningitis,21,CONFIRMED,ACTIVE
-STATE,Oaxaca,Mumps,81,CONFIRMED,ACTIVE
+STATE,Oaxaca,Mumps,82,CONFIRMED,ACTIVE
 STATE,Oaxaca,Myiasis,78,CONFIRMED,ACTIVE
-STATE,Oaxaca,Other viral hepatitis,40,CONFIRMED,ACTIVE
-STATE,Oaxaca,Parasitic disease,4091,CONFIRMED,ACTIVE
-STATE,Oaxaca,Paratyphoid fever,97,CONFIRMED,ACTIVE
-STATE,Oaxaca,Pinto disease,3,CONFIRMED,ACTIVE
-STATE,Oaxaca,Pinworm infection,651,CONFIRMED,ACTIVE
-STATE,Oaxaca,Pneumonia,6,CONFIRMED,ACTIVE
-STATE,Oaxaca,Scabies,636,CONFIRMED,ACTIVE
-STATE,Oaxaca,Scarlet fever,27,CONFIRMED,ACTIVE
-STATE,Oaxaca,Strep throat,16299,CONFIRMED,ACTIVE
-STATE,Oaxaca,Syphilis,391,CONFIRMED,ACTIVE
+STATE,Oaxaca,Other viral hepatitis,41,CONFIRMED,ACTIVE
+STATE,Oaxaca,Parasitic disease,4159,CONFIRMED,ACTIVE
+STATE,Oaxaca,Paratyphoid fever,98,CONFIRMED,ACTIVE
+STATE,Oaxaca,Pinto disease,4,CONFIRMED,ACTIVE
+STATE,Oaxaca,Pinworm infection,654,CONFIRMED,ACTIVE
+STATE,Oaxaca,Pneumonia,2950,CONFIRMED,ACTIVE
+STATE,Oaxaca,Scabies,649,CONFIRMED,ACTIVE
+STATE,Oaxaca,Scarlet fever,28,CONFIRMED,ACTIVE
+STATE,Oaxaca,Strep throat,16665,CONFIRMED,ACTIVE
+STATE,Oaxaca,Syphilis,395,CONFIRMED,ACTIVE
 STATE,Oaxaca,Taeniasis,23,CONFIRMED,ACTIVE
 STATE,Oaxaca,Tetanus,1,CONFIRMED,ACTIVE
 STATE,Oaxaca,Toxoplasmosis,3,CONFIRMED,ACTIVE
-STATE,Oaxaca,Trichomonas infection,545,CONFIRMED,ACTIVE
+STATE,Oaxaca,Trichomonas infection,558,CONFIRMED,ACTIVE
 STATE,Oaxaca,Tuberculosis,623,CONFIRMED,ACTIVE
-STATE,Oaxaca,Typhoid fever,92,CONFIRMED,ACTIVE
-STATE,Oaxaca,Urethritis,90207,CONFIRMED,ACTIVE
-STATE,Oaxaca,Vaginal yeast infection,4729,CONFIRMED,ACTIVE
-STATE,Oaxaca,Vaginitis,978,CONFIRMED,ACTIVE
-STATE,Oaxaca,Viral exanthem,211,CONFIRMED,ACTIVE
+STATE,Oaxaca,Typhoid fever,142,CONFIRMED,ACTIVE
+STATE,Oaxaca,Urethritis,92161,CONFIRMED,ACTIVE
+STATE,Oaxaca,Vaginal yeast infection,4842,CONFIRMED,ACTIVE
+STATE,Oaxaca,Vaginitis,419,CONFIRMED,ACTIVE
+STATE,Oaxaca,Viral exanthem,213,CONFIRMED,ACTIVE
 STATE,Oaxaca,Whooping cough,28,CONFIRMED,ACTIVE
-STATE,Puebla,Acute otitis media,19267,CONFIRMED,ACTIVE
+STATE,Puebla,Acute otitis media,19795,CONFIRMED,ACTIVE
 STATE,Puebla,Brucellosis,162,CONFIRMED,ACTIVE
-STATE,Puebla,COVID-19,236,CONFIRMED,ACTIVE
-STATE,Puebla,Chagas disease,49,CONFIRMED,ACTIVE
+STATE,Puebla,COVID-19,237,CONFIRMED,ACTIVE
+STATE,Puebla,Chagas disease,48,CONFIRMED,ACTIVE
 STATE,Puebla,Chancroid,11,CONFIRMED,ACTIVE
-STATE,Puebla,Chickenpox,919,CONFIRMED,ACTIVE
+STATE,Puebla,Chickenpox,940,CONFIRMED,ACTIVE
+STATE,Puebla,Common cold,474,CONFIRMED,ACTIVE
+STATE,Puebla,Conjunctivitis,30729,CONFIRMED,ACTIVE
 STATE,Puebla,Conjunctivitis due to virus,1,CONFIRMED,ACTIVE
 STATE,Puebla,Cysticercosis,5,CONFIRMED,ACTIVE
 STATE,Puebla,Dengue Severe,4,CONFIRMED,ACTIVE
 STATE,Puebla,Dengue fever,81,CONFIRMED,ACTIVE
-STATE,Puebla,Erysipelas,168,CONFIRMED,ACTIVE
-STATE,Puebla,Genital herpes,93,CONFIRMED,ACTIVE
+STATE,Puebla,Erysipelas,170,CONFIRMED,ACTIVE
+STATE,Puebla,Genital herpes,95,CONFIRMED,ACTIVE
 STATE,Puebla,Gonorrhea,130,CONFIRMED,ACTIVE
 STATE,Puebla,HIV/AIDS,480,CONFIRMED,ACTIVE
-STATE,Puebla,HPV,234,CONFIRMED,ACTIVE
+STATE,Puebla,HPV,239,CONFIRMED,ACTIVE
+STATE,Puebla,Healthcare-associated infection,3769,CONFIRMED,ACTIVE
 STATE,Puebla,Hepatitis A,58,CONFIRMED,ACTIVE
-STATE,Puebla,Hepatitis B,16,CONFIRMED,ACTIVE
-STATE,Puebla,Hepatitis C,113,CONFIRMED,ACTIVE
-STATE,Puebla,Infectious gastroenteritis,462582,CONFIRMED,ACTIVE
-STATE,Puebla,Influenza,680,CONFIRMED,ACTIVE
+STATE,Puebla,Hepatitis B,17,CONFIRMED,ACTIVE
+STATE,Puebla,Hepatitis C,114,CONFIRMED,ACTIVE
+STATE,Puebla,Infectious gastroenteritis,469259,CONFIRMED,ACTIVE
+STATE,Puebla,Influenza,704,CONFIRMED,ACTIVE
 STATE,Puebla,Leprosy,4,CONFIRMED,ACTIVE
 STATE,Puebla,Leptospirosis,3,CONFIRMED,ACTIVE
 STATE,Puebla,Lymphogranuloma venereum,10,CONFIRMED,ACTIVE
 STATE,Puebla,Meningitis,3,CONFIRMED,ACTIVE
 STATE,Puebla,Mpox,3,CONFIRMED,ACTIVE
-STATE,Puebla,Mumps,79,CONFIRMED,ACTIVE
+STATE,Puebla,Mumps,80,CONFIRMED,ACTIVE
 STATE,Puebla,Myiasis,85,CONFIRMED,ACTIVE
 STATE,Puebla,Other viral hepatitis,19,CONFIRMED,ACTIVE
-STATE,Puebla,Parasitic disease,1289,CONFIRMED,ACTIVE
+STATE,Puebla,Parasitic disease,1307,CONFIRMED,ACTIVE
 STATE,Puebla,Paratyphoid fever,10,CONFIRMED,ACTIVE
 STATE,Puebla,Pinto disease,1,CONFIRMED,ACTIVE
-STATE,Puebla,Pinworm infection,140,CONFIRMED,ACTIVE
-STATE,Puebla,Scabies,325,CONFIRMED,ACTIVE
+STATE,Puebla,Pinworm infection,143,CONFIRMED,ACTIVE
+STATE,Puebla,Pneumonia,4049,CONFIRMED,ACTIVE
+STATE,Puebla,Scabies,331,CONFIRMED,ACTIVE
 STATE,Puebla,Scarlet fever,40,CONFIRMED,ACTIVE
-STATE,Puebla,Strep throat,723,CONFIRMED,ACTIVE
-STATE,Puebla,Syphilis,406,CONFIRMED,ACTIVE
+STATE,Puebla,Strep throat,729,CONFIRMED,ACTIVE
+STATE,Puebla,Syphilis,414,CONFIRMED,ACTIVE
 STATE,Puebla,Taeniasis,14,CONFIRMED,ACTIVE
 STATE,Puebla,Toxoplasmosis,6,CONFIRMED,ACTIVE
 STATE,Puebla,Trichinosis,2,CONFIRMED,ACTIVE
-STATE,Puebla,Trichomonas infection,1048,CONFIRMED,ACTIVE
+STATE,Puebla,Trichomonas infection,1064,CONFIRMED,ACTIVE
 STATE,Puebla,Tuberculosis,494,CONFIRMED,ACTIVE
 STATE,Puebla,Typhoid fever,32,CONFIRMED,ACTIVE
-STATE,Puebla,Urethritis,143087,CONFIRMED,ACTIVE
-STATE,Puebla,Vaginal yeast infection,4415,CONFIRMED,ACTIVE
-STATE,Puebla,Vaginitis,448,CONFIRMED,ACTIVE
+STATE,Puebla,Urethritis,145810,CONFIRMED,ACTIVE
+STATE,Puebla,Vaginal yeast infection,4506,CONFIRMED,ACTIVE
+STATE,Puebla,Vaginitis,211,CONFIRMED,ACTIVE
 STATE,Puebla,Viral exanthem,569,CONFIRMED,ACTIVE
 STATE,Puebla,Whooping cough,7,CONFIRMED,ACTIVE
-STATE,Querétaro,Acute otitis media,6738,CONFIRMED,ACTIVE
+STATE,Querétaro,Acute otitis media,9114,CONFIRMED,ACTIVE
 STATE,Querétaro,Brucellosis,5,CONFIRMED,ACTIVE
 STATE,Querétaro,COVID-19,51,CONFIRMED,ACTIVE
 STATE,Querétaro,Chagas disease,7,CONFIRMED,ACTIVE
 STATE,Querétaro,Chancroid,4,CONFIRMED,ACTIVE
-STATE,Querétaro,Chickenpox,1113,CONFIRMED,ACTIVE
+STATE,Querétaro,Chickenpox,1163,CONFIRMED,ACTIVE
+STATE,Querétaro,Common cold,317442,CONFIRMED,ACTIVE
+STATE,Querétaro,Conjunctivitis,20107,CONFIRMED,ACTIVE
 STATE,Querétaro,Cysticercosis,1,CONFIRMED,ACTIVE
 STATE,Querétaro,Dengue Severe,1,CONFIRMED,ACTIVE
 STATE,Querétaro,Dengue fever,1,CONFIRMED,ACTIVE
-STATE,Querétaro,Erysipelas,39,CONFIRMED,ACTIVE
-STATE,Querétaro,Genital herpes,51,CONFIRMED,ACTIVE
+STATE,Querétaro,Erysipelas,41,CONFIRMED,ACTIVE
+STATE,Querétaro,Genital herpes,53,CONFIRMED,ACTIVE
 STATE,Querétaro,Gonorrhea,16,CONFIRMED,ACTIVE
-STATE,Querétaro,HIV/AIDS,399,CONFIRMED,ACTIVE
-STATE,Querétaro,HPV,86,CONFIRMED,ACTIVE
+STATE,Querétaro,HIV/AIDS,402,CONFIRMED,ACTIVE
+STATE,Querétaro,HPV,90,CONFIRMED,ACTIVE
+STATE,Querétaro,Healthcare-associated infection,1393,CONFIRMED,ACTIVE
 STATE,Querétaro,Hepatitis A,24,CONFIRMED,ACTIVE
 STATE,Querétaro,Hepatitis B,11,CONFIRMED,ACTIVE
-STATE,Querétaro,Hepatitis C,93,CONFIRMED,ACTIVE
-STATE,Querétaro,Infectious gastroenteritis,168945,CONFIRMED,ACTIVE
-STATE,Querétaro,Influenza,99,CONFIRMED,ACTIVE
+STATE,Querétaro,Hepatitis C,94,CONFIRMED,ACTIVE
+STATE,Querétaro,Infectious gastroenteritis,177470,CONFIRMED,ACTIVE
+STATE,Querétaro,Influenza,109,CONFIRMED,ACTIVE
 STATE,Querétaro,Leptospirosis,3,CONFIRMED,ACTIVE
 STATE,Querétaro,Lymphogranuloma venereum,4,CONFIRMED,ACTIVE
 STATE,Querétaro,Meningitis,10,CONFIRMED,ACTIVE
 STATE,Querétaro,Mumps,93,CONFIRMED,ACTIVE
-STATE,Querétaro,Myiasis,23,CONFIRMED,ACTIVE
+STATE,Querétaro,Myiasis,22,CONFIRMED,ACTIVE
 STATE,Querétaro,Other viral hepatitis,1,CONFIRMED,ACTIVE
-STATE,Querétaro,Parasitic disease,102,CONFIRMED,ACTIVE
+STATE,Querétaro,Parasitic disease,106,CONFIRMED,ACTIVE
 STATE,Querétaro,Paratyphoid fever,3,CONFIRMED,ACTIVE
 STATE,Querétaro,Pinworm infection,8,CONFIRMED,ACTIVE
-STATE,Querétaro,Pneumonia,6,CONFIRMED,ACTIVE
+STATE,Querétaro,Pneumonia,2123,CONFIRMED,ACTIVE
 STATE,Querétaro,Rocky Mountain spotted fever,2,CONFIRMED,ACTIVE
-STATE,Querétaro,Scabies,90,CONFIRMED,ACTIVE
-STATE,Querétaro,Scarlet fever,28,CONFIRMED,ACTIVE
-STATE,Querétaro,Strep throat,162,CONFIRMED,ACTIVE
-STATE,Querétaro,Syphilis,288,CONFIRMED,ACTIVE
-STATE,Querétaro,Trichomonas infection,99,CONFIRMED,ACTIVE
-STATE,Querétaro,Tuberculosis,249,CONFIRMED,ACTIVE
-STATE,Querétaro,Typhoid fever,3,CONFIRMED,ACTIVE
-STATE,Querétaro,Urethritis,78345,CONFIRMED,ACTIVE
-STATE,Querétaro,Vaginal yeast infection,1413,CONFIRMED,ACTIVE
-STATE,Querétaro,Vaginitis,463,CONFIRMED,ACTIVE
-STATE,Querétaro,Viral exanthem,337,CONFIRMED,ACTIVE
-STATE,Querétaro,Whooping cough,53,CONFIRMED,ACTIVE
-STATE,Quintana Roo,Acute otitis media,11099,CONFIRMED,ACTIVE
+STATE,Querétaro,Scabies,98,CONFIRMED,ACTIVE
+STATE,Querétaro,Scarlet fever,27,CONFIRMED,ACTIVE
+STATE,Querétaro,Strep throat,148,CONFIRMED,ACTIVE
+STATE,Querétaro,Syphilis,298,CONFIRMED,ACTIVE
+STATE,Querétaro,Trichomonas infection,102,CONFIRMED,ACTIVE
+STATE,Querétaro,Tuberculosis,251,CONFIRMED,ACTIVE
+STATE,Querétaro,Typhoid fever,1,CONFIRMED,ACTIVE
+STATE,Querétaro,Urethritis,82081,CONFIRMED,ACTIVE
+STATE,Querétaro,Vaginal yeast infection,1402,CONFIRMED,ACTIVE
+STATE,Querétaro,Vaginitis,757,CONFIRMED,ACTIVE
+STATE,Querétaro,Viral exanthem,338,CONFIRMED,ACTIVE
+STATE,Querétaro,Whooping cough,58,CONFIRMED,ACTIVE
+STATE,Quintana Roo,Acute otitis media,11318,CONFIRMED,ACTIVE
 STATE,Quintana Roo,Brucellosis,27,CONFIRMED,ACTIVE
-STATE,Quintana Roo,COVID-19,48,CONFIRMED,ACTIVE
+STATE,Quintana Roo,COVID-19,49,CONFIRMED,ACTIVE
 STATE,Quintana Roo,Chagas disease,13,CONFIRMED,ACTIVE
 STATE,Quintana Roo,Chancroid,10,CONFIRMED,ACTIVE
-STATE,Quintana Roo,Chickenpox,1360,CONFIRMED,ACTIVE
+STATE,Quintana Roo,Chickenpox,1386,CONFIRMED,ACTIVE
 STATE,Quintana Roo,Chikungunya,6,CONFIRMED,ACTIVE
+STATE,Quintana Roo,Common cold,261425,CONFIRMED,ACTIVE
+STATE,Quintana Roo,Conjunctivitis,14694,CONFIRMED,ACTIVE
 STATE,Quintana Roo,Cysticercosis,21,CONFIRMED,ACTIVE
-STATE,Quintana Roo,Dengue Severe,14,CONFIRMED,ACTIVE
-STATE,Quintana Roo,Dengue fever,785,CONFIRMED,ACTIVE
-STATE,Quintana Roo,Erysipelas,190,CONFIRMED,ACTIVE
-STATE,Quintana Roo,Genital herpes,185,CONFIRMED,ACTIVE
-STATE,Quintana Roo,Gonorrhea,131,CONFIRMED,ACTIVE
-STATE,Quintana Roo,HIV/AIDS,983,CONFIRMED,ACTIVE
-STATE,Quintana Roo,HPV,213,CONFIRMED,ACTIVE
-STATE,Quintana Roo,Hepatitis A,64,CONFIRMED,ACTIVE
+STATE,Quintana Roo,Dengue Severe,15,CONFIRMED,ACTIVE
+STATE,Quintana Roo,Dengue fever,983,CONFIRMED,ACTIVE
+STATE,Quintana Roo,Erysipelas,195,CONFIRMED,ACTIVE
+STATE,Quintana Roo,Genital herpes,189,CONFIRMED,ACTIVE
+STATE,Quintana Roo,Gonorrhea,136,CONFIRMED,ACTIVE
+STATE,Quintana Roo,HIV/AIDS,1005,CONFIRMED,ACTIVE
+STATE,Quintana Roo,HPV,214,CONFIRMED,ACTIVE
+STATE,Quintana Roo,Healthcare-associated infection,2164,CONFIRMED,ACTIVE
+STATE,Quintana Roo,Hepatitis A,66,CONFIRMED,ACTIVE
 STATE,Quintana Roo,Hepatitis B,43,CONFIRMED,ACTIVE
-STATE,Quintana Roo,Hepatitis C,168,CONFIRMED,ACTIVE
-STATE,Quintana Roo,Infectious gastroenteritis,180722,CONFIRMED,ACTIVE
-STATE,Quintana Roo,Influenza,160,CONFIRMED,ACTIVE
+STATE,Quintana Roo,Hepatitis C,172,CONFIRMED,ACTIVE
+STATE,Quintana Roo,Infectious gastroenteritis,184246,CONFIRMED,ACTIVE
+STATE,Quintana Roo,Influenza,165,CONFIRMED,ACTIVE
 STATE,Quintana Roo,Leishmaniasis,349,CONFIRMED,ACTIVE
 STATE,Quintana Roo,Leprosy,6,CONFIRMED,ACTIVE
-STATE,Quintana Roo,Leptospirosis,17,CONFIRMED,ACTIVE
+STATE,Quintana Roo,Leptospirosis,18,CONFIRMED,ACTIVE
 STATE,Quintana Roo,Lymphogranuloma venereum,2,CONFIRMED,ACTIVE
-STATE,Quintana Roo,Meningitis,28,CONFIRMED,ACTIVE
+STATE,Quintana Roo,Meningitis,29,CONFIRMED,ACTIVE
 STATE,Quintana Roo,Mpox,13,CONFIRMED,ACTIVE
-STATE,Quintana Roo,Mumps,116,CONFIRMED,ACTIVE
-STATE,Quintana Roo,Myiasis,25,CONFIRMED,ACTIVE
+STATE,Quintana Roo,Mumps,117,CONFIRMED,ACTIVE
+STATE,Quintana Roo,Myiasis,26,CONFIRMED,ACTIVE
 STATE,Quintana Roo,Other viral hepatitis,5,CONFIRMED,ACTIVE
-STATE,Quintana Roo,Parasitic disease,2673,CONFIRMED,ACTIVE
-STATE,Quintana Roo,Paratyphoid fever,25,CONFIRMED,ACTIVE
+STATE,Quintana Roo,Parasitic disease,2728,CONFIRMED,ACTIVE
+STATE,Quintana Roo,Paratyphoid fever,26,CONFIRMED,ACTIVE
 STATE,Quintana Roo,Pinto disease,3,CONFIRMED,ACTIVE
-STATE,Quintana Roo,Pinworm infection,531,CONFIRMED,ACTIVE
-STATE,Quintana Roo,Pneumonia,6,CONFIRMED,ACTIVE
-STATE,Quintana Roo,Scabies,1459,CONFIRMED,ACTIVE
-STATE,Quintana Roo,Scarlet fever,13,CONFIRMED,ACTIVE
-STATE,Quintana Roo,Strep throat,2367,CONFIRMED,ACTIVE
-STATE,Quintana Roo,Syphilis,512,CONFIRMED,ACTIVE
+STATE,Quintana Roo,Pinworm infection,553,CONFIRMED,ACTIVE
+STATE,Quintana Roo,Pneumonia,1101,CONFIRMED,ACTIVE
+STATE,Quintana Roo,Scabies,1488,CONFIRMED,ACTIVE
+STATE,Quintana Roo,Scarlet fever,14,CONFIRMED,ACTIVE
+STATE,Quintana Roo,Strep throat,2400,CONFIRMED,ACTIVE
+STATE,Quintana Roo,Syphilis,519,CONFIRMED,ACTIVE
 STATE,Quintana Roo,Taeniasis,1,CONFIRMED,ACTIVE
 STATE,Quintana Roo,Toxoplasmosis,7,CONFIRMED,ACTIVE
 STATE,Quintana Roo,Trichinosis,4,CONFIRMED,ACTIVE
-STATE,Quintana Roo,Trichomonas infection,250,CONFIRMED,ACTIVE
+STATE,Quintana Roo,Trichomonas infection,251,CONFIRMED,ACTIVE
 STATE,Quintana Roo,Tuberculosis,447,CONFIRMED,ACTIVE
 STATE,Quintana Roo,Typhoid fever,8,CONFIRMED,ACTIVE
-STATE,Quintana Roo,Urethritis,75027,CONFIRMED,ACTIVE
-STATE,Quintana Roo,Vaginal yeast infection,1711,CONFIRMED,ACTIVE
-STATE,Quintana Roo,Vaginitis,558,CONFIRMED,ACTIVE
-STATE,Quintana Roo,Viral exanthem,754,CONFIRMED,ACTIVE
-STATE,Quintana Roo,Whooping cough,29,CONFIRMED,ACTIVE
-STATE,San Luis Potosí,Acute otitis media,16031,CONFIRMED,ACTIVE
-STATE,San Luis Potosí,Brucellosis,23,CONFIRMED,ACTIVE
+STATE,Quintana Roo,Urethritis,76131,CONFIRMED,ACTIVE
+STATE,Quintana Roo,Vaginal yeast infection,1749,CONFIRMED,ACTIVE
+STATE,Quintana Roo,Vaginitis,734,CONFIRMED,ACTIVE
+STATE,Quintana Roo,Viral exanthem,761,CONFIRMED,ACTIVE
+STATE,Quintana Roo,Whooping cough,35,CONFIRMED,ACTIVE
+STATE,San Luis Potosí,Acute otitis media,16306,CONFIRMED,ACTIVE
+STATE,San Luis Potosí,Brucellosis,24,CONFIRMED,ACTIVE
 STATE,San Luis Potosí,COVID-19,98,CONFIRMED,ACTIVE
-STATE,San Luis Potosí,Chagas disease,16,CONFIRMED,ACTIVE
-STATE,San Luis Potosí,Chancroid,17,CONFIRMED,ACTIVE
-STATE,San Luis Potosí,Chickenpox,1476,CONFIRMED,ACTIVE
+STATE,San Luis Potosí,Chagas disease,17,CONFIRMED,ACTIVE
+STATE,San Luis Potosí,Chancroid,18,CONFIRMED,ACTIVE
+STATE,San Luis Potosí,Chickenpox,1512,CONFIRMED,ACTIVE
+STATE,San Luis Potosí,Common cold,327117,CONFIRMED,ACTIVE
+STATE,San Luis Potosí,Conjunctivitis,14115,CONFIRMED,ACTIVE
+STATE,San Luis Potosí,Conjunctivitis due to virus,2,CONFIRMED,ACTIVE
 STATE,San Luis Potosí,Cysticercosis,7,CONFIRMED,ACTIVE
 STATE,San Luis Potosí,Dengue Severe,3,CONFIRMED,ACTIVE
 STATE,San Luis Potosí,Dengue fever,49,CONFIRMED,ACTIVE
-STATE,San Luis Potosí,Erysipelas,86,CONFIRMED,ACTIVE
-STATE,San Luis Potosí,Genital herpes,89,CONFIRMED,ACTIVE
+STATE,San Luis Potosí,Erysipelas,88,CONFIRMED,ACTIVE
+STATE,San Luis Potosí,Genital herpes,90,CONFIRMED,ACTIVE
 STATE,San Luis Potosí,Gonorrhea,33,CONFIRMED,ACTIVE
-STATE,San Luis Potosí,HIV/AIDS,368,CONFIRMED,ACTIVE
-STATE,San Luis Potosí,HPV,249,CONFIRMED,ACTIVE
+STATE,San Luis Potosí,HIV/AIDS,372,CONFIRMED,ACTIVE
+STATE,San Luis Potosí,HPV,259,CONFIRMED,ACTIVE
+STATE,San Luis Potosí,Healthcare-associated infection,2889,CONFIRMED,ACTIVE
 STATE,San Luis Potosí,Hepatitis A,35,CONFIRMED,ACTIVE
 STATE,San Luis Potosí,Hepatitis B,7,CONFIRMED,ACTIVE
 STATE,San Luis Potosí,Hepatitis C,24,CONFIRMED,ACTIVE
-STATE,San Luis Potosí,Infectious gastroenteritis,144293,CONFIRMED,ACTIVE
-STATE,San Luis Potosí,Influenza,252,CONFIRMED,ACTIVE
+STATE,San Luis Potosí,Infectious gastroenteritis,146633,CONFIRMED,ACTIVE
+STATE,San Luis Potosí,Influenza,256,CONFIRMED,ACTIVE
 STATE,San Luis Potosí,Leptospirosis,3,CONFIRMED,ACTIVE
 STATE,San Luis Potosí,Lymphogranuloma venereum,4,CONFIRMED,ACTIVE
 STATE,San Luis Potosí,Meningitis,8,CONFIRMED,ACTIVE
-STATE,San Luis Potosí,Mumps,112,CONFIRMED,ACTIVE
+STATE,San Luis Potosí,Mumps,114,CONFIRMED,ACTIVE
 STATE,San Luis Potosí,Myiasis,54,CONFIRMED,ACTIVE
-STATE,San Luis Potosí,Other viral hepatitis,23,CONFIRMED,ACTIVE
-STATE,San Luis Potosí,Parasitic disease,1544,CONFIRMED,ACTIVE
-STATE,San Luis Potosí,Paratyphoid fever,9,CONFIRMED,ACTIVE
-STATE,San Luis Potosí,Pinworm infection,100,CONFIRMED,ACTIVE
-STATE,San Luis Potosí,Scabies,462,CONFIRMED,ACTIVE
+STATE,San Luis Potosí,Other viral hepatitis,27,CONFIRMED,ACTIVE
+STATE,San Luis Potosí,Parasitic disease,1556,CONFIRMED,ACTIVE
+STATE,San Luis Potosí,Paratyphoid fever,10,CONFIRMED,ACTIVE
+STATE,San Luis Potosí,Pinworm infection,103,CONFIRMED,ACTIVE
+STATE,San Luis Potosí,Pneumonia,3820,CONFIRMED,ACTIVE
+STATE,San Luis Potosí,Scabies,466,CONFIRMED,ACTIVE
 STATE,San Luis Potosí,Scarlet fever,26,CONFIRMED,ACTIVE
-STATE,San Luis Potosí,Strep throat,653,CONFIRMED,ACTIVE
-STATE,San Luis Potosí,Syphilis,573,CONFIRMED,ACTIVE
+STATE,San Luis Potosí,Strep throat,663,CONFIRMED,ACTIVE
+STATE,San Luis Potosí,Syphilis,582,CONFIRMED,ACTIVE
 STATE,San Luis Potosí,Taeniasis,18,CONFIRMED,ACTIVE
 STATE,San Luis Potosí,Tetanus,1,CONFIRMED,ACTIVE
 STATE,San Luis Potosí,Toxoplasmosis,2,CONFIRMED,ACTIVE
-STATE,San Luis Potosí,Trichomonas infection,308,CONFIRMED,ACTIVE
+STATE,San Luis Potosí,Trichomonas infection,310,CONFIRMED,ACTIVE
 STATE,San Luis Potosí,Tuberculosis,373,CONFIRMED,ACTIVE
-STATE,San Luis Potosí,Typhoid fever,108,CONFIRMED,ACTIVE
-STATE,San Luis Potosí,Urethritis,65664,CONFIRMED,ACTIVE
-STATE,San Luis Potosí,Vaginal yeast infection,2449,CONFIRMED,ACTIVE
-STATE,San Luis Potosí,Vaginitis,670,CONFIRMED,ACTIVE
+STATE,San Luis Potosí,Typhoid fever,109,CONFIRMED,ACTIVE
+STATE,San Luis Potosí,Urethritis,66818,CONFIRMED,ACTIVE
+STATE,San Luis Potosí,Vaginal yeast infection,2489,CONFIRMED,ACTIVE
+STATE,San Luis Potosí,Vaginitis,835,CONFIRMED,ACTIVE
 STATE,San Luis Potosí,Viral exanthem,146,CONFIRMED,ACTIVE
 STATE,San Luis Potosí,Whooping cough,57,CONFIRMED,ACTIVE
-STATE,Sinaloa,Acute otitis media,9945,CONFIRMED,ACTIVE
+STATE,Sinaloa,Acute otitis media,10131,CONFIRMED,ACTIVE
 STATE,Sinaloa,Brucellosis,57,CONFIRMED,ACTIVE
-STATE,Sinaloa,COVID-19,79,CONFIRMED,ACTIVE
+STATE,Sinaloa,COVID-19,80,CONFIRMED,ACTIVE
 STATE,Sinaloa,Chagas disease,6,CONFIRMED,ACTIVE
 STATE,Sinaloa,Chancroid,14,CONFIRMED,ACTIVE
-STATE,Sinaloa,Chickenpox,1153,CONFIRMED,ACTIVE
+STATE,Sinaloa,Chickenpox,1177,CONFIRMED,ACTIVE
+STATE,Sinaloa,Common cold,358307,CONFIRMED,ACTIVE
+STATE,Sinaloa,Conjunctivitis,17270,CONFIRMED,ACTIVE
 STATE,Sinaloa,Conjunctivitis due to virus,5,CONFIRMED,ACTIVE
 STATE,Sinaloa,Cysticercosis,11,CONFIRMED,ACTIVE
-STATE,Sinaloa,Dengue Severe,55,CONFIRMED,ACTIVE
-STATE,Sinaloa,Dengue fever,862,CONFIRMED,ACTIVE
-STATE,Sinaloa,Erysipelas,68,CONFIRMED,ACTIVE
-STATE,Sinaloa,Genital herpes,110,CONFIRMED,ACTIVE
-STATE,Sinaloa,Gonorrhea,63,CONFIRMED,ACTIVE
+STATE,Sinaloa,Dengue Severe,60,CONFIRMED,ACTIVE
+STATE,Sinaloa,Dengue fever,894,CONFIRMED,ACTIVE
+STATE,Sinaloa,Erysipelas,69,CONFIRMED,ACTIVE
+STATE,Sinaloa,Genital herpes,115,CONFIRMED,ACTIVE
+STATE,Sinaloa,Gonorrhea,65,CONFIRMED,ACTIVE
 STATE,Sinaloa,HIV/AIDS,424,CONFIRMED,ACTIVE
-STATE,Sinaloa,HPV,389,CONFIRMED,ACTIVE
-STATE,Sinaloa,Hepatitis A,74,CONFIRMED,ACTIVE
+STATE,Sinaloa,HPV,396,CONFIRMED,ACTIVE
+STATE,Sinaloa,Healthcare-associated infection,1317,CONFIRMED,ACTIVE
+STATE,Sinaloa,Hepatitis A,71,CONFIRMED,ACTIVE
 STATE,Sinaloa,Hepatitis B,41,CONFIRMED,ACTIVE
-STATE,Sinaloa,Hepatitis C,284,CONFIRMED,ACTIVE
-STATE,Sinaloa,Infectious gastroenteritis,135581,CONFIRMED,ACTIVE
-STATE,Sinaloa,Influenza,228,CONFIRMED,ACTIVE
+STATE,Sinaloa,Hepatitis C,286,CONFIRMED,ACTIVE
+STATE,Sinaloa,Infectious gastroenteritis,137643,CONFIRMED,ACTIVE
+STATE,Sinaloa,Influenza,241,CONFIRMED,ACTIVE
 STATE,Sinaloa,Leishmaniasis,1,CONFIRMED,ACTIVE
 STATE,Sinaloa,Leprosy,5,CONFIRMED,ACTIVE
-STATE,Sinaloa,Leptospirosis,97,CONFIRMED,ACTIVE
+STATE,Sinaloa,Leptospirosis,98,CONFIRMED,ACTIVE
 STATE,Sinaloa,Lymphogranuloma venereum,1,CONFIRMED,ACTIVE
-STATE,Sinaloa,Meningitis,66,CONFIRMED,ACTIVE
-STATE,Sinaloa,Mumps,158,CONFIRMED,ACTIVE
+STATE,Sinaloa,Meningitis,67,CONFIRMED,ACTIVE
+STATE,Sinaloa,Mumps,159,CONFIRMED,ACTIVE
 STATE,Sinaloa,Myiasis,14,CONFIRMED,ACTIVE
-STATE,Sinaloa,Other viral hepatitis,72,CONFIRMED,ACTIVE
-STATE,Sinaloa,Parasitic disease,6730,CONFIRMED,ACTIVE
-STATE,Sinaloa,Paratyphoid fever,228,CONFIRMED,ACTIVE
+STATE,Sinaloa,Other viral hepatitis,73,CONFIRMED,ACTIVE
+STATE,Sinaloa,Parasitic disease,6841,CONFIRMED,ACTIVE
+STATE,Sinaloa,Paratyphoid fever,235,CONFIRMED,ACTIVE
 STATE,Sinaloa,Pinto disease,1,CONFIRMED,ACTIVE
-STATE,Sinaloa,Pinworm infection,360,CONFIRMED,ACTIVE
+STATE,Sinaloa,Pinworm infection,367,CONFIRMED,ACTIVE
+STATE,Sinaloa,Pneumonia,4750,CONFIRMED,ACTIVE
 STATE,Sinaloa,Rocky Mountain spotted fever,41,CONFIRMED,ACTIVE
-STATE,Sinaloa,Scabies,1061,CONFIRMED,ACTIVE
+STATE,Sinaloa,Scabies,1079,CONFIRMED,ACTIVE
 STATE,Sinaloa,Scarlet fever,39,CONFIRMED,ACTIVE
-STATE,Sinaloa,Strep throat,1543,CONFIRMED,ACTIVE
-STATE,Sinaloa,Syphilis,830,CONFIRMED,ACTIVE
+STATE,Sinaloa,Strep throat,1583,CONFIRMED,ACTIVE
+STATE,Sinaloa,Syphilis,840,CONFIRMED,ACTIVE
 STATE,Sinaloa,Taeniasis,2,CONFIRMED,ACTIVE
 STATE,Sinaloa,Toxoplasmosis,6,CONFIRMED,ACTIVE
-STATE,Sinaloa,Trichomonas infection,172,CONFIRMED,ACTIVE
-STATE,Sinaloa,Tuberculosis,1172,CONFIRMED,ACTIVE
-STATE,Sinaloa,Typhoid fever,434,CONFIRMED,ACTIVE
-STATE,Sinaloa,Urethritis,74385,CONFIRMED,ACTIVE
-STATE,Sinaloa,Vaginal yeast infection,2192,CONFIRMED,ACTIVE
-STATE,Sinaloa,Vaginitis,117,CONFIRMED,ACTIVE
-STATE,Sinaloa,Viral exanthem,599,CONFIRMED,ACTIVE
-STATE,Sinaloa,Whooping cough,18,CONFIRMED,ACTIVE
-STATE,Sonora,Acute otitis media,8947,CONFIRMED,ACTIVE
+STATE,Sinaloa,Trichomonas infection,173,CONFIRMED,ACTIVE
+STATE,Sinaloa,Tuberculosis,1183,CONFIRMED,ACTIVE
+STATE,Sinaloa,Typhoid fever,443,CONFIRMED,ACTIVE
+STATE,Sinaloa,Urethritis,75738,CONFIRMED,ACTIVE
+STATE,Sinaloa,Vaginal yeast infection,2227,CONFIRMED,ACTIVE
+STATE,Sinaloa,Vaginitis,270,CONFIRMED,ACTIVE
+STATE,Sinaloa,Viral exanthem,600,CONFIRMED,ACTIVE
+STATE,Sinaloa,Whooping cough,20,CONFIRMED,ACTIVE
+STATE,Sonora,Acute otitis media,9145,CONFIRMED,ACTIVE
 STATE,Sonora,Brucellosis,5,CONFIRMED,ACTIVE
-STATE,Sonora,COVID-19,54,CONFIRMED,ACTIVE
+STATE,Sonora,COVID-19,55,CONFIRMED,ACTIVE
 STATE,Sonora,Chagas disease,1,CONFIRMED,ACTIVE
 STATE,Sonora,Chancroid,30,CONFIRMED,ACTIVE
-STATE,Sonora,Chickenpox,771,CONFIRMED,ACTIVE
+STATE,Sonora,Chickenpox,779,CONFIRMED,ACTIVE
+STATE,Sonora,Common cold,314716,CONFIRMED,ACTIVE
+STATE,Sonora,Conjunctivitis,15689,CONFIRMED,ACTIVE
 STATE,Sonora,Conjunctivitis due to virus,1,CONFIRMED,ACTIVE
-STATE,Sonora,Dengue Severe,62,CONFIRMED,ACTIVE
-STATE,Sonora,Dengue fever,2907,CONFIRMED,ACTIVE
-STATE,Sonora,Erysipelas,43,CONFIRMED,ACTIVE
-STATE,Sonora,Genital herpes,172,CONFIRMED,ACTIVE
-STATE,Sonora,Gonorrhea,110,CONFIRMED,ACTIVE
-STATE,Sonora,HIV/AIDS,219,CONFIRMED,ACTIVE
-STATE,Sonora,HPV,123,CONFIRMED,ACTIVE
+STATE,Sonora,Dengue Severe,66,CONFIRMED,ACTIVE
+STATE,Sonora,Dengue fever,3143,CONFIRMED,ACTIVE
+STATE,Sonora,Erysipelas,44,CONFIRMED,ACTIVE
+STATE,Sonora,Genital herpes,178,CONFIRMED,ACTIVE
+STATE,Sonora,Gonorrhea,111,CONFIRMED,ACTIVE
+STATE,Sonora,HIV/AIDS,220,CONFIRMED,ACTIVE
+STATE,Sonora,HPV,124,CONFIRMED,ACTIVE
+STATE,Sonora,Healthcare-associated infection,3230,CONFIRMED,ACTIVE
 STATE,Sonora,Hepatitis A,261,CONFIRMED,ACTIVE
-STATE,Sonora,Hepatitis B,17,CONFIRMED,ACTIVE
-STATE,Sonora,Hepatitis C,202,CONFIRMED,ACTIVE
-STATE,Sonora,Infectious gastroenteritis,172516,CONFIRMED,ACTIVE
-STATE,Sonora,Influenza,104,CONFIRMED,ACTIVE
+STATE,Sonora,Hepatitis B,19,CONFIRMED,ACTIVE
+STATE,Sonora,Hepatitis C,208,CONFIRMED,ACTIVE
+STATE,Sonora,Infectious gastroenteritis,175783,CONFIRMED,ACTIVE
+STATE,Sonora,Influenza,111,CONFIRMED,ACTIVE
 STATE,Sonora,Leprosy,1,CONFIRMED,ACTIVE
 STATE,Sonora,Leptospirosis,10,CONFIRMED,ACTIVE
-STATE,Sonora,Lymphogranuloma venereum,11,CONFIRMED,ACTIVE
-STATE,Sonora,Meningitis,23,CONFIRMED,ACTIVE
+STATE,Sonora,Lymphogranuloma venereum,13,CONFIRMED,ACTIVE
+STATE,Sonora,Meningitis,24,CONFIRMED,ACTIVE
 STATE,Sonora,Mpox,2,CONFIRMED,ACTIVE
-STATE,Sonora,Mumps,152,CONFIRMED,ACTIVE
-STATE,Sonora,Myiasis,5,CONFIRMED,ACTIVE
-STATE,Sonora,Other viral hepatitis,90,CONFIRMED,ACTIVE
-STATE,Sonora,Parasitic disease,2178,CONFIRMED,ACTIVE
+STATE,Sonora,Mumps,157,CONFIRMED,ACTIVE
+STATE,Sonora,Myiasis,6,CONFIRMED,ACTIVE
+STATE,Sonora,Other viral hepatitis,92,CONFIRMED,ACTIVE
+STATE,Sonora,Parasitic disease,2212,CONFIRMED,ACTIVE
 STATE,Sonora,Paratyphoid fever,29,CONFIRMED,ACTIVE
 STATE,Sonora,Pinto disease,1,CONFIRMED,ACTIVE
-STATE,Sonora,Pinworm infection,392,CONFIRMED,ACTIVE
-STATE,Sonora,Pneumonia,1,CONFIRMED,ACTIVE
-STATE,Sonora,Rocky Mountain spotted fever,155,CONFIRMED,ACTIVE
-STATE,Sonora,Scabies,971,CONFIRMED,ACTIVE
+STATE,Sonora,Pinworm infection,409,CONFIRMED,ACTIVE
+STATE,Sonora,Pneumonia,5440,CONFIRMED,ACTIVE
+STATE,Sonora,Rocky Mountain spotted fever,157,CONFIRMED,ACTIVE
+STATE,Sonora,Scabies,982,CONFIRMED,ACTIVE
 STATE,Sonora,Scarlet fever,49,CONFIRMED,ACTIVE
-STATE,Sonora,Strep throat,8189,CONFIRMED,ACTIVE
-STATE,Sonora,Syphilis,538,CONFIRMED,ACTIVE
+STATE,Sonora,Strep throat,8380,CONFIRMED,ACTIVE
+STATE,Sonora,Syphilis,548,CONFIRMED,ACTIVE
 STATE,Sonora,Taeniasis,3,CONFIRMED,ACTIVE
 STATE,Sonora,Toxoplasmosis,1,CONFIRMED,ACTIVE
 STATE,Sonora,Trichinosis,1,CONFIRMED,ACTIVE
-STATE,Sonora,Trichomonas infection,29,CONFIRMED,ACTIVE
+STATE,Sonora,Trichomonas infection,26,CONFIRMED,ACTIVE
 STATE,Sonora,Tuberculosis,943,CONFIRMED,ACTIVE
 STATE,Sonora,Typhoid fever,49,CONFIRMED,ACTIVE
-STATE,Sonora,Urethritis,70594,CONFIRMED,ACTIVE
-STATE,Sonora,Vaginal yeast infection,70,CONFIRMED,ACTIVE
-STATE,Sonora,Vaginitis,211,CONFIRMED,ACTIVE
+STATE,Sonora,Urethritis,71956,CONFIRMED,ACTIVE
+STATE,Sonora,Vaginal yeast infection,71,CONFIRMED,ACTIVE
+STATE,Sonora,Vaginitis,333,CONFIRMED,ACTIVE
 STATE,Sonora,Viral exanthem,851,CONFIRMED,ACTIVE
 STATE,Sonora,Whooping cough,48,CONFIRMED,ACTIVE
-STATE,Tabasco,Acute otitis media,14390,CONFIRMED,ACTIVE
+STATE,Tabasco,Acute otitis media,14712,CONFIRMED,ACTIVE
 STATE,Tabasco,Brucellosis,1,CONFIRMED,ACTIVE
 STATE,Tabasco,COVID-19,54,CONFIRMED,ACTIVE
 STATE,Tabasco,Chagas disease,13,CONFIRMED,ACTIVE
 STATE,Tabasco,Chancroid,12,CONFIRMED,ACTIVE
-STATE,Tabasco,Chickenpox,1234,CONFIRMED,ACTIVE
+STATE,Tabasco,Chickenpox,1261,CONFIRMED,ACTIVE
+STATE,Tabasco,Common cold,411747,CONFIRMED,ACTIVE
+STATE,Tabasco,Conjunctivitis,15497,CONFIRMED,ACTIVE
 STATE,Tabasco,Cysticercosis,1,CONFIRMED,ACTIVE
-STATE,Tabasco,Dengue Severe,18,CONFIRMED,ACTIVE
-STATE,Tabasco,Dengue fever,893,CONFIRMED,ACTIVE
-STATE,Tabasco,Erysipelas,649,CONFIRMED,ACTIVE
-STATE,Tabasco,Genital herpes,107,CONFIRMED,ACTIVE
-STATE,Tabasco,Gonorrhea,148,CONFIRMED,ACTIVE
-STATE,Tabasco,HIV/AIDS,350,CONFIRMED,ACTIVE
-STATE,Tabasco,HPV,62,CONFIRMED,ACTIVE
+STATE,Tabasco,Dengue Severe,21,CONFIRMED,ACTIVE
+STATE,Tabasco,Dengue fever,936,CONFIRMED,ACTIVE
+STATE,Tabasco,Erysipelas,660,CONFIRMED,ACTIVE
+STATE,Tabasco,Genital herpes,110,CONFIRMED,ACTIVE
+STATE,Tabasco,Gonorrhea,152,CONFIRMED,ACTIVE
+STATE,Tabasco,HIV/AIDS,357,CONFIRMED,ACTIVE
+STATE,Tabasco,HPV,63,CONFIRMED,ACTIVE
+STATE,Tabasco,Healthcare-associated infection,1571,CONFIRMED,ACTIVE
 STATE,Tabasco,Hepatitis A,99,CONFIRMED,ACTIVE
 STATE,Tabasco,Hepatitis B,8,CONFIRMED,ACTIVE
-STATE,Tabasco,Hepatitis C,79,CONFIRMED,ACTIVE
-STATE,Tabasco,Infectious gastroenteritis,193983,CONFIRMED,ACTIVE
-STATE,Tabasco,Influenza,222,CONFIRMED,ACTIVE
-STATE,Tabasco,Leishmaniasis,128,CONFIRMED,ACTIVE
-STATE,Tabasco,Leptospirosis,22,CONFIRMED,ACTIVE
+STATE,Tabasco,Hepatitis C,81,CONFIRMED,ACTIVE
+STATE,Tabasco,Infectious gastroenteritis,198863,CONFIRMED,ACTIVE
+STATE,Tabasco,Influenza,224,CONFIRMED,ACTIVE
+STATE,Tabasco,Leishmaniasis,129,CONFIRMED,ACTIVE
+STATE,Tabasco,Leptospirosis,23,CONFIRMED,ACTIVE
 STATE,Tabasco,Meningitis,28,CONFIRMED,ACTIVE
-STATE,Tabasco,Mumps,118,CONFIRMED,ACTIVE
+STATE,Tabasco,Mumps,120,CONFIRMED,ACTIVE
 STATE,Tabasco,Myiasis,15,CONFIRMED,ACTIVE
 STATE,Tabasco,Other viral hepatitis,12,CONFIRMED,ACTIVE
-STATE,Tabasco,Parasitic disease,11281,CONFIRMED,ACTIVE
-STATE,Tabasco,Paratyphoid fever,162,CONFIRMED,ACTIVE
-STATE,Tabasco,Pinworm infection,228,CONFIRMED,ACTIVE
-STATE,Tabasco,Pneumonia,3,CONFIRMED,ACTIVE
+STATE,Tabasco,Parasitic disease,18632,CONFIRMED,ACTIVE
+STATE,Tabasco,Paratyphoid fever,165,CONFIRMED,ACTIVE
+STATE,Tabasco,Pinworm infection,250,CONFIRMED,ACTIVE
+STATE,Tabasco,Pneumonia,2145,CONFIRMED,ACTIVE
 STATE,Tabasco,Rocky Mountain spotted fever,1,CONFIRMED,ACTIVE
-STATE,Tabasco,Scabies,1354,CONFIRMED,ACTIVE
+STATE,Tabasco,Scabies,1381,CONFIRMED,ACTIVE
 STATE,Tabasco,Scarlet fever,2,CONFIRMED,ACTIVE
-STATE,Tabasco,Strep throat,5937,CONFIRMED,ACTIVE
-STATE,Tabasco,Syphilis,125,CONFIRMED,ACTIVE
+STATE,Tabasco,Strep throat,6174,CONFIRMED,ACTIVE
+STATE,Tabasco,Syphilis,130,CONFIRMED,ACTIVE
 STATE,Tabasco,Tetanus,2,CONFIRMED,ACTIVE
 STATE,Tabasco,Toxoplasmosis,1,CONFIRMED,ACTIVE
-STATE,Tabasco,Trichomonas infection,212,CONFIRMED,ACTIVE
-STATE,Tabasco,Tuberculosis,728,CONFIRMED,ACTIVE
-STATE,Tabasco,Typhoid fever,285,CONFIRMED,ACTIVE
-STATE,Tabasco,Urethritis,106188,CONFIRMED,ACTIVE
-STATE,Tabasco,Vaginal yeast infection,3536,CONFIRMED,ACTIVE
-STATE,Tabasco,Vaginitis,461,CONFIRMED,ACTIVE
-STATE,Tabasco,Viral exanthem,611,CONFIRMED,ACTIVE
+STATE,Tabasco,Trichomonas infection,216,CONFIRMED,ACTIVE
+STATE,Tabasco,Tuberculosis,742,CONFIRMED,ACTIVE
+STATE,Tabasco,Typhoid fever,286,CONFIRMED,ACTIVE
+STATE,Tabasco,Urethritis,108280,CONFIRMED,ACTIVE
+STATE,Tabasco,Vaginal yeast infection,3605,CONFIRMED,ACTIVE
+STATE,Tabasco,Vaginitis,914,CONFIRMED,ACTIVE
+STATE,Tabasco,Viral exanthem,615,CONFIRMED,ACTIVE
 STATE,Tabasco,Whooping cough,10,CONFIRMED,ACTIVE
-STATE,Tamaulipas,Acute otitis media,46077,CONFIRMED,ACTIVE
+STATE,Tamaulipas,Acute otitis media,47055,CONFIRMED,ACTIVE
 STATE,Tamaulipas,Brucellosis,26,CONFIRMED,ACTIVE
 STATE,Tamaulipas,COVID-19,46,CONFIRMED,ACTIVE
 STATE,Tamaulipas,Chagas disease,35,CONFIRMED,ACTIVE
 STATE,Tamaulipas,Chancroid,25,CONFIRMED,ACTIVE
-STATE,Tamaulipas,Chickenpox,2048,CONFIRMED,ACTIVE
+STATE,Tamaulipas,Chickenpox,2084,CONFIRMED,ACTIVE
+STATE,Tamaulipas,Common cold,527141,CONFIRMED,ACTIVE
+STATE,Tamaulipas,Conjunctivitis,33010,CONFIRMED,ACTIVE
 STATE,Tamaulipas,Conjunctivitis due to virus,26,CONFIRMED,ACTIVE
 STATE,Tamaulipas,Cysticercosis,9,CONFIRMED,ACTIVE
 STATE,Tamaulipas,Dengue Severe,2,CONFIRMED,ACTIVE
 STATE,Tamaulipas,Dengue fever,62,CONFIRMED,ACTIVE
-STATE,Tamaulipas,Erysipelas,882,CONFIRMED,ACTIVE
-STATE,Tamaulipas,Genital herpes,369,CONFIRMED,ACTIVE
-STATE,Tamaulipas,Gonorrhea,332,CONFIRMED,ACTIVE
-STATE,Tamaulipas,HIV/AIDS,312,CONFIRMED,ACTIVE
-STATE,Tamaulipas,HPV,454,CONFIRMED,ACTIVE
-STATE,Tamaulipas,Hepatitis A,60,CONFIRMED,ACTIVE
-STATE,Tamaulipas,Hepatitis B,37,CONFIRMED,ACTIVE
-STATE,Tamaulipas,Hepatitis C,176,CONFIRMED,ACTIVE
-STATE,Tamaulipas,Infectious gastroenteritis,304422,CONFIRMED,ACTIVE
-STATE,Tamaulipas,Influenza,73,CONFIRMED,ACTIVE
+STATE,Tamaulipas,Erysipelas,899,CONFIRMED,ACTIVE
+STATE,Tamaulipas,Genital herpes,377,CONFIRMED,ACTIVE
+STATE,Tamaulipas,Gonorrhea,342,CONFIRMED,ACTIVE
+STATE,Tamaulipas,HIV/AIDS,322,CONFIRMED,ACTIVE
+STATE,Tamaulipas,HPV,463,CONFIRMED,ACTIVE
+STATE,Tamaulipas,Healthcare-associated infection,3205,CONFIRMED,ACTIVE
+STATE,Tamaulipas,Hepatitis A,61,CONFIRMED,ACTIVE
+STATE,Tamaulipas,Hepatitis B,38,CONFIRMED,ACTIVE
+STATE,Tamaulipas,Hepatitis C,178,CONFIRMED,ACTIVE
+STATE,Tamaulipas,Infectious gastroenteritis,310155,CONFIRMED,ACTIVE
+STATE,Tamaulipas,Influenza,82,CONFIRMED,ACTIVE
 STATE,Tamaulipas,Leprosy,2,CONFIRMED,ACTIVE
 STATE,Tamaulipas,Lymphogranuloma venereum,9,CONFIRMED,ACTIVE
-STATE,Tamaulipas,Meningitis,75,CONFIRMED,ACTIVE
-STATE,Tamaulipas,Mumps,246,CONFIRMED,ACTIVE
-STATE,Tamaulipas,Myiasis,11,CONFIRMED,ACTIVE
+STATE,Tamaulipas,Meningitis,76,CONFIRMED,ACTIVE
+STATE,Tamaulipas,Mumps,250,CONFIRMED,ACTIVE
+STATE,Tamaulipas,Myiasis,12,CONFIRMED,ACTIVE
 STATE,Tamaulipas,Other viral hepatitis,59,CONFIRMED,ACTIVE
-STATE,Tamaulipas,Parasitic disease,3000,CONFIRMED,ACTIVE
-STATE,Tamaulipas,Paratyphoid fever,108,CONFIRMED,ACTIVE
+STATE,Tamaulipas,Parasitic disease,3050,CONFIRMED,ACTIVE
+STATE,Tamaulipas,Paratyphoid fever,110,CONFIRMED,ACTIVE
 STATE,Tamaulipas,Pinto disease,5,CONFIRMED,ACTIVE
-STATE,Tamaulipas,Pinworm infection,312,CONFIRMED,ACTIVE
-STATE,Tamaulipas,Pneumonia,4,CONFIRMED,ACTIVE
+STATE,Tamaulipas,Pinworm infection,318,CONFIRMED,ACTIVE
+STATE,Tamaulipas,Pneumonia,4607,CONFIRMED,ACTIVE
 STATE,Tamaulipas,Rocky Mountain spotted fever,5,CONFIRMED,ACTIVE
-STATE,Tamaulipas,Scabies,1546,CONFIRMED,ACTIVE
-STATE,Tamaulipas,Scarlet fever,25,CONFIRMED,ACTIVE
-STATE,Tamaulipas,Strep throat,38871,CONFIRMED,ACTIVE
-STATE,Tamaulipas,Syphilis,1612,CONFIRMED,ACTIVE
+STATE,Tamaulipas,Scabies,1579,CONFIRMED,ACTIVE
+STATE,Tamaulipas,Scarlet fever,26,CONFIRMED,ACTIVE
+STATE,Tamaulipas,Strep throat,39766,CONFIRMED,ACTIVE
+STATE,Tamaulipas,Syphilis,1640,CONFIRMED,ACTIVE
 STATE,Tamaulipas,Taeniasis,7,CONFIRMED,ACTIVE
 STATE,Tamaulipas,Tetanus,1,CONFIRMED,ACTIVE
 STATE,Tamaulipas,Toxoplasmosis,2,CONFIRMED,ACTIVE
-STATE,Tamaulipas,Trichomonas infection,658,CONFIRMED,ACTIVE
+STATE,Tamaulipas,Trichomonas infection,670,CONFIRMED,ACTIVE
 STATE,Tamaulipas,Tuberculosis,1163,CONFIRMED,ACTIVE
-STATE,Tamaulipas,Typhoid fever,566,CONFIRMED,ACTIVE
-STATE,Tamaulipas,Urethritis,122519,CONFIRMED,ACTIVE
-STATE,Tamaulipas,Vaginal yeast infection,6489,CONFIRMED,ACTIVE
-STATE,Tamaulipas,Vaginitis,290,CONFIRMED,ACTIVE
-STATE,Tamaulipas,Viral exanthem,164,CONFIRMED,ACTIVE
+STATE,Tamaulipas,Typhoid fever,581,CONFIRMED,ACTIVE
+STATE,Tamaulipas,Urethritis,124954,CONFIRMED,ACTIVE
+STATE,Tamaulipas,Vaginal yeast infection,6603,CONFIRMED,ACTIVE
+STATE,Tamaulipas,Vaginitis,584,CONFIRMED,ACTIVE
+STATE,Tamaulipas,Viral exanthem,167,CONFIRMED,ACTIVE
 STATE,Tamaulipas,Whooping cough,17,CONFIRMED,ACTIVE
-STATE,Tlaxcala,Acute otitis media,8176,CONFIRMED,ACTIVE
+STATE,Tlaxcala,Acute otitis media,8360,CONFIRMED,ACTIVE
 STATE,Tlaxcala,Brucellosis,10,CONFIRMED,ACTIVE
 STATE,Tlaxcala,COVID-19,83,CONFIRMED,ACTIVE
-STATE,Tlaxcala,Chagas disease,5,CONFIRMED,ACTIVE
+STATE,Tlaxcala,Chagas disease,6,CONFIRMED,ACTIVE
 STATE,Tlaxcala,Chancroid,8,CONFIRMED,ACTIVE
-STATE,Tlaxcala,Chickenpox,273,CONFIRMED,ACTIVE
-STATE,Tlaxcala,Conjunctivitis due to virus,8,CONFIRMED,ACTIVE
+STATE,Tlaxcala,Chickenpox,277,CONFIRMED,ACTIVE
+STATE,Tlaxcala,Common cold,284689,CONFIRMED,ACTIVE
+STATE,Tlaxcala,Conjunctivitis,11696,CONFIRMED,ACTIVE
+STATE,Tlaxcala,Conjunctivitis due to virus,7,CONFIRMED,ACTIVE
 STATE,Tlaxcala,Cysticercosis,3,CONFIRMED,ACTIVE
 STATE,Tlaxcala,Erysipelas,29,CONFIRMED,ACTIVE
 STATE,Tlaxcala,Genital herpes,63,CONFIRMED,ACTIVE
 STATE,Tlaxcala,Gonorrhea,124,CONFIRMED,ACTIVE
-STATE,Tlaxcala,HIV/AIDS,123,CONFIRMED,ACTIVE
-STATE,Tlaxcala,HPV,307,CONFIRMED,ACTIVE
+STATE,Tlaxcala,HIV/AIDS,126,CONFIRMED,ACTIVE
+STATE,Tlaxcala,HPV,310,CONFIRMED,ACTIVE
+STATE,Tlaxcala,Healthcare-associated infection,1086,CONFIRMED,ACTIVE
 STATE,Tlaxcala,Hepatitis A,14,CONFIRMED,ACTIVE
 STATE,Tlaxcala,Hepatitis B,6,CONFIRMED,ACTIVE
-STATE,Tlaxcala,Hepatitis C,22,CONFIRMED,ACTIVE
-STATE,Tlaxcala,Infectious gastroenteritis,152566,CONFIRMED,ACTIVE
-STATE,Tlaxcala,Influenza,186,CONFIRMED,ACTIVE
+STATE,Tlaxcala,Hepatitis C,21,CONFIRMED,ACTIVE
+STATE,Tlaxcala,Infectious gastroenteritis,78407,CONFIRMED,ACTIVE
+STATE,Tlaxcala,Influenza,198,CONFIRMED,ACTIVE
 STATE,Tlaxcala,Leptospirosis,1,CONFIRMED,ACTIVE
 STATE,Tlaxcala,Lymphogranuloma venereum,4,CONFIRMED,ACTIVE
 STATE,Tlaxcala,Meningitis,40,CONFIRMED,ACTIVE
 STATE,Tlaxcala,Mumps,40,CONFIRMED,ACTIVE
 STATE,Tlaxcala,Myiasis,3,CONFIRMED,ACTIVE
-STATE,Tlaxcala,Other viral hepatitis,20,CONFIRMED,ACTIVE
-STATE,Tlaxcala,Parasitic disease,407,CONFIRMED,ACTIVE
+STATE,Tlaxcala,Other viral hepatitis,21,CONFIRMED,ACTIVE
+STATE,Tlaxcala,Parasitic disease,422,CONFIRMED,ACTIVE
 STATE,Tlaxcala,Paratyphoid fever,14,CONFIRMED,ACTIVE
 STATE,Tlaxcala,Pinto disease,1,CONFIRMED,ACTIVE
-STATE,Tlaxcala,Pinworm infection,114,CONFIRMED,ACTIVE
-STATE,Tlaxcala,Scabies,106,CONFIRMED,ACTIVE
+STATE,Tlaxcala,Pinworm infection,73,CONFIRMED,ACTIVE
+STATE,Tlaxcala,Pneumonia,1292,CONFIRMED,ACTIVE
+STATE,Tlaxcala,Scabies,109,CONFIRMED,ACTIVE
 STATE,Tlaxcala,Scarlet fever,23,CONFIRMED,ACTIVE
-STATE,Tlaxcala,Strep throat,2747,CONFIRMED,ACTIVE
-STATE,Tlaxcala,Syphilis,97,CONFIRMED,ACTIVE
-STATE,Tlaxcala,Trichomonas infection,224,CONFIRMED,ACTIVE
+STATE,Tlaxcala,Strep throat,2816,CONFIRMED,ACTIVE
+STATE,Tlaxcala,Syphilis,100,CONFIRMED,ACTIVE
+STATE,Tlaxcala,Trichomonas infection,232,CONFIRMED,ACTIVE
 STATE,Tlaxcala,Tuberculosis,49,CONFIRMED,ACTIVE
 STATE,Tlaxcala,Typhoid fever,171,CONFIRMED,ACTIVE
-STATE,Tlaxcala,Urethritis,675,CONFIRMED,ACTIVE
-STATE,Tlaxcala,Vaginal yeast infection,107,CONFIRMED,ACTIVE
-STATE,Tlaxcala,Vaginitis,183,CONFIRMED,ACTIVE
-STATE,Tlaxcala,Viral exanthem,210,CONFIRMED,ACTIVE
+STATE,Tlaxcala,Urethritis,366,CONFIRMED,ACTIVE
+STATE,Tlaxcala,Vaginal yeast infection,110,CONFIRMED,ACTIVE
+STATE,Tlaxcala,Vaginitis,432,CONFIRMED,ACTIVE
+STATE,Tlaxcala,Viral exanthem,234,CONFIRMED,ACTIVE
 STATE,Tlaxcala,Whooping cough,5,CONFIRMED,ACTIVE
-STATE,Veracruz,Acute otitis media,26003,CONFIRMED,ACTIVE
-STATE,Veracruz,Brucellosis,67,CONFIRMED,ACTIVE
-STATE,Veracruz,COVID-19,26,CONFIRMED,ACTIVE
-STATE,Veracruz,Chagas disease,76,CONFIRMED,ACTIVE
+STATE,Veracruz,Acute otitis media,26507,CONFIRMED,ACTIVE
+STATE,Veracruz,Brucellosis,68,CONFIRMED,ACTIVE
+STATE,Veracruz,COVID-19,27,CONFIRMED,ACTIVE
+STATE,Veracruz,Chagas disease,77,CONFIRMED,ACTIVE
 STATE,Veracruz,Chancroid,18,CONFIRMED,ACTIVE
-STATE,Veracruz,Chickenpox,3016,CONFIRMED,ACTIVE
-STATE,Veracruz,Conjunctivitis due to virus,14,CONFIRMED,ACTIVE
+STATE,Veracruz,Chickenpox,3081,CONFIRMED,ACTIVE
+STATE,Veracruz,Common cold,692165,CONFIRMED,ACTIVE
+STATE,Veracruz,Conjunctivitis,38568,CONFIRMED,ACTIVE
+STATE,Veracruz,Conjunctivitis due to virus,13,CONFIRMED,ACTIVE
 STATE,Veracruz,Cysticercosis,11,CONFIRMED,ACTIVE
-STATE,Veracruz,Dengue Severe,41,CONFIRMED,ACTIVE
-STATE,Veracruz,Dengue fever,1513,CONFIRMED,ACTIVE
-STATE,Veracruz,Erysipelas,1692,CONFIRMED,ACTIVE
-STATE,Veracruz,Genital herpes,285,CONFIRMED,ACTIVE
-STATE,Veracruz,Gonorrhea,263,CONFIRMED,ACTIVE
-STATE,Veracruz,HIV/AIDS,1342,CONFIRMED,ACTIVE
-STATE,Veracruz,HPV,383,CONFIRMED,ACTIVE
+STATE,Veracruz,Dengue Severe,42,CONFIRMED,ACTIVE
+STATE,Veracruz,Dengue fever,1552,CONFIRMED,ACTIVE
+STATE,Veracruz,Erysipelas,1732,CONFIRMED,ACTIVE
+STATE,Veracruz,Genital herpes,291,CONFIRMED,ACTIVE
+STATE,Veracruz,Gonorrhea,260,CONFIRMED,ACTIVE
+STATE,Veracruz,HIV/AIDS,1357,CONFIRMED,ACTIVE
+STATE,Veracruz,HPV,393,CONFIRMED,ACTIVE
+STATE,Veracruz,Healthcare-associated infection,5958,CONFIRMED,ACTIVE
 STATE,Veracruz,Hepatitis A,101,CONFIRMED,ACTIVE
 STATE,Veracruz,Hepatitis B,38,CONFIRMED,ACTIVE
-STATE,Veracruz,Hepatitis C,118,CONFIRMED,ACTIVE
-STATE,Veracruz,Infectious gastroenteritis,381217,CONFIRMED,ACTIVE
-STATE,Veracruz,Influenza,231,CONFIRMED,ACTIVE
+STATE,Veracruz,Hepatitis C,123,CONFIRMED,ACTIVE
+STATE,Veracruz,Infectious gastroenteritis,305181,CONFIRMED,ACTIVE
+STATE,Veracruz,Influenza,236,CONFIRMED,ACTIVE
 STATE,Veracruz,Leishmaniasis,4,CONFIRMED,ACTIVE
-STATE,Veracruz,Leptospirosis,135,CONFIRMED,ACTIVE
+STATE,Veracruz,Leptospirosis,138,CONFIRMED,ACTIVE
 STATE,Veracruz,Lymphogranuloma venereum,10,CONFIRMED,ACTIVE
-STATE,Veracruz,Meningitis,9,CONFIRMED,ACTIVE
-STATE,Veracruz,Mumps,139,CONFIRMED,ACTIVE
+STATE,Veracruz,Meningitis,15,CONFIRMED,ACTIVE
+STATE,Veracruz,Mumps,141,CONFIRMED,ACTIVE
 STATE,Veracruz,Myiasis,146,CONFIRMED,ACTIVE
-STATE,Veracruz,Other viral hepatitis,37,CONFIRMED,ACTIVE
-STATE,Veracruz,Parasitic disease,10698,CONFIRMED,ACTIVE
-STATE,Veracruz,Paratyphoid fever,283,CONFIRMED,ACTIVE
-STATE,Veracruz,Pinto disease,19,CONFIRMED,ACTIVE
-STATE,Veracruz,Pinworm infection,388,CONFIRMED,ACTIVE
-STATE,Veracruz,Pneumonia,3,CONFIRMED,ACTIVE
+STATE,Veracruz,Other viral hepatitis,32,CONFIRMED,ACTIVE
+STATE,Veracruz,Parasitic disease,10923,CONFIRMED,ACTIVE
+STATE,Veracruz,Paratyphoid fever,290,CONFIRMED,ACTIVE
+STATE,Veracruz,Pinto disease,20,CONFIRMED,ACTIVE
+STATE,Veracruz,Pinworm infection,396,CONFIRMED,ACTIVE
+STATE,Veracruz,Pneumonia,5041,CONFIRMED,ACTIVE
 STATE,Veracruz,Rocky Mountain spotted fever,4,CONFIRMED,ACTIVE
-STATE,Veracruz,Scabies,2248,CONFIRMED,ACTIVE
-STATE,Veracruz,Scarlet fever,22,CONFIRMED,ACTIVE
-STATE,Veracruz,Strep throat,17929,CONFIRMED,ACTIVE
-STATE,Veracruz,Syphilis,548,CONFIRMED,ACTIVE
-STATE,Veracruz,Taeniasis,10,CONFIRMED,ACTIVE
+STATE,Veracruz,Scabies,2292,CONFIRMED,ACTIVE
+STATE,Veracruz,Scarlet fever,24,CONFIRMED,ACTIVE
+STATE,Veracruz,Strep throat,18290,CONFIRMED,ACTIVE
+STATE,Veracruz,Syphilis,562,CONFIRMED,ACTIVE
+STATE,Veracruz,Taeniasis,11,CONFIRMED,ACTIVE
 STATE,Veracruz,Tetanus,4,CONFIRMED,ACTIVE
 STATE,Veracruz,Toxoplasmosis,12,CONFIRMED,ACTIVE
-STATE,Veracruz,Trichomonas infection,1254,CONFIRMED,ACTIVE
-STATE,Veracruz,Tuberculosis,1973,CONFIRMED,ACTIVE
-STATE,Veracruz,Typhoid fever,794,CONFIRMED,ACTIVE
-STATE,Veracruz,Urethritis,190313,CONFIRMED,ACTIVE
-STATE,Veracruz,Vaginal yeast infection,10252,CONFIRMED,ACTIVE
-STATE,Veracruz,Vaginitis,512,CONFIRMED,ACTIVE
-STATE,Veracruz,Viral exanthem,651,CONFIRMED,ACTIVE
-STATE,Veracruz,Whooping cough,35,CONFIRMED,ACTIVE
-STATE,Yucatán,Acute otitis media,4309,CONFIRMED,ACTIVE
+STATE,Veracruz,Trichomonas infection,1279,CONFIRMED,ACTIVE
+STATE,Veracruz,Tuberculosis,1985,CONFIRMED,ACTIVE
+STATE,Veracruz,Typhoid fever,807,CONFIRMED,ACTIVE
+STATE,Veracruz,Urethritis,193854,CONFIRMED,ACTIVE
+STATE,Veracruz,Vaginal yeast infection,10500,CONFIRMED,ACTIVE
+STATE,Veracruz,Vaginitis,359,CONFIRMED,ACTIVE
+STATE,Veracruz,Viral exanthem,657,CONFIRMED,ACTIVE
+STATE,Veracruz,Whooping cough,37,CONFIRMED,ACTIVE
+STATE,Yucatán,Acute otitis media,4397,CONFIRMED,ACTIVE
 STATE,Yucatán,Brucellosis,10,CONFIRMED,ACTIVE
 STATE,Yucatán,COVID-19,83,CONFIRMED,ACTIVE
-STATE,Yucatán,Chagas disease,53,CONFIRMED,ACTIVE
-STATE,Yucatán,Chancroid,7,CONFIRMED,ACTIVE
-STATE,Yucatán,Chickenpox,1486,CONFIRMED,ACTIVE
+STATE,Yucatán,Chagas disease,54,CONFIRMED,ACTIVE
+STATE,Yucatán,Chancroid,8,CONFIRMED,ACTIVE
+STATE,Yucatán,Chickenpox,1513,CONFIRMED,ACTIVE
+STATE,Yucatán,Common cold,272133,CONFIRMED,ACTIVE
+STATE,Yucatán,Conjunctivitis,12804,CONFIRMED,ACTIVE
 STATE,Yucatán,Conjunctivitis due to virus,1,CONFIRMED,ACTIVE
 STATE,Yucatán,Dengue Severe,1,CONFIRMED,ACTIVE
-STATE,Yucatán,Dengue fever,158,CONFIRMED,ACTIVE
-STATE,Yucatán,Erysipelas,215,CONFIRMED,ACTIVE
+STATE,Yucatán,Dengue fever,177,CONFIRMED,ACTIVE
+STATE,Yucatán,Erysipelas,222,CONFIRMED,ACTIVE
 STATE,Yucatán,Genital herpes,54,CONFIRMED,ACTIVE
-STATE,Yucatán,Gonorrhea,78,CONFIRMED,ACTIVE
-STATE,Yucatán,HIV/AIDS,628,CONFIRMED,ACTIVE
+STATE,Yucatán,Gonorrhea,86,CONFIRMED,ACTIVE
+STATE,Yucatán,HIV/AIDS,645,CONFIRMED,ACTIVE
 STATE,Yucatán,HPV,64,CONFIRMED,ACTIVE
-STATE,Yucatán,Hepatitis A,114,CONFIRMED,ACTIVE
+STATE,Yucatán,Healthcare-associated infection,2555,CONFIRMED,ACTIVE
+STATE,Yucatán,Hepatitis A,117,CONFIRMED,ACTIVE
 STATE,Yucatán,Hepatitis B,62,CONFIRMED,ACTIVE
-STATE,Yucatán,Hepatitis C,114,CONFIRMED,ACTIVE
-STATE,Yucatán,Infectious gastroenteritis,135889,CONFIRMED,ACTIVE
-STATE,Yucatán,Influenza,481,CONFIRMED,ACTIVE
+STATE,Yucatán,Hepatitis C,118,CONFIRMED,ACTIVE
+STATE,Yucatán,Infectious gastroenteritis,138552,CONFIRMED,ACTIVE
+STATE,Yucatán,Influenza,488,CONFIRMED,ACTIVE
 STATE,Yucatán,Leishmaniasis,34,CONFIRMED,ACTIVE
 STATE,Yucatán,Leprosy,1,CONFIRMED,ACTIVE
 STATE,Yucatán,Leptospirosis,21,CONFIRMED,ACTIVE
 STATE,Yucatán,Lymphogranuloma venereum,4,CONFIRMED,ACTIVE
 STATE,Yucatán,Meningitis,10,CONFIRMED,ACTIVE
 STATE,Yucatán,Mpox,24,CONFIRMED,ACTIVE
-STATE,Yucatán,Mumps,87,CONFIRMED,ACTIVE
-STATE,Yucatán,Myiasis,69,CONFIRMED,ACTIVE
-STATE,Yucatán,Other viral hepatitis,7,CONFIRMED,ACTIVE
-STATE,Yucatán,Parasitic disease,3903,CONFIRMED,ACTIVE
-STATE,Yucatán,Paratyphoid fever,31,CONFIRMED,ACTIVE
-STATE,Yucatán,Pinworm infection,772,CONFIRMED,ACTIVE
-STATE,Yucatán,Pneumonia,4,CONFIRMED,ACTIVE
-STATE,Yucatán,Rocky Mountain spotted fever,5,CONFIRMED,ACTIVE
-STATE,Yucatán,Scabies,988,CONFIRMED,ACTIVE
+STATE,Yucatán,Mumps,89,CONFIRMED,ACTIVE
+STATE,Yucatán,Myiasis,72,CONFIRMED,ACTIVE
+STATE,Yucatán,Other viral hepatitis,8,CONFIRMED,ACTIVE
+STATE,Yucatán,Parasitic disease,3966,CONFIRMED,ACTIVE
+STATE,Yucatán,Paratyphoid fever,32,CONFIRMED,ACTIVE
+STATE,Yucatán,Pinworm infection,782,CONFIRMED,ACTIVE
+STATE,Yucatán,Pneumonia,1970,CONFIRMED,ACTIVE
+STATE,Yucatán,Rocky Mountain spotted fever,6,CONFIRMED,ACTIVE
+STATE,Yucatán,Scabies,1019,CONFIRMED,ACTIVE
 STATE,Yucatán,Scarlet fever,9,CONFIRMED,ACTIVE
-STATE,Yucatán,Strep throat,633,CONFIRMED,ACTIVE
-STATE,Yucatán,Syphilis,612,CONFIRMED,ACTIVE
-STATE,Yucatán,Taeniasis,42,CONFIRMED,ACTIVE
+STATE,Yucatán,Strep throat,634,CONFIRMED,ACTIVE
+STATE,Yucatán,Syphilis,627,CONFIRMED,ACTIVE
+STATE,Yucatán,Taeniasis,43,CONFIRMED,ACTIVE
 STATE,Yucatán,Tetanus,1,CONFIRMED,ACTIVE
 STATE,Yucatán,Toxoplasmosis,6,CONFIRMED,ACTIVE
 STATE,Yucatán,Trichomonas infection,81,CONFIRMED,ACTIVE
 STATE,Yucatán,Tuberculosis,260,CONFIRMED,ACTIVE
 STATE,Yucatán,Typhoid fever,6,CONFIRMED,ACTIVE
-STATE,Yucatán,Urethritis,500,CONFIRMED,ACTIVE
-STATE,Yucatán,Vaginal yeast infection,1389,CONFIRMED,ACTIVE
-STATE,Yucatán,Vaginitis,788,CONFIRMED,ACTIVE
-STATE,Yucatán,Viral exanthem,266,CONFIRMED,ACTIVE
+STATE,Yucatán,Urethritis,266,CONFIRMED,ACTIVE
+STATE,Yucatán,Vaginal yeast infection,1406,CONFIRMED,ACTIVE
+STATE,Yucatán,Vaginitis,976,CONFIRMED,ACTIVE
+STATE,Yucatán,Viral exanthem,268,CONFIRMED,ACTIVE
 STATE,Yucatán,Whooping cough,33,CONFIRMED,ACTIVE
-STATE,Zacatecas,Acute otitis media,23692,CONFIRMED,ACTIVE
+STATE,Zacatecas,Acute otitis media,24235,CONFIRMED,ACTIVE
 STATE,Zacatecas,Brucellosis,15,CONFIRMED,ACTIVE
 STATE,Zacatecas,COVID-19,82,CONFIRMED,ACTIVE
 STATE,Zacatecas,Chagas disease,6,CONFIRMED,ACTIVE
 STATE,Zacatecas,Chancroid,13,CONFIRMED,ACTIVE
-STATE,Zacatecas,Chickenpox,609,CONFIRMED,ACTIVE
+STATE,Zacatecas,Chickenpox,618,CONFIRMED,ACTIVE
+STATE,Zacatecas,Common cold,463716,CONFIRMED,ACTIVE
+STATE,Zacatecas,Conjunctivitis,17099,CONFIRMED,ACTIVE
 STATE,Zacatecas,Dengue fever,23,CONFIRMED,ACTIVE
-STATE,Zacatecas,Erysipelas,2,CONFIRMED,ACTIVE
-STATE,Zacatecas,Genital herpes,78,CONFIRMED,ACTIVE
-STATE,Zacatecas,Gonorrhea,129,CONFIRMED,ACTIVE
-STATE,Zacatecas,HIV/AIDS,112,CONFIRMED,ACTIVE
-STATE,Zacatecas,HPV,104,CONFIRMED,ACTIVE
-STATE,Zacatecas,Hepatitis A,15,CONFIRMED,ACTIVE
+STATE,Zacatecas,Erysipelas,3,CONFIRMED,ACTIVE
+STATE,Zacatecas,Genital herpes,79,CONFIRMED,ACTIVE
+STATE,Zacatecas,Gonorrhea,130,CONFIRMED,ACTIVE
+STATE,Zacatecas,HIV/AIDS,119,CONFIRMED,ACTIVE
+STATE,Zacatecas,HPV,105,CONFIRMED,ACTIVE
+STATE,Zacatecas,Healthcare-associated infection,1654,CONFIRMED,ACTIVE
+STATE,Zacatecas,Hepatitis A,16,CONFIRMED,ACTIVE
 STATE,Zacatecas,Hepatitis B,1,CONFIRMED,ACTIVE
 STATE,Zacatecas,Hepatitis C,18,CONFIRMED,ACTIVE
-STATE,Zacatecas,Infectious gastroenteritis,196799,CONFIRMED,ACTIVE
-STATE,Zacatecas,Influenza,356,CONFIRMED,ACTIVE
+STATE,Zacatecas,Infectious gastroenteritis,199781,CONFIRMED,ACTIVE
+STATE,Zacatecas,Influenza,360,CONFIRMED,ACTIVE
 STATE,Zacatecas,Lymphogranuloma venereum,7,CONFIRMED,ACTIVE
 STATE,Zacatecas,Meningitis,17,CONFIRMED,ACTIVE
 STATE,Zacatecas,Mumps,46,CONFIRMED,ACTIVE
@@ -1437,17 +1545,17 @@ STATE,Zacatecas,Other viral hepatitis,5,CONFIRMED,ACTIVE
 STATE,Zacatecas,Parasitic disease,181,CONFIRMED,ACTIVE
 STATE,Zacatecas,Paratyphoid fever,101,CONFIRMED,ACTIVE
 STATE,Zacatecas,Pinworm infection,22,CONFIRMED,ACTIVE
-STATE,Zacatecas,Pneumonia,1,CONFIRMED,ACTIVE
-STATE,Zacatecas,Scabies,96,CONFIRMED,ACTIVE
+STATE,Zacatecas,Pneumonia,3240,CONFIRMED,ACTIVE
+STATE,Zacatecas,Scabies,100,CONFIRMED,ACTIVE
 STATE,Zacatecas,Scarlet fever,25,CONFIRMED,ACTIVE
-STATE,Zacatecas,Strep throat,3842,CONFIRMED,ACTIVE
-STATE,Zacatecas,Syphilis,134,CONFIRMED,ACTIVE
+STATE,Zacatecas,Strep throat,3918,CONFIRMED,ACTIVE
+STATE,Zacatecas,Syphilis,135,CONFIRMED,ACTIVE
 STATE,Zacatecas,Taeniasis,3,CONFIRMED,ACTIVE
 STATE,Zacatecas,Trichomonas infection,230,CONFIRMED,ACTIVE
 STATE,Zacatecas,Tuberculosis,128,CONFIRMED,ACTIVE
-STATE,Zacatecas,Typhoid fever,835,CONFIRMED,ACTIVE
-STATE,Zacatecas,Urethritis,76769,CONFIRMED,ACTIVE
-STATE,Zacatecas,Vaginal yeast infection,2475,CONFIRMED,ACTIVE
-STATE,Zacatecas,Vaginitis,248,CONFIRMED,ACTIVE
+STATE,Zacatecas,Typhoid fever,853,CONFIRMED,ACTIVE
+STATE,Zacatecas,Urethritis,78187,CONFIRMED,ACTIVE
+STATE,Zacatecas,Vaginal yeast infection,2529,CONFIRMED,ACTIVE
+STATE,Zacatecas,Vaginitis,480,CONFIRMED,ACTIVE
 STATE,Zacatecas,Viral exanthem,615,CONFIRMED,ACTIVE
 STATE,Zacatecas,Whooping cough,29,CONFIRMED,ACTIVE
